@@ -1,0 +1,355 @@
+[
+  {
+    "slug": "remove-pages-from-pdf",
+    "title": "Remove Blank or Unwanted Pages from a PDF",
+    "excerpt": "Delete scanner blanks, duplicates and outdated pages from a PDF. Learn which pages to select and what to check before sending the trimmed copy.",
+    "category": "Tutorial",
+    "tools": [
+      "/remove-pages",
+      "/extract-pages"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "A scanner can add a blank reverse side after every printed page. Instead of sending those blanks to a client or examiner, remove them from a copy of the PDF. Keep the original until you have checked the complete result.",
+      "## Decide what belongs in the final document",
+      "Look at the page thumbnails and the content, not just the page numbers printed on the paper. A cover or unnumbered appendix changes the relationship between printed numbering and the PDF's actual page positions. A page that looks blank in a thumbnail may contain a faint signature, a stamp or a short note.",
+      "## Remove the unwanted pages",
+      "1. Open [Remove Pages](/remove-pages) and add the PDF.",
+      "2. Select the pages to remove. Check whether you are selecting unwanted pages rather than pages to keep.",
+      "3. Run the operation and download the new document.",
+      "4. Open the download separately and check its first page, last page, page count and the sections around every deletion.",
+      "## When extraction is safer",
+      "If you need only a two-page invoice from a large bundle, [Extract Pages](/extract-pages) lets you choose what to keep instead. That can be easier to review than marking dozens of pages for deletion. Neither choice modifies the original file on your device.",
+      "## Deletion is not a full privacy audit",
+      "Removing a page does not remove a name repeated elsewhere in the document. Search the remaining pages and check document information before publishing sensitive material. Links, bookmarks and forms also deserve a separate inspection after pages have been removed.",
+      "### Can I restore a deleted page?",
+      "Use the original PDF to make another copy with a different selection. Do not overwrite your only original with the download.",
+      "### Will the remaining pages become pictures?",
+      "This operation copies the retained PDF pages rather than taking screenshots. Still check selectable text and interactive features in the output.",
+      "### What if the document will not open?",
+      "Try opening it in a PDF viewer first. A password-protected or unreadable source needs attention before page selection can work; see [Help](/help)."
+    ]
+  },
+  {
+    "slug": "extract-pages-from-pdf",
+    "title": "Extract a Chapter or Invoice from a Larger PDF",
+    "excerpt": "Save only the PDF pages you need without sending the whole document. Check page selection, printed numbering and the extracted file before sharing.",
+    "category": "Tutorial",
+    "tools": [
+      "/extract-pages",
+      "/split"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "You do not need to send a whole textbook to share one chapter, or an entire accounts bundle to send one invoice. Extract the relevant pages into a separate PDF and check the resulting file before attaching it.",
+      "## Find the real page positions",
+      "Suppose a chapter starts on printed page 20 but the PDF has a cover and three introductory pages. Printed page 20 may be the twenty-fourth page in the file. Use the thumbnail content to identify the start and end, including any continuation pages or footnotes. For an invoice, check whether payment details appear on the reverse side.",
+      "## Create the smaller document",
+      "1. Open [Extract Pages](/extract-pages) and load the source PDF.",
+      "2. Choose the pages to keep, using the available selection controls.",
+      "3. Extract the selection and download the new PDF.",
+      "4. Reopen it and compare the selected content with the original, especially the first and last paragraph of a chapter.",
+      "## Extract versus split",
+      "The [Split PDF](/split) workflow also saves selected thumbnails into one new PDF in their original order. Do not expect it to automatically create one file per chapter. Repeat a selection if you need separate documents for different recipients.",
+      "## Keep enough context",
+      "A single contract clause may refer to definitions on another page. A table may continue onto the following page. Include the context needed to understand the extracted material rather than choosing the smallest possible attachment. Check sharing permission before distributing copyrighted or confidential pages.",
+      "### Does this change my original?",
+      "No. The downloaded file is a new selection; your original on your device remains available.",
+      "### Are forms and links preserved?",
+      "Page copying avoids rasterising text, but document-wide forms, bookmarks and links may behave differently in a reduced document. Inspect anything the recipient needs to use.",
+      "### Can I rearrange the extracted pages?",
+      "Use [Organize PDF](/organize-pdf) when the final page order needs changing. Extraction should not be treated as a substitute for a deliberate ordering review."
+    ]
+  },
+  {
+    "slug": "reorder-pdf-pages",
+    "title": "Fix the Page Order of a Scanned PDF",
+    "excerpt": "Put scanned PDF pages into the right order using thumbnails. Distinguish page reordering from file merging, then verify the downloaded document.",
+    "category": "Tutorial",
+    "tools": [
+      "/organize-pdf",
+      "/merge"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "A document scanned in two batches can end up with all front sides followed by all back sides. Use page reordering to reconstruct the reading sequence, then verify the actual saved PDF rather than trusting the thumbnail arrangement alone.",
+      "## Make an order map first",
+      "For a six-page report, write down the intended sequence using titles or printed page numbers. Cover, contents, report, attachments and signature page may not have continuous printed numbering. Identify repeated pages before moving them so you do not mistake a duplicate for a missing section.",
+      "## Organize the pages",
+      "1. Add the PDF to [Organize PDF](/organize-pdf).",
+      "2. Review the thumbnails and move pages into the required reading order with the available controls.",
+      "3. Correct sideways pages or remove duplicates only after checking their content.",
+      "4. Export the reorganised PDF and open the download in another viewer.",
+      "5. Read through the transitions between pages, including sentences and tables that continue across a page boundary.",
+      "## File order is a different task",
+      "[Merge PDF](/merge) changes the order of whole input files before combining them. It does not reorder individual pages within a file. If you have three PDFs in the wrong attachment sequence, merge them in the right file order; if pages inside one PDF are mixed, organize those pages.",
+      "## Avoid a misleading result",
+      "A new page order can leave existing printed numbers, references or a table of contents inconsistent. Reordering does not rewrite those references. Check bookmarks and internal links before sharing a formal report. If every page is exactly backwards, [Reverse PDF](/reverse-pdf) may be the simpler operation.",
+      "### Will this repair missing pages?",
+      "No. Reordering can only rearrange pages present in the source. Retrieve the missing scan separately.",
+      "### Should I number pages before or after organizing?",
+      "Finalize the sequence first, then add numbering if needed. Otherwise the stamped numbers may describe the old order.",
+      "### What should I keep?",
+      "Keep both the original scan and the reviewed final copy until the recipient confirms it is complete."
+    ]
+  },
+  {
+    "slug": "rotate-pdf-pages-permanently",
+    "title": "Save Sideways PDF Pages the Right Way Up",
+    "excerpt": "Correct sideways PDF pages and save the rotation in the file. Check mixed portrait and landscape pages before sending the downloaded result.",
+    "category": "Tutorial",
+    "tools": [
+      "/rotate-pdf",
+      "/organize-pdf"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "Rotating the view in a PDF reader can be temporary: another person may still open the same page sideways. Save the rotation into a new PDF when the file itself needs correction.",
+      "## Find which pages need turning",
+      "A scanned letter may be sideways while an attached spreadsheet is intentionally landscape. Rotate according to the text direction, not simply because a page is wider than it is tall. Check the page after each turn so a ninety-degree correction does not become an upside-down page.",
+      "## Save a permanent rotation",
+      "1. Open [Rotate PDF](/rotate-pdf) and add the document.",
+      "2. Choose the pages requiring correction and the rotation direction using the available controls.",
+      "3. Download the rotated result.",
+      "4. Close the preview, reopen the downloaded file and check that the orientation remains correct.",
+      "## Rotation versus rearranging",
+      "[Organize PDF](/organize-pdf) is useful when orientation and page sequence both need attention. Rotation alone does not move a signature page to the end, remove scanner blanks or change the printed numbering.",
+      "## Check printing as well as reading",
+      "A page can look upright on screen but still print at an unexpected scale. Review the print preview for page size, orientation and clipping. If the scan has a crooked angle rather than a sideways orientation, a quarter-turn will not straighten the text; a cleaner scan is often the right fix.",
+      "### Does rotation make text unselectable?",
+      "Writing page rotation does not require turning the source into pictures. Verify text selection in the saved copy if search or copying matters.",
+      "### Can I rotate only one page?",
+      "Use page selection instead of applying a change to the entire document. Review unselected pages in the download too.",
+      "### What if a phone photo is sideways before PDF creation?",
+      "Correct the photo with [Rotate Image](/rotate-image) first, then build the PDF from the correctly oriented images."
+    ]
+  },
+  {
+    "slug": "add-page-numbers-to-pdf",
+    "title": "Add Page Numbers After Finalising Your PDF",
+    "excerpt": "Number a report or assignment after merging and ordering its pages. Choose clear placement and inspect the saved PDF for overlaps and references.",
+    "category": "Tutorial",
+    "tools": [
+      "/add-page-numbers",
+      "/organize-pdf"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "Page numbers help someone find a clause, chapter or attachment quickly. Add them after the final page order is settled so the numbering describes the document you actually send.",
+      "## Prepare the sequence",
+      "Check covers, contents pages, appendices and blank dividers before numbering. If the report already contains printed numbers, decide whether a second set will confuse the reader. An institution may require a particular numbering style, so consult its submission instructions rather than assuming any format is accepted.",
+      "## Add the numbers",
+      "1. Load the PDF in [Add Page Numbers](/add-page-numbers).",
+      "2. Choose the numbering and placement options shown by the tool.",
+      "3. Inspect the position against existing footers, stamps and page content.",
+      "4. Apply the numbering and download the file.",
+      "5. Check the first and final page and a page with the smallest bottom margin.",
+      "## Why timing matters",
+      "Use [Organize PDF](/organize-pdf) before numbering when pages are mixed. Numbers drawn into pages do not automatically renumber themselves after later extraction or reordering. If you change the sequence again, return to the unnumbered original rather than stamping a new series on top of the old one.",
+      "## Placement mistakes to avoid",
+      "Mixed page sizes can put a footer close to content on one page but comfortably below it on another. Numbers should not cover signatures or cropped text. Check the printed result if the report will be bound: the binding edge can hide a number that looked readable in a screen preview.",
+      "### Do numbers change the table of contents?",
+      "No. Check and update the source table of contents separately if its references no longer match.",
+      "### Can I remove numbers later?",
+      "Keep an unnumbered copy. A stamped number is part of the exported page content, not a convenient editable document-wide counter.",
+      "### How do I number combined attachments?",
+      "Merge the attachments in the intended order first, then number the combined PDF. [Merge PDF](/merge) reorders whole files during that preparation."
+    ]
+  },
+  {
+    "slug": "add-watermark-to-pdf",
+    "title": "Watermark a PDF Draft Without Hiding Its Content",
+    "excerpt": "Mark a PDF as Draft or Confidential with a readable watermark. Learn why watermarks discourage misuse but do not replace passwords or redaction.",
+    "category": "Tutorial",
+    "tools": [
+      "/add-watermark",
+      "/protect-pdf"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "A watermark can tell a recipient that a document is a draft or identify the intended client. It is a visible label, not an access-control system, so use it alongside the right sharing practices.",
+      "## Choose a useful label",
+      "Use short text such as DRAFT, REVIEW COPY or the client name. A large label across every paragraph can make the document hard to assess. Avoid putting a personal email address or phone number into a watermark on a publicly shared document unless that information belongs there.",
+      "## Apply and inspect",
+      "1. Open [Add Watermark](/add-watermark) and add the PDF.",
+      "2. Enter the label and adjust the available size, angle and opacity settings.",
+      "3. Apply the watermark and download the result.",
+      "4. Review light and dark pages, images, signatures and small footnotes.",
+      "5. Print a sample page if the document is intended for paper review.",
+      "## What a watermark does not do",
+      "A recipient can still read, photograph or copy a watermarked page. Use [Protect PDF](/protect-pdf) when the file should require an opening password. Use [Redact PDF](/redact-pdf) for removing supported sensitive text, and inspect the result carefully; writing CONFIDENTIAL does not hide private information.",
+      "## Keep a clean master",
+      "Do not overwrite the only clean source. You may need an unwatermarked final version when the draft is approved, and removing stamped content afterwards is not a reliable workflow. If you merge different PDFs, watermark the final combined document to avoid inconsistent labels.",
+      "### Does a watermark prove ownership?",
+      "It identifies a claim or intended use, but it is not independent evidence of authorship or a legal ruling.",
+      "### Will faint watermarks always print?",
+      "Printer settings, paper and document colours affect visibility. Check a sample rather than assuming the screen is representative.",
+      "### Can I watermark selected confidential words?",
+      "A watermark is not a text-removal tool. Use an appropriate redaction workflow when the actual words must not remain available."
+    ]
+  },
+  {
+    "slug": "crop-pdf-margins",
+    "title": "Trim PDF Margins Without Mistaking Crop for Redaction",
+    "excerpt": "Crop scanner edges and wide margins to improve PDF reading. Understand what remains outside the visible area and inspect every page before sharing.",
+    "category": "Tutorial",
+    "tools": [
+      "/crop-pdf",
+      "/redact-pdf"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "Wide scanner margins can make a page feel tiny on a phone screen. Cropping reduces the visible page area, but it should never be used to hide information that a recipient must not recover.",
+      "## Check the narrowest margin",
+      "A report may have an off-centre cover, page numbers close to an edge and an appendix wider than the main text. A margin setting suitable for the first page can cut off later content. Inspect those exceptions before applying the same crop across the document.",
+      "## Crop a working copy",
+      "1. Open [Crop PDF](/crop-pdf) and add the PDF.",
+      "2. Set the available crop margins, starting conservatively.",
+      "3. Download the result and open it independently.",
+      "4. Check headings, page numbers, side notes, signatures and wide tables at the new page edges.",
+      "## A smaller view is not removed information",
+      "PDF cropping changes the visible page box rather than proving that hidden content has been deleted. For example, trimming a bank account number off the right edge is not an appropriate way to redact it. [Redact PDF](/redact-pdf) rebuilds supported matching text lines into masked page images; even then, inspect all pages and use a suitable alternative for text inside scans.",
+      "## When a better scan helps",
+      "If text is skewed, blurred or cut off in the original photograph, cropping cannot reconstruct it. Capture another image with the whole page in frame. For a single photo rather than an existing document, [Crop Image](/crop-image) is the relevant tool.",
+      "### Does cropping reduce file size?",
+      "Not necessarily. Hidden content can remain in the PDF, so the visible page area and file size are different questions.",
+      "### Can cropping be reversed?",
+      "Keep the original to undo your choice safely. Never rely on a crop as permanent removal of confidential material.",
+      "### What should I check before printing?",
+      "Review scale and page size in print preview; a cropped page can be fitted differently from its source."
+    ]
+  },
+  {
+    "slug": "flatten-pdf-forms",
+    "title": "Flatten PDF Forms: What This Tool Can and Cannot Confirm",
+    "excerpt": "Understand the limits of Docunova’s PDF flattening workflow. Keep an editable original and verify form appearances before relying on a saved copy.",
+    "category": "Feature Guide",
+    "tools": [
+      "/flatten-pdf",
+      "/pdf-filler"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "Flattening usually means turning interactive fields or annotations into ordinary page appearances. Docunova's current Flatten PDF tool creates a new copy, but does not confirm complete flattening of every form or annotation. Do not use its name as evidence that a document is locked.",
+      "## Start with the completed form",
+      "Use [PDF Filler](/pdf-filler) to enter your information and inspect the downloaded form. Check names, dates, checkbox choices and long answers. Save a separate editable original before trying any additional processing; recreating a detailed application from a locked copy is inconvenient.",
+      "## Inspect the new copy",
+      "1. Add the completed document to [Flatten PDF](/flatten-pdf).",
+      "2. Generate and download the new copy.",
+      "3. Open it in another PDF reader and compare every field appearance.",
+      "4. Try selecting the fields and annotations to see whether they remain interactive.",
+      "5. If a receiving organisation requires verified flattening, use a PDF editor with that capability and verify its export independently.",
+      "## Why a visual check is not enough",
+      "Text can look filled while its appearance disappears in another reader. Conversely, a form can look static while fields or other interactive content remain. A copied document is not automatically tamper-proof, and a signature picture is not a cryptographic certificate.",
+      "## A safer handoff",
+      "Tell the recipient what kind of document you are sending. If they need to edit answers, provide an editable version through an appropriate private channel. If they require a non-interactive submission, check their specification rather than assuming a downloaded copy meets it.",
+      "### Will this prevent every change?",
+      "No. Complete flattening is not confirmed by this implementation, and ordinary PDF content can also be modified with suitable software.",
+      "### Can I recover the editable fields later?",
+      "Keep the editable original. A genuine flattening workflow may discard field structure permanently.",
+      "### Where can I ask about a failed form appearance?",
+      "Use [Help](/help) with a description of the issue. Avoid sending personal form contents unless necessary and authorised."
+    ]
+  },
+  {
+    "slug": "grayscale-pdf-for-printing",
+    "title": "Prepare a Colour PDF for Black-and-White Printing",
+    "excerpt": "Convert a colour PDF to grayscale and check chart labels, contrast and stamps. Avoid assuming grayscale always reduces size or preserves every feature.",
+    "category": "Tutorial",
+    "tools": [
+      "/grayscale-pdf",
+      "/compress"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "A colour PDF can be readable on screen but confusing when printed in black and white. Grayscale conversion lets you inspect that difference before handing a report to a print shop.",
+      "## Find colour-dependent information",
+      "Look for a chart described as the red line versus the green line, highlighted answers or colour-only status indicators. Similar colours may turn into similar shades. Add written labels in the source document when colour alone carries meaning; conversion cannot invent those labels.",
+      "## Make and review the copy",
+      "1. Add the PDF to [Grayscale PDF](/grayscale-pdf).",
+      "2. Convert its pages and download the result.",
+      "3. Inspect small text, shaded tables, photographs and stamps at readable zoom.",
+      "4. Check a sample print before ordering many copies.",
+      "## Size and print cost are separate questions",
+      "The result is not necessarily smaller. PDF encoding, images and page content all affect file size. If an attachment is too large, use [Compress PDF](/compress) and compare the actual output size. The Less preset keeps text selectable; more aggressive rasterisation can change that property.",
+      "A print shop's price depends on its own policy, not the presence of a grayscale file. Confirm the intended black-and-white job and any page-size requirements with the shop.",
+      "### Is grayscale the same as pure black and white?",
+      "No. Grayscale includes shades between black and white. That helps retain image detail but is not the same as a two-colour scanned document.",
+      "### Will coloured chart lines remain distinguishable?",
+      "Sometimes, but not always. Check the converted chart and add labels or line styles in the source if necessary.",
+      "### Should I keep the colour original?",
+      "Yes. You may need it for a screen presentation or to recover details that are clearer in colour. See [File Processing information](/privacy) for the broader handling of documents and account data."
+    ]
+  },
+  {
+    "slug": "edit-pdf-metadata",
+    "title": "Check PDF Title and Author Before Publishing",
+    "excerpt": "Review PDF document information before public sharing. Change title and author fields while understanding that metadata editing does not anonymise pages.",
+    "category": "Security",
+    "tools": [
+      "/pdf-metadata",
+      "/redact-pdf"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "A PDF can carry an author name or draft title in its document information even when those details are not visible on the first page. Check that information before publishing a template, handout or sample document.",
+      "## Decide what should be public",
+      "A useful title describes the document rather than an internal filename such as final-v7-corrected. An author field can be appropriate for a credited report but unwanted in a sample generated from a personal account. Do not remove legitimate attribution simply to conceal the source of work you do not own.",
+      "## Edit the available fields",
+      "1. Add the file to [PDF Metadata](/pdf-metadata).",
+      "2. Review the current title, author, subject and keyword information.",
+      "3. Change the available fields to accurate values or clear unnecessary identifying entries.",
+      "4. Save the copy and inspect its document information in a separate PDF viewer.",
+      "## Metadata is only one layer",
+      "Clearing an author field does not remove names inside pages, signatures, comments, attachments or all possible metadata structures. This is not a complete anonymisation service. Search the visible content and inspect other identifying details before releasing sensitive material. [Redact PDF](/redact-pdf) has a different purpose and its own limitations.",
+      "## Avoid misleading dates",
+      "An edited creation or modification field does not prove when the underlying material was written. Keep records separately when document provenance matters, and do not use metadata changes to imply a false publication history.",
+      "### Will a better title improve Google ranking?",
+      "A descriptive title helps identification, but changing this field alone does not establish indexing or ranking improvements.",
+      "### Can I erase all personal information here?",
+      "No. Inspect page content and other document features separately; metadata editing is not a privacy guarantee.",
+      "### What should the keywords contain?",
+      "Use accurate descriptors if they serve a document-management purpose. Repeating search phrases is not a substitute for useful content. [Help](/help) can assist with tool-specific questions."
+    ]
+  }
+]

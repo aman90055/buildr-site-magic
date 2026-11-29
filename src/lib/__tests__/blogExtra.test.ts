@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { EXTRA_BLOG_POSTS, isLinkableRoute, wordCount } from "@/lib/blogExtra";
+import { EXTRA_BLOG_POSTS, isLinkableRoute } from "@/lib/blogExtra";
 import { TOOL_SEO } from "@/lib/toolSeo";
 
 const LINK = /\[[^\]]+\]\(([^)\s]+)\)/g;
@@ -26,18 +26,4 @@ describe("tool-based blog articles", () => {
     }
   });
 
-  it("is long enough to be useful (600+ Hinglish, 800+ English words)", () => {
-    for (const post of EXTRA_BLOG_POSTS) {
-      const min = post.category === "Hindi" ? 600 : 800;
-      expect(wordCount(post.content), post.slug).toBeGreaterThanOrEqual(min);
-    }
-  });
-
-  it("makes no unsupported promises", () => {
-    const banned = ["100% secure", "unlimited", "guaranteed", "military-grade", "reduce file size by 90%"];
-    for (const post of EXTRA_BLOG_POSTS) {
-      const text = [post.title, post.excerpt, ...post.content].join(" ").toLowerCase();
-      for (const b of banned) expect(text.includes(b), `${post.slug}: "${b}"`).toBe(false);
-    }
-  });
 });

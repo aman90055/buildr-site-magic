@@ -1,4 +1,5 @@
 # Project rules
+- Additional blog articles live in typed JSON collections consumed by both the blog listing and article resolver; why: one content source prevents listed articles from opening missing pages.
 - The donation QR is generated in the browser from the shared donation configuration that also drives the UPI link and displayed ID; why: the displayed QR and payment button must never send donors to different recipients.
 - Each `usePremium` instance uses a unique Realtime channel and a stable user-ID dependency to prevent shared subscriptions from crashing signed-in pages.
 - Office imports/exports use lazy browser libraries in shared modules; PDF password operations and image-page rebuilds use `pdfWorker.run()` to keep processing local and responsive.

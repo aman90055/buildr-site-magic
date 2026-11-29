@@ -9,6 +9,7 @@ import { TOOL_SEO } from "@/lib/toolSeo";
 import { getToolMeta } from "@/lib/toolRegistry";
 
 export interface ExtraBlogPost {
+  image?: string;
   slug: string;
   title: string;
   excerpt: string;

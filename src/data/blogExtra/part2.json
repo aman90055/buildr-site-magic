@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "sign-pdf-online",
+    "title": "Add a Signature to a PDF and Check the Saved Copy",
+    "excerpt": "Place your own signature on a PDF, inspect its position and understand the difference between a signature image and a digital certificate.",
+    "category": "Tutorial",
+    "tools": [
+      "/sign-pdf",
+      "/pdf-filler"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "You can add your own signature to a PDF without printing and rescanning the whole document. The important distinction is that a visible signature image is not the same as a cryptographic digital certificate.",
+      "## Check the recipient's requirements",
+      "Some organisations accept a drawn or uploaded signature; others require a certificate-based signing process or an original paper signature. Check the instructions before editing. Never add someone else's signature without their permission.",
+      "## Place and verify your signature",
+      "1. Open [Sign PDF](/sign-pdf) and add the document.",
+      "2. Create your signature using the methods offered on the page.",
+      "3. Position it inside the intended signature area, not over a date, name or declaration.",
+      "4. Download the signed copy and open it independently.",
+      "5. Check every required signature location and make sure the page remains readable.",
+      "## Finish the form first",
+      "If the document has missing answers, complete them with [PDF Filler](/pdf-filler) before signing. Read the final wording, especially consent statements and payment terms. A signature should apply to the complete document you intend to send.",
+      "## Keep your source and protect the handoff",
+      "Retain an unsigned original and a reviewed signed copy. A signature picture can be copied from a document, so share signed forms through an appropriate channel. Review [Privacy information](/privacy) for account data and file-handling details rather than assuming all site activity stays on the device.",
+      "### Does this give me a certificate-based signature?",
+      "No. Placing a signature image does not create certificate-based verification or a tamper-evident signing audit trail.",
+      "### Can I sign on a phone?",
+      "Use the offered controls and check placement at readable zoom. A cramped view can make an incorrectly positioned signature hard to notice.",
+      "### Can I change a signed copy later?",
+      "Editing after signing may change what the signature appears to cover. Start from the unsigned original and follow the recipient's rules for any revised submission."
+    ]
+  },
+  {
+    "slug": "fill-pdf-forms-online",
+    "title": "Fill a PDF Application Form Without Missing Fields",
+    "excerpt": "Complete PDF form fields or add text to a flat form. Check long answers, dates, checkboxes and saved field appearances before submitting.",
+    "category": "Tutorial",
+    "tools": [
+      "/pdf-filler",
+      "/sign-pdf"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "A PDF application may contain interactive fields or simply a scanned picture of a paper form. Either way, filling it is only the first step: check what appears in the saved download before submitting it.",
+      "## Gather the information first",
+      "Keep the source notice open alongside the form. Confirm the required date format, name spelling and any instruction about signatures or capital letters. If you do not know an answer, do not let a suggested value stand in for verified information.",
+      "## Complete and save the form",
+      "1. Open [PDF Filler](/pdf-filler) and add the form.",
+      "2. Enter answers in detected fields or position text on a flat form with the available controls.",
+      "3. Review long answers for clipping and checkboxes for the right choice.",
+      "4. Download the completed PDF and reopen it in another viewer.",
+      "5. Confirm all entries remain visible, including those on later pages.",
+      "## Keep editable and submission versions separate",
+      "An editable original is useful when an address or date changes. Name the final submission clearly so you do not accidentally attach an earlier draft. Use [Sign PDF](/sign-pdf) only after the answers are complete and the receiving organisation accepts that signature method.",
+      "## What this does not establish",
+      "A filled-looking form is not proof that every field is flattened or that the file meets a portal's specification. Docunova's [Flatten PDF](/flatten-pdf) implementation does not confirm complete flattening. Check with a suitable PDF editor if verified non-interactive output is required.",
+      "### Why does an answer disappear in another reader?",
+      "PDF field appearances can vary between viewers. Test the saved copy and return to the editable original if appearances are wrong.",
+      "### Can I fill a scanned form?",
+      "Positioned text can make a flat form readable, but the scan does not automatically become a structured set of form fields.",
+      "### Should I include blank pages?",
+      "Check whether they contain instructions or declarations before removing them. An apparently blank signature page may be required."
+    ]
+  },
+  {
+    "slug": "redact-pdf-sensitive-information",
+    "title": "Redact PDF Text Before Sharing a Sensitive Document",
+    "excerpt": "Remove supported sensitive text by masking matching lines and rebuilding page images. Learn the scan limitation and verify the complete output.",
+    "category": "Security",
+    "tools": [
+      "/redact-pdf",
+      "/pdf-to-text"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "Drawing a black rectangle over text is not necessarily redaction: the original words can remain underneath. Docunova's redaction workflow looks for exact supported text, masks the whole matching line and rebuilds pages as images without the original text layer.",
+      "## Choose the material carefully",
+      "Use a copy of the original and list the information that must disappear: an account number, address, phone number or personal identifier. Check whether that text is selectable. Text inside a scan is not detected by this exact-text workflow, even if you can read it visually.",
+      "## Redact and inspect",
+      "1. Add the PDF to [Redact PDF](/redact-pdf).",
+      "2. Enter the exact text to find using the tool's available controls.",
+      "3. Generate and download the result.",
+      "4. Inspect every page for missed occurrences and excessive masking.",
+      "5. Search for the sensitive text in the output and confirm it is no longer available as a text layer.",
+      "## Know the trade-offs",
+      "The entire matching line can be masked, not just one word. A line containing both an account number and an important explanation may lose both. All pages become images, so copying text, links and interactive forms are not retained. Keep the unredacted original in an appropriate private location.",
+      "## Scans need another approach",
+      "If the information is inside an image, do not assume an OCR transcript makes the original scan redacted. Use a suitable image redaction workflow and inspect the final PDF. [PDF to Text](/pdf-to-text) can help distinguish a digital text layer from a scan, but cannot certify safe redaction.",
+      "### Is checking search enough?",
+      "No. The rebuilt PDF is image-only, so all text search may return nothing. Inspect the actual visible pages too.",
+      "### Will cropping hide a sensitive number safely?",
+      "No. Cropping can change the visible page box without deleting hidden content.",
+      "### What if the match crosses lines?",
+      "Exact matching may not find it. Review the source's line breaks and use a more suitable redaction tool if necessary; see [Help](/help)."
+    ]
+  },
+  {
+    "slug": "compare-pdf-versions",
+    "title": "Compare Two PDF Drafts Before Approving a Revision",
+    "excerpt": "Find pages with changed text or appearance in two PDFs. Use the page-level report as a review aid, not a word-by-word contract redline.",
+    "category": "Productivity",
+    "tools": [
+      "/compare-pdf",
+      "/pdf-to-text"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "When a revised quote or agreement arrives, comparing the two PDFs can show where to focus your review. Docunova reports page-level differences in text, dimensions and rendered appearance; it does not provide a word-by-word legal redline.",
+      "## Use the right pair of documents",
+      "Name the old and new files clearly. If pages were added near the start, later pages may no longer align by position. Check the page counts and the revision sequence before interpreting a large number of changes.",
+      "## Run the comparison",
+      "1. Open [Compare PDF](/compare-pdf) and add both versions.",
+      "2. Run the comparison and review the changed-page report.",
+      "3. Open the flagged pages in the original files side by side.",
+      "4. Read names, prices, dates, conditions and footnotes directly from the source.",
+      "5. Record any substantive change that needs clarification from the sender.",
+      "## Appearance changes are not always meaning changes",
+      "A different font, scan angle or line wrap can change rendered appearance without changing the wording. Conversely, one digit in a price can be significant even when a page looks nearly identical. Treat the report as a locator rather than an approval decision.",
+      "## Work with scanned material carefully",
+      "Rendered pages can reveal visible changes in scans without OCR. That does not provide searchable wording or guarantee all small differences are detected. For selectable documents, [PDF to Text](/pdf-to-text) provides another reading view, but multi-column order and tables require checking.",
+      "### Does the tool tell me which version is correct?",
+      "No. It identifies differences; you must confirm the intended revision with the document owner.",
+      "### Why are many pages flagged?",
+      "A moved page, changed pagination or different scan appearance can affect numerous page comparisons. Review structure before interpreting every flag as a textual edit.",
+      "### Can it replace a contract review?",
+      "No. Get an appropriate professional review when legal obligations matter. [Help](/help) covers the tool's operation, not legal interpretation."
+    ]
+  },
+  {
+    "slug": "repair-damaged-pdf",
+    "title": "Try Recovering an Unreadable PDF Without Losing the Original",
+    "excerpt": "Check downloads and try rebuilding recoverable PDF pages. Understand why missing data, protected files and image-only recovery limit the result.",
+    "category": "Feature Guide",
+    "tools": [
+      "/repair-pdf",
+      "/pdf-to-text"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "A PDF that will not open may be an incomplete download, a protected document or a damaged file. Start by retrieving a fresh copy when possible. Repair cannot reconstruct bytes that were never downloaded.",
+      "## Try the simplest checks first",
+      "Check the filename and extension, compare the file size with the source if available, and open it in a PDF reader. A password prompt is different from file corruption. If a website supplied an error page with a PDF-looking filename, download the actual document again.",
+      "## Attempt a recovery copy",
+      "1. Keep the original and add a copy to [Repair PDF](/repair-pdf).",
+      "2. Run the repair attempt.",
+      "3. Download any recovered result and open it separately.",
+      "4. Compare the recovered page count with the expected count.",
+      "5. Inspect every page, including blank areas, attachments and the final page.",
+      "## What recovery retains",
+      "The fallback rebuilds pages that the viewer can still render as an image-only PDF. It does not retain selectable text, interactive forms or links in that rebuilt result. A recovered page may be readable but unsuitable for a workflow that requires structured text or accessible reading order.",
+      "## When to stop",
+      "If the source is truncated or pages cannot be rendered, obtain a new copy from the sender rather than relying on an incomplete recovery. Do not represent a salvaged contract or statement as complete unless you have confirmed all required content.",
+      "### Can repair remove an unknown password?",
+      "No. An unreadable protected file needs the correct password or an authorised unprotected copy, not a corruption-repair attempt.",
+      "### Why does the repaired file no longer let me copy text?",
+      "Image-based recovery creates pictures of recoverable pages. [PDF to Text](/pdf-to-text) needs a text layer; OCR is a separate process.",
+      "### Is a successful download proof of recovery?",
+      "No. The content and page count are what matter. Use [Help](/help) if a readable source still fails unexpectedly."
+    ]
+  },
+  {
+    "slug": "pdf-to-pdfa-for-archiving",
+    "title": "PDF/A Preparation Is Not the Same as Compliance Validation",
+    "excerpt": "Understand Docunova’s PDF/A preparation step, missing-font limitations and why a formal archive may require an independent validator report.",
+    "category": "Feature Guide",
+    "tools": [
+      "/pdf-to-pdfa",
+      "/pdf-metadata"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "PDF/A is intended for long-term document preservation, but adding a PDF/A label does not make every source file compliant. Docunova prepares metadata and an sRGB profile; an independent validator is still needed when an archive requires proof of compliance.",
+      "## Read the archive's specification",
+      "Confirm the requested PDF/A version and conformance level with the organisation receiving the file. Do not assume that any archive-labelled PDF is acceptable. A submission system may require a validation report or reject a file with missing embedded fonts.",
+      "## Prepare and inspect",
+      "1. Add the source PDF to [PDF to PDF/A](/pdf-to-pdfa).",
+      "2. Run the preparation step and download the result.",
+      "3. Open it and compare its visible pages with the original.",
+      "4. Use an independent PDF/A validator suitable for the requested specification.",
+      "5. Resolve the specific validation failures in the source or a capable PDF editor before submitting.",
+      "## What the tool adds",
+      "The preparation includes PDF/A-2B metadata, a document identifier and an embedded sRGB colour profile. It does not embed fonts missing from the source or certify that every source element satisfies PDF/A rules. A document with complex source content may still fail validation.",
+      "## Preserve provenance separately",
+      "Keep the original, prepared file and any validation report together. Use clear filenames and record what changed. [PDF Metadata](/pdf-metadata) can help review title and author information, but manually changing metadata is not a substitute for conformance checking.",
+      "### Does the conversion guarantee archive acceptance?",
+      "No. Acceptance depends on the receiving organisation's rules and the actual validation result.",
+      "### Can I fix missing fonts by renaming the file?",
+      "No. A filename or metadata label does not supply required embedded resources.",
+      "### Should I delete the original after conversion?",
+      "Keep it until the archive has accepted the submission and your retention requirements are satisfied. [Help](/help) can explain the tool, not certify an archive's policy."
+    ]
+  },
+  {
+    "slug": "password-protect-pdf-before-emailing",
+    "title": "Password-Protect a PDF and Share the Password Separately",
+    "excerpt": "Add an opening password to a PDF, test the downloaded copy and keep the password out of the same message. Understand what encryption cannot prevent.",
+    "category": "Security",
+    "tools": [
+      "/protect-pdf",
+      "/unlock-pdf"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "An opening password can limit access to a PDF attachment, but sending the password in the same email reduces the benefit. Protect the document, test the downloaded copy and use a separate appropriate channel for the password.",
+      "## Choose a password you can retain safely",
+      "Use a long, unique passphrase rather than a birth date, invoice number or recipient name. Store it securely so you can retrieve it. Docunova cannot recover an encrypted PDF if you lose its required password.",
+      "## Protect and test",
+      "1. Open [Protect PDF](/protect-pdf) and add an unprotected PDF.",
+      "2. Enter the password and keep a secure record of it.",
+      "3. Generate the protected copy and download it.",
+      "4. Open the download in a PDF reader and verify that it requests the password.",
+      "5. Confirm the correct password opens every required page before sending.",
+      "## Protect the sharing process too",
+      "Check the recipient address, attachment filename and permission to share. Send only the information needed. Once a recipient opens the file, encryption does not stop them from taking screenshots or redistributing an unprotected copy. Avoid advertising password protection as a universal confidentiality guarantee.",
+      "## Removing a password later",
+      "[Unlock PDF](/unlock-pdf) requires the correct password and authorisation to use the document. It writes an unprotected copy; it is not a password-cracking service. Keep the protected version if it is still required for future sharing.",
+      "### Does this encrypt the email itself?",
+      "No. It protects the PDF file, not the email message, subject line or every aspect of delivery.",
+      "### Should the password be a personal identifier?",
+      "Avoid predictable identifiers, particularly information already visible in the document or message.",
+      "### Can the service retrieve my password?",
+      "Protection is performed locally and a lost password cannot be recovered by us. Read [Privacy information](/privacy) for separate account and AI-service handling."
+    ]
+  },
+  {
+    "slug": "pdf-file-too-large-for-email",
+    "title": "What to Do When a PDF Is Too Large for Email",
+    "excerpt": "Choose text-safe compression or send a relevant page selection. Compare actual file sizes, preserve important content and check the final attachment.",
+    "category": "Productivity",
+    "tools": [
+      "/compress",
+      "/split"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "If an email rejects a PDF attachment, the right fix depends on what is inside the file. A scan may benefit from image compression; a text-heavy report may shrink very little. First check the email service's actual attachment limit.",
+      "## Identify the content you must retain",
+      "Check whether the recipient needs the entire document. Sending only a relevant invoice or chapter can avoid unnecessary size and disclosure. Do not remove required supporting evidence just to fit an attachment limit.",
+      "## Compare the available options",
+      "1. Open [Compress PDF](/compress) and add the file.",
+      "2. Start with Less when selectable text and a conservative quality change matter.",
+      "3. Compare the original and result sizes, then open the download.",
+      "4. If a scan still exceeds the limit, consider a stronger preset and inspect readability carefully.",
+      "5. Use [Split PDF](/split) when a selected set of pages is sufficient.",
+      "## Know the compression trade-off",
+      "Less uses a text-safe, lossless approach. Recommended and Extreme can use rasterisation; Extreme turns pages into images, so copying and searching the original text may no longer work. No preset promises a particular size reduction for every file.",
+      "## Avoid accidental extra sharing",
+      "Rename the finished file clearly and remove the oversized attachment from your draft email before adding the reviewed copy. Open the actual attached file if your email client allows it. A similarly named original is easy to send by mistake.",
+      "### Why did Less barely change the size?",
+      "An already efficient, text-only PDF may have little redundant information. Repeated compression does not create an unlimited reduction.",
+      "### Does Split make one PDF per page?",
+      "The current workflow extracts selected pages into one new PDF in original order. Repeat selections if separate attachments are needed.",
+      "### Where is processing performed?",
+      "Merge, Split and Compress process locally, but signed-in finished PDFs are also saved to private account storage. Smart compression can send file statistics for an optional AI suggestion; see [Privacy](/privacy)."
+    ]
+  },
+  {
+    "slug": "compress-pdf-for-online-form-upload",
+    "title": "Reduce a PDF to Fit an Online Form’s Upload Limit",
+    "excerpt": "Check a portal’s exact PDF size rule, choose a suitable compression preset and verify stamps, text and page count before uploading the result.",
+    "category": "Tutorial",
+    "tools": [
+      "/compress",
+      "/resize-image"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "A portal may reject a perfectly readable document because its file size is over a stated limit. Check the current notice for the exact limit, accepted format and required pages before altering an application document.",
+      "## Separate PDF and photo requirements",
+      "A portal can specify a PDF limit for certificates and a different pixel size and file limit for a photograph. Do not convert everything to the same format. For a photo, [Resize Image](/resize-image) changes dimensions; for an existing certificate PDF, use compression.",
+      "## Work towards the limit carefully",
+      "1. Add the PDF to [Compress PDF](/compress).",
+      "2. Start with Less if text selection or source quality must be preserved.",
+      "3. Download and compare the actual byte size with the portal's limit.",
+      "4. Try a stronger preset for an image-heavy scan only if its quality trade-off is acceptable.",
+      "5. Inspect the result before uploading, then confirm the portal's own preview.",
+      "## Check the details that decide acceptance",
+      "Read the smallest text, dates, seals, QR codes and signatures. A document under the size limit may still be rejected because those details became unreadable. Extreme rasterises pages and removes the original selectable text layer, so it is not appropriate for every submission.",
+      "## If no acceptable result fits",
+      "A clearer, appropriately sized scan may be better than repeatedly compressing a poor one. Follow the portal's guidance on page selection and contact its operator if the requirements conflict. Do not crop away evidence or modify official statements to force acceptance.",
+      "### Can the tool promise 200 KB or another exact size?",
+      "No. Size depends on the source content and settings. Inspect the result rather than relying on a promised percentage.",
+      "### Is the website’s own limit the same as the portal’s limit?",
+      "No. Device memory limits processing on this site; the receiving portal applies its own upload rules.",
+      "### Are signed-in results stored?",
+      "Finished compressed PDFs are saved to private account storage when signed in. See [Privacy](/privacy) before processing sensitive application documents."
+    ]
+  },
+  {
+    "slug": "scanned-pdf-to-searchable-text",
+    "title": "Get Copyable Text from a Scan Without Trusting OCR Blindly",
+    "excerpt": "Use OCR on clear scans and proofread names, amounts and reading order. Distinguish an extracted transcript from adding a text layer to the PDF.",
+    "category": "Feature Guide",
+    "tools": [
+      "/ocr",
+      "/image-to-text"
+    ],
+    "relatedPosts": [
+      "merge-pdfs-guide",
+      "reduce-pdf-file-size",
+      "pdf-security-best-practices"
+    ],
+    "content": [
+      "A scanned PDF is usually a collection of page pictures. OCR can return a text transcript you can copy, but the transcript needs checking and should not be confused with a verified searchable replacement for the original PDF.",
+      "## Prepare a readable input",
+      "Use a straight, well-lit scan with the whole page visible. Blur, shadows, folded paper and faint printing make recognition harder. If a page is unreadable to you, take another scan before asking OCR to interpret it.",
+      "## Extract and proofread",
+      "1. Open [OCR PDF](/ocr) for a scanned document or [Image to Text](/image-to-text) for a single picture.",
+      "2. Add the source and run recognition.",
+      "3. Compare the returned text with the original page.",
+      "4. Check names, identifiers, dates, decimal points and currency amounts first.",
+      "5. Copy or download the transcript only after reviewing the details you need.",
+      "## Reading order matters",
+      "A receipt can contain several columns and a textbook may mix main text with footnotes. OCR can combine those elements in an unexpected order. Reconstruct the intended sequence manually rather than treating a fluent-looking transcript as accurate.",
+      "## Understand the privacy boundary",
+      "This is an online AI recognition workflow: page images or submitted pictures are sent to an AI service. Sign-in and request limits may apply. Only submit information you are authorised to share; [Privacy information](/privacy) explains separate account and provider handling.",
+      "### Will this automatically add searchable text to my original PDF?",
+      "Do not assume so. Inspect the actual output offered by the tool. A copied or downloaded text transcript is different from a PDF with an embedded OCR text layer.",
+      "### Can it read handwriting perfectly?",
+      "No. Recognition quality depends on the writing and image, and the response can be wrong.",
+      "### How do I process an already selectable PDF?",
+      "Use text extraction rather than OCR when an adequate text layer already exists. That avoids asking a model to recognise characters that can be read directly."
+    ]
+  }
+]
