@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "pdf-to-excel-tables",
+    "title": "Extract PDF Tables to Excel and Check the Totals",
+    "excerpt": "Export positioned PDF text to XLSX, then inspect row grouping, decimal points and totals. Scanned tables and complex layouts need extra work.",
+    "category": "Tutorial",
+    "tools": [
+      "/pdf-to-excel",
+      "/pdf-to-text"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "A selectable PDF price list can be a useful starting point for a spreadsheet. Docunova groups positioned text into rows and exports a real XLSX workbook, but that does not mean every table becomes a perfectly structured dataset.",
+      "## Check the source before converting",
+      "Try selecting a cell's text in a PDF viewer. A scanned table is a picture and needs OCR first. Even digital tables can contain merged headings, repeated column labels or multi-line descriptions that make row grouping ambiguous.",
+      "## Convert and reconcile",
+      "1. Add the PDF to [PDF to Excel](/pdf-to-excel) and run extraction.",
+      "2. Download the XLSX file and open it in a spreadsheet application.",
+      "3. Compare the first and last row on each source page.",
+      "4. Check decimal points, negative signs, dates and leading zeros in account identifiers.",
+      "5. Recalculate totals where appropriate and compare them with the original.",
+      "## Do not trust alignment alone",
+      "A value can appear in the wrong column while the sheet still looks tidy. Use a few known rows to test the mapping before editing hundreds of records. Repeated page headers may need removing, and wrapped descriptions may need joining manually.",
+      "## What is not preserved",
+      "The conversion approximates text rows; it does not recreate the source spreadsheet's formulas, styling or merged cells. For a plain transcript rather than a table, [PDF to Text](/pdf-to-text) may be easier to review.",
+      "### Can I convert a bank statement automatically?",
+      "You can try a selectable statement, but check every transaction and reconcile balances before relying on it. Treat financial information as sensitive.",
+      "### Why are some cells empty?",
+      "The content may be an image or its text may be grouped differently. Compare with the source before assuming the data is missing.",
+      "### Will this calculate formulas?",
+      "It exports extracted content, not the original workbook formulas. Add calculations yourself only after verifying the data."
+    ]
+  },
+  {
+    "slug": "pdf-to-powerpoint-slides",
+    "title": "Turn PDF Pages into PowerPoint Slides, Not Editable Text",
+    "excerpt": "Create a PPTX with one image-based slide per PDF page. Understand portrait-page margins and why text inside the exported images cannot be edited.",
+    "category": "Tutorial",
+    "tools": [
+      "/pdf-to-powerpoint",
+      "/pdf-to-image"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "You can put a PDF handout into a presentation without rebuilding every page. Docunova creates a real PPTX with a page image on each slide. The original PDF text remains part of that image rather than becoming editable text boxes.",
+      "## Decide whether page images suit the task",
+      "A page image works for showing a diagram or a finished handout. It is less suitable when you need to change bullet wording, apply a presentation theme or animate separate elements. For those tasks, work from the original editable document instead.",
+      "## Create and inspect the slides",
+      "1. Add the PDF to [PDF to PowerPoint](/pdf-to-powerpoint).",
+      "2. Convert and download the PPTX file.",
+      "3. Open the presentation and check the page sequence.",
+      "4. Run the slideshow and inspect small text at the intended display size.",
+      "5. Add any presentation notes or labels separately without obscuring the page image.",
+      "## Portrait pages in a widescreen deck",
+      "The converter preserves page proportions inside a widescreen presentation. A portrait report page can leave blank space beside it and its text can be too small for an audience. Consider displaying a relevant excerpt or presenting a source-created slide instead of shrinking a dense full page.",
+      "## Images are not editable document structure",
+      "You can rearrange slides and add annotations, but you cannot edit a sentence embedded inside a page picture as ordinary PowerPoint text. [PDF to Image](/pdf-to-image) is an alternative when you only need images to insert manually into an existing deck.",
+      "### Will tables become PowerPoint tables?",
+      "No. They remain part of the page image.",
+      "### Can I preserve animations from a PDF?",
+      "A static PDF does not supply the original presentation's animations to this workflow.",
+      "### What should I check before presenting?",
+      "Check readability on the actual display, not just a close-up on your laptop, and confirm permission to share the source material."
+    ]
+  },
+  {
+    "slug": "excel-to-pdf-print-ready",
+    "title": "Share Spreadsheet Values as PDF Without Expecting Exact Layout",
+    "excerpt": "Export XLSX, CSV or TSV values to a readable PDF. Check wrapping, cached formula results and why charts and original sheet styling are not retained.",
+    "category": "Tutorial",
+    "tools": [
+      "/excel-to-pdf",
+      "/pdf-to-excel"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "A PDF can make spreadsheet values convenient to share, but Docunova's conversion is not a reproduction of Excel's print layout. It reads worksheet values and produces readable, image-based pages without the original charts or styling.",
+      "## Prepare the spreadsheet",
+      "Check worksheet names, headings and calculation results in the source application. Formula values depend on cached results when present. Save an old XLS workbook as XLSX first rather than merely renaming its extension.",
+      "## Convert and review",
+      "1. Add an accepted XLSX, CSV or TSV source to [Excel to PDF](/excel-to-pdf).",
+      "2. Generate the PDF and download it.",
+      "3. Check every relevant worksheet and the first and last data rows.",
+      "4. Inspect long descriptions and wide rows for wrapping across extra lines or pages.",
+      "5. Compare totals and dates with the original spreadsheet before sending.",
+      "## When the native export is better",
+      "Use your spreadsheet application's PDF export if recipients need the exact printed layout, charts, cell colours or a carefully designed financial statement. Docunova's values-oriented output is more appropriate when a readable text representation is sufficient.",
+      "## A PDF does not replace the workbook",
+      "Keep the editable spreadsheet if formulas or calculations need updating. The image-based PDF output does not provide selectable text or spreadsheet formulas. [PDF to Excel](/pdf-to-excel) can approximate positioned text in other PDFs, but it cannot restore the full original workbook from this image output.",
+      "### Are formulas recalculated here?",
+      "Do not assume so. Check the source workbook's calculations and cached results before conversion.",
+      "### Will a chart be included?",
+      "Original charts and spreadsheet styling are not retained by this workflow.",
+      "### How should I verify a CSV import?",
+      "Check columns containing commas, quoted text and line breaks. A misplaced separator can change the meaning of an otherwise readable export."
+    ]
+  },
+  {
+    "slug": "powerpoint-to-pdf-handouts",
+    "title": "Make Text-Based PDF Handouts from a PPTX",
+    "excerpt": "Extract slide text into readable PDF pages. Understand why slide pictures, animations and exact design are not retained in this conversion.",
+    "category": "Tutorial",
+    "tools": [
+      "/powerpoint-to-pdf",
+      "/pdf-to-powerpoint"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "Docunova can extract a PPTX presentation's slide text into readable PDF pages. Use that for a text-oriented handout, not when the audience needs an exact visual copy of your slides.",
+      "## Choose the appropriate export",
+      "If a diagram, photograph or slide layout carries the lesson, use PowerPoint's native PDF export. If the important material is the written content, a text extraction can provide a simpler reading copy. Save legacy PPT files as PPTX first.",
+      "## Generate the handout",
+      "1. Add the presentation to [PowerPoint to PDF](/powerpoint-to-pdf).",
+      "2. Convert the slide text and download the PDF.",
+      "3. Compare the extracted material with the source slide sequence.",
+      "4. Check slides with long bullet lists or dense text.",
+      "5. Remove or explain references such as “see the chart” when the chart is absent from the handout.",
+      "## Do not assume one slide equals one PDF page",
+      "Slide text is read in presentation order, but long content can span additional pages. The output is image-based rather than selectable PDF text. Original pictures, slide design and animations are not retained.",
+      "## Keep the presentation as the master",
+      "A PDF handout is not a replacement for the editable deck. [PDF to PowerPoint](/pdf-to-powerpoint) creates page-image slides from PDFs; it does not recreate your original text boxes or animations.",
+      "### Will speaker notes appear?",
+      "Do not rely on notes being included unless you have checked the actual output. Inspect the material you intend students or colleagues to receive.",
+      "### Can I distribute copyrighted slide content?",
+      "Check your permission to share it. Conversion does not change ownership or licence restrictions.",
+      "### Why does the PDF look different?",
+      "This workflow extracts text rather than reproducing the slide appearance. Choose native presentation export when visual fidelity matters."
+    ]
+  },
+  {
+    "slug": "html-to-pdf-save-webpage",
+    "title": "Convert HTML Text to PDF: Know What Is Left Out",
+    "excerpt": "Paste HTML or add an HTML file to create a text-oriented PDF. Learn why CSS, images, scripts and the original webpage design are not reproduced.",
+    "category": "Tutorial",
+    "tools": [
+      "/html-to-pdf",
+      "/text-to-pdf"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "Converting HTML can give you a readable PDF of its text, but Docunova does not take a pixel-perfect screenshot of a live website. It strips HTML tags and writes the extracted text into a PDF.",
+      "## Start with the actual HTML",
+      "Use the input offered by [HTML to PDF](/html-to-pdf), such as pasted HTML or an accepted HTML file. A website address alone is not the same as its page source. Pages that load content through scripts may have little useful text in the initial HTML.",
+      "## Make the reading copy",
+      "1. Paste the HTML or add the supported source file.",
+      "2. Convert the extracted text to PDF.",
+      "3. Download and open the result.",
+      "4. Check headings, line breaks, table-like content and special characters.",
+      "5. Compare prices, dates and contact details with the source when the document is a receipt or report.",
+      "## What this conversion leaves out",
+      "Original CSS, images and page layout are not reproduced. External scripts are not executed. A styled invoice can therefore become a text-only representation that lacks its logo or alignment. Do not treat the result as a faithful record of every visual element on a website.",
+      "## Use another workflow when appearance matters",
+      "A browser's Print to PDF option may be more appropriate for preserving a page's print styling. Check that its print preview contains all required content. For plain notes rather than markup, [Text to PDF](/text-to-pdf) avoids unnecessary HTML preparation.",
+      "### Can this archive an interactive website?",
+      "No. Scripts and interactive behaviour are not preserved in the resulting document.",
+      "### Why is a picture missing?",
+      "The converter extracts text; it does not reproduce HTML images or remote assets.",
+      "### Can I share a private receipt safely?",
+      "Review its content and your sharing permission. Conversion is not anonymisation, and private account or AI features have separate handling described in [Privacy](/privacy)."
+    ]
+  },
+  {
+    "slug": "markdown-to-pdf-notes",
+    "title": "Turn Markdown Notes into a PDF You Can Review",
+    "excerpt": "Export basic Markdown headings and lists to PDF. Check code, tables, front matter and emphasis because complete Markdown styling is not supported.",
+    "category": "Tutorial",
+    "tools": [
+      "/markdown-to-pdf",
+      "/text-to-pdf"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "Markdown is convenient for writing study notes, but a PDF is easier to distribute as a fixed document. Docunova recognises basic headings and lists; it does not fully typeset every Markdown feature.",
+      "## Prepare a simple source",
+      "Remove front matter or editor-specific directives unless you want them visible as ordinary text. Review code blocks and tables, which can lose meaningful spacing when treated as simple text. If a diagram carries the explanation, do not expect a Markdown image reference to reproduce it automatically.",
+      "## Export and check",
+      "1. Paste your notes into [Markdown to PDF](/markdown-to-pdf).",
+      "2. Generate and download the PDF.",
+      "3. Compare the heading sequence and bullet structure with the notes.",
+      "4. Check symbols, indentation and line wrapping in code examples.",
+      "5. Read the output as a standalone handout to see whether missing formatting changes its meaning.",
+      "## Keep the editable Markdown",
+      "The Markdown file is still the master for revisions. Avoid correcting a PDF and leaving the source outdated. Use a descriptive title and a revision note in your actual content when readers need to distinguish versions.",
+      "## Understand the formatting boundary",
+      "Complex tables, embedded images and full Markdown styling are not reproduced. Inline emphasis markers can be removed rather than typeset. For a plain transcript, [Text to PDF](/text-to-pdf) may be sufficient; for publication-quality typesetting, use a renderer designed for the formatting you need.",
+      "### Does a successfully downloaded PDF mean all syntax was supported?",
+      "No. Inspect the visual result, particularly anything beyond simple headings and lists.",
+      "### Why did my table become hard to read?",
+      "A complex grid requires layout support beyond basic Markdown handling. Simplify it into labelled entries or choose another renderer.",
+      "### Can I include secrets in a code example?",
+      "Remove passwords, tokens and private identifiers before sharing any notes. File conversion does not remove them for you."
+    ]
+  },
+  {
+    "slug": "text-to-pdf-quick",
+    "title": "Make a Readable PDF from Plain Text Notes",
+    "excerpt": "Turn text into paginated PDF notes. Check wrapping, titles and character support instead of expecting every script or emoji to export correctly.",
+    "category": "Tutorial",
+    "tools": [
+      "/text-to-pdf",
+      "/markdown-to-pdf"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "Plain text notes can become a portable PDF without a word processor. A readable result still needs suitable line breaks, a clear title and a check that the font can represent your characters.",
+      "## Prepare the text",
+      "Remove irrelevant log entries or private identifiers before converting. Give the document a descriptive title rather than relying on the downloaded filename. Separate sections with clear headings and blank lines so a recipient can follow the material without your editor.",
+      "## Create the PDF",
+      "1. Paste the text into [Text to PDF](/text-to-pdf) and optionally enter a title.",
+      "2. Choose the available text-size setting.",
+      "3. Generate and download the document.",
+      "4. Check long lines, page breaks and the first and last paragraph.",
+      "5. Inspect special characters before distributing it.",
+      "## Character support matters",
+      "The built-in PDF font supports a limited character set. Some scripts and emoji may fail to export or display correctly. Use a document editor with an appropriate embedded font when those characters are essential; replacing important text with an inaccurate substitute is not a good workaround.",
+      "## Plain text is not rich layout",
+      "Tables made from spaces can wrap unexpectedly, and plain text does not carry Word-style page design. [Markdown to PDF](/markdown-to-pdf) can recognise basic headings and lists, but it also has limits for complex formatting.",
+      "### Will long text fit on one page?",
+      "The tool paginates content. Check page transitions instead of trying to shrink everything into an unreadable single page.",
+      "### Can I use this for a formal certificate or invoice?",
+      "Use a dedicated layout or document workflow when precise fields and appearance matter. A text dump is not a substitute for checking formal requirements.",
+      "### Should I keep the original notes?",
+      "Yes. The source text makes corrections easier and preserves characters or formatting that may not survive the PDF export."
+    ]
+  },
+  {
+    "slug": "pdf-to-epub-ebook",
+    "title": "Convert Text PDFs to EPUB for Easier Phone Reading",
+    "excerpt": "Make reflowable EPUB text from a selectable PDF. Check chapter order and understand why pictures, fixed layouts and scanned pages need another approach.",
+    "category": "Tutorial",
+    "tools": [
+      "/pdf-to-epub",
+      "/pdf-to-text"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "A text PDF can be awkward on a small phone because every page stays fixed at its original size. EPUB lets reading text reflow with the reader's font size, but conversion does not preserve the full PDF page design.",
+      "## Choose a suitable book",
+      "A mostly text-based report or book is a better candidate than a magazine, comic or illustrated manual. Check that the PDF contains selectable text. A scan needs recognition first, and recognition errors should be corrected before producing a reading copy.",
+      "## Convert and review",
+      "1. Open [PDF to EPUB](/pdf-to-epub) and add the source.",
+      "2. Generate and download the EPUB.",
+      "3. Open it in a compatible ebook reader.",
+      "4. Test font resizing and navigate through its content.",
+      "5. Compare headings, paragraph order, footnotes and the ending with the original.",
+      "## Reflow changes the page model",
+      "The result packages selectable text into an EPUB 3 ebook with navigation and metadata. Illustrations and original page design are not retained. A reference such as “the table on the next page” may no longer make sense when paragraphs reflow across screens.",
+      "## Keep the PDF for visual references",
+      "Retain the source when diagrams, equations or page numbers are important. [PDF to Text](/pdf-to-text) provides a plain transcript for inspection, but its extracted reading order also deserves review.",
+      "### Will every e-reader accept the file?",
+      "Use a reader or transfer workflow supporting the exported format. Device-specific library rules can differ.",
+      "### Is this suitable for comics?",
+      "Fixed-layout, image-led material is generally better kept as PDF or processed with a specialised ebook workflow.",
+      "### Can I redistribute the converted ebook?",
+      "Only if you have permission. Changing the file format does not change copyright or sharing restrictions."
+    ]
+  },
+  {
+    "slug": "pdf-to-png-or-jpg",
+    "title": "Choose PNG or JPG When Exporting PDF Pages",
+    "excerpt": "Export PDF page images for slides or sharing. Compare text clarity and file size, and check download behaviour without expecting editable page content.",
+    "category": "Tutorial",
+    "tools": [
+      "/pdf-to-png",
+      "/pdf-to-image"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "PDF pages can be exported as images for a slide deck, a thumbnail or a messaging attachment. Choose the format based on the page content and intended display size, then inspect the actual image rather than the PDF preview.",
+      "## PNG versus JPG",
+      "PNG avoids lossy re-encoding artefacts and can suit text, line drawings or screenshots. JPG often suits photographs and smaller attachments, but low quality can blur letters and fine lines. Neither format turns a page into editable text or vector artwork.",
+      "## Export a representative page first",
+      "1. Use [PDF to PNG](/pdf-to-png) for PNG output or [PDF to Image](/pdf-to-image) for its offered JPG and PNG options.",
+      "2. Add the PDF and choose the available rendering settings.",
+      "3. Generate the images and download the result using that tool's controls.",
+      "4. Check fine text at the final viewing size, not only at zoomed-in scale.",
+      "5. Inspect page order and names when handling a multi-page document.",
+      "## Understand the download controls",
+      "PDF to PNG's Download All action downloads individual PNG files, not a ZIP. Other converters can package results differently. Check what your browser actually saved before telling a colleague that one archive contains the complete document.",
+      "## Resolution has a cost",
+      "Higher rendering scale produces more pixels and can help readability at larger sizes, but increases processing and output size. It cannot recover detail missing from an original scan. Very large jobs depend on your device memory; split the task if needed.",
+      "### Can I edit the words in the image?",
+      "Not as PDF text. Use text extraction or the original editable source when you need to rewrite content.",
+      "### Does PNG always produce a small file?",
+      "No. Photo-heavy pages can be large as PNG. Compare actual dimensions, size and clarity.",
+      "### What should I check before posting publicly?",
+      "Check all visible personal information and your permission to share. An image export still contains the page's content."
+    ]
+  },
+  {
+    "slug": "pdf-to-text-extract",
+    "title": "Copy Text from a PDF and Check Its Reading Order",
+    "excerpt": "Extract a selectable PDF’s text to TXT. Review columns, page markers and tables, and use OCR only when the source lacks a text layer.",
+    "category": "Tutorial",
+    "tools": [
+      "/pdf-to-text",
+      "/ocr"
+    ],
+    "relatedPosts": [
+      "pdf-vs-word-comparison",
+      "ocr-technology",
+      "image-to-pdf-guide"
+    ],
+    "content": [
+      "If a PDF already contains selectable text, direct extraction is usually the simplest way to copy its words. The output can still have an unexpected reading order, especially in multi-column reports and tables.",
+      "## Test the source first",
+      "Try selecting a sentence in a PDF viewer. If the whole page behaves like a picture, ordinary text extraction may return little or nothing. [OCR PDF](/ocr) uses page images for AI recognition instead; that is a separate online workflow with accuracy and privacy considerations.",
+      "## Extract and compare",
+      "1. Add the document to [PDF to Text](/pdf-to-text).",
+      "2. Run extraction and download the text file.",
+      "3. Check page markers and compare the first and last passage with the PDF.",
+      "4. Review headings, column order and repeated headers.",
+      "5. Correct table alignment or broken words before using the transcript elsewhere.",
+      "## Do not treat a transcript as an exact reproduction",
+      "PDF text is positioned for display, not necessarily stored in natural reading sequence. Footnotes can appear before the paragraph they explain, and table columns can become disconnected. Inspect the source whenever a number or relationship matters.",
+      "## Use the right output for your task",
+      "For a spreadsheet, positioned extraction through PDF to Excel may be more useful, but it also requires manual cleanup. For a quotation, verify the exact wording and attribution against the original rather than quoting a damaged transcript.",
+      "### Why is the output empty?",
+      "The source may be scanned or have no usable text layer. Confirm this visually before assuming the file is broken.",
+      "### Will it copy images too?",
+      "A text export is not an archive of illustrations or full page design. Keep the PDF for visual references.",
+      "### Can I paste the text into an AI tool?",
+      "Only if you are authorised to share it with an online AI service. Review [Privacy](/privacy) and remove unnecessary confidential material first."
+    ]
+  }
+]

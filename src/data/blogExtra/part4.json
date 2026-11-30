@@ -1,0 +1,179 @@
+[
+  {
+    "slug": "compress-images-for-website",
+    "title": "Compress Website Images Without Blurring Important Details",
+    "excerpt": "Compare image quality and file size before posting photos online. Resize unnecessarily large images and inspect text, edges and product details.",
+    "category": "Tutorial",
+    "tools": [
+      "/compress-image",
+      "/resize-image"
+    ],
+    "relatedPosts": [
+      "image-to-pdf-guide",
+      "reduce-pdf-file-size",
+      "mobile-pdf-editing"
+    ],
+    "content": [
+      "A large camera photo can be unnecessary for a small website thumbnail. Reducing dimensions and adjusting compression are different operations; use each deliberately rather than repeatedly saving a low-quality copy.",
+      "## Start with the intended display size",
+      "Check how the image will appear on the page. A detailed product photo may need a larger version for inspection than a small profile picture. Keep an original so future edits do not accumulate compression artefacts.",
+      "## Compare quality and size",
+      "1. Use [Resize Image](/resize-image) if the source dimensions are unnecessarily large.",
+      "2. Add the image to [Compress Image](/compress-image).",
+      "3. Adjust quality using the available controls and compare the before-and-after sizes.",
+      "4. Download the result and inspect lettering, edges and fine product details.",
+      "5. Check the actual website on a phone and a larger screen after replacing the image.",
+      "## What compression cannot fix",
+      "A blurry photograph remains blurry after compression. Lower quality may create new artefacts around text or edges. Size savings depend on the source and encoding, so a fixed reduction should not be expected.",
+      "## Keep the customer’s question in view",
+      "For a product page, the image must still reveal the object clearly. A tiny file that hides texture, condition or a serial label can be less useful than a slightly larger readable image. Remove personal information from the frame before posting.",
+      "### Does the smallest file give the best result?",
+      "Not necessarily. Choose a balance between clarity and size based on the image's purpose.",
+      "### Should I compress screenshots like photographs?",
+      "Screenshots with small text can show artefacts quickly. Compare PNG and other offered formats where appropriate.",
+      "### Can I enlarge a small photo first?",
+      "Resizing upward cannot recover detail that was never captured. Use a higher-quality original instead."
+    ]
+  },
+  {
+    "slug": "resize-photo-for-exam-form",
+    "title": "Resize an Exam-Form Photo Without Guessing the Rules",
+    "excerpt": "Check a form’s required pixels, format and file size. Crop and resize a photo in the right order, then inspect the uploaded preview before submitting.",
+    "category": "Tutorial",
+    "tools": [
+      "/resize-image",
+      "/crop-image",
+      "/compress-image"
+    ],
+    "relatedPosts": [
+      "image-to-pdf-guide",
+      "reduce-pdf-file-size",
+      "mobile-pdf-editing"
+    ],
+    "content": [
+      "Exam and job portals can set different requirements for a photo and a signature. Read the current notice for each upload field rather than copying dimensions from an unrelated application.",
+      "## Separate shape, dimensions and file size",
+      "Aspect ratio describes the image's shape; pixels describe its dimensions; KB describes the encoded file size. Matching one does not ensure the others are correct. Write down all three requirements and the accepted file extension before processing.",
+      "## Prepare the photo in order",
+      "1. Use [Crop Image](/crop-image) to keep the required area without cutting off important features.",
+      "2. Open [Resize Image](/resize-image) and set the required width and height.",
+      "3. Check that the subject is not stretched by an incorrect aspect ratio.",
+      "4. If the file exceeds the portal's size limit, try [Compress Image](/compress-image) and inspect clarity again.",
+      "5. Upload the reviewed result and confirm the portal's preview before submitting.",
+      "## Avoid acceptance shortcuts",
+      "Do not crop away a required signature stroke or compress until the face becomes unrecognisable. If the original is dark, blurred or poorly framed, taking a new photo may be safer than forcing it through several edits. The receiving organisation decides whether the image meets its rules.",
+      "### Are there universal dimensions for exam photos?",
+      "No. Use the notice for the specific form and application year.",
+      "### Will resizing guarantee the right KB size?",
+      "No. Dimensions and encoding both affect size. Check the saved file's actual size.",
+      "### Can I use the photo settings for a signature too?",
+      "Only if the portal says so. Signatures often have separate proportions, limits and content requirements."
+    ]
+  },
+  {
+    "slug": "summarize-long-pdf-with-ai",
+    "title": "Use AI Summaries as a Reading Aid, Not a Replacement",
+    "excerpt": "Prepare document text for an AI summary and verify its key points against the original. Check numbers, exceptions and confidential content first.",
+    "category": "Feature Guide",
+    "tools": [
+      "/ai-summarizer",
+      "/pdf-to-text"
+    ],
+    "relatedPosts": [
+      "image-to-pdf-guide",
+      "reduce-pdf-file-size",
+      "mobile-pdf-editing"
+    ],
+    "content": [
+      "An AI summary can help you locate the main ideas in a long report, but it can omit qualifications or misstate a number. Use it to organise your reading, not to replace the source when an important decision depends on exact wording.",
+      "## Prepare appropriate input",
+      "Docunova's summarizer accepts pasted text. If your document has selectable text, [PDF to Text](/pdf-to-text) can provide a transcript; review reading order before using it. A scan needs OCR and additional proofreading. Do not paste private material you are not authorised to send to an online AI service.",
+      "## Generate and check the summary",
+      "1. Open [AI Summarizer](/ai-summarizer) and paste the relevant text.",
+      "2. Run the tool with the available controls.",
+      "3. Read the returned summary alongside the source.",
+      "4. Verify amounts, percentages, names, dates and any statement presented as a conclusion.",
+      "5. Add missing exceptions or context to your own notes before relying on them.",
+      "## Check what is missing, not only what is present",
+      "A report may say a recommendation applies only to a small sample or depends on future funding. A fluent summary can leave out that condition. For contracts or medical material, consult the original and an appropriate professional rather than allowing a summary to decide the meaning.",
+      "## Privacy and availability",
+      "Submitted text is sent to an AI service. Sign-in and request limits may apply; see [Privacy](/privacy) for provider and account handling. Keep your own source and reviewed notes independently of a generated response.",
+      "### Does the model verify facts externally?",
+      "Do not assume so. Compare the response with the text you supplied and reliable sources where needed.",
+      "### Can it summarise a PDF just from its filename?",
+      "A filename is not the document content. Prepare the actual text through the supported input workflow.",
+      "### What if the result sounds convincing but differs from the source?",
+      "Trust the verified source, correct your notes and avoid redistributing the error."
+    ]
+  },
+  {
+    "slug": "create-invoice-for-freelancers",
+    "title": "Create an INR Invoice and Verify Its Line Items",
+    "excerpt": "Enter sender, client and item details to make an invoice PDF. Check quantities and totals, and understand that this tool does not calculate tax.",
+    "category": "Tutorial",
+    "tools": [
+      "/invoice-generator"
+    ],
+    "relatedPosts": [
+      "image-to-pdf-guide",
+      "reduce-pdf-file-size",
+      "mobile-pdf-editing"
+    ],
+    "content": [
+      "A simple invoice should make it clear who is billing whom, what work was supplied and how the amount was calculated. Docunova's invoice generator creates a PDF from the details you enter; tax is not calculated by this workflow.",
+      "## Prepare the billing details",
+      "Check the client name, invoice number, date and agreed work description. Keep invoice numbering consistent with your own records. Do not invent a tax registration number or a statutory declaration; consult an accountant when a particular tax invoice format is required.",
+      "## Create the invoice",
+      "1. Open [Invoice Generator](/invoice-generator).",
+      "2. Enter sender, client, invoice number and date.",
+      "3. Add an accurate description, quantity and price for each item.",
+      "4. Generate and download the PDF.",
+      "5. Compare each line and the final total with the agreed quotation or contract.",
+      "## Review the exported file",
+      "The PDF uses INR text for currency. Do not expect the rupee symbol to appear exactly as it does in the on-screen interface. Check the final file, not only the preview: names, decimal amounts and descriptions should be readable and complete.",
+      "## Handle tax and payment terms separately",
+      "The displayed total does not establish that all taxes, discounts or legally required invoice fields have been handled. Confirm the requirements for your business with a qualified accountant. Keep a record of the invoice you sent and avoid silently altering that version after delivery.",
+      "### Does the tool calculate GST?",
+      "No. This workflow does not calculate tax. Use a suitable accounting system if you need tax calculations and statutory reporting.",
+      "### Should quantity and price be checked even for one item?",
+      "Yes. A misplaced zero can change the total substantially, and an empty description makes the charge harder to understand.",
+      "### Can I use another currency?",
+      "This documented workflow outputs INR amounts. Do not relabel them as another currency without a supported, correctly calculated workflow. [Help](/help) can assist with generation issues."
+    ]
+  },
+  {
+    "slug": "batch-certificates-for-events",
+    "title": "Make Event Certificates and Check Every Recipient’s Name",
+    "excerpt": "Prepare event details and recipient names for certificate generation. Review the multi-page PDF, spelling and design before printing or sharing.",
+    "category": "Productivity",
+    "tools": [
+      "/certificate-maker"
+    ],
+    "relatedPosts": [
+      "image-to-pdf-guide",
+      "reduce-pdf-file-size",
+      "mobile-pdf-editing"
+    ],
+    "content": [
+      "Certificates for a class or event can be generated from a recipient list, but spelling mistakes are still easy to distribute at scale. Prepare the list before generating, then inspect the actual pages rather than assuming the first preview covers every recipient.",
+      "## Clean the list before generation",
+      "Confirm the spelling each recipient uses and remove accidental duplicates or blank entries. Check the event title, date and issuer details with the organiser. A participation certificate should not imply an accreditation or qualification the event does not provide.",
+      "## Generate and review",
+      "1. Open [Certificate Maker](/certificate-maker) and choose the available design.",
+      "2. Enter the event details and recipient names.",
+      "3. Generate and download the certificate output.",
+      "4. Review every recipient page, especially long names and punctuation.",
+      "5. Print one sample before producing the full set.",
+      "## Understand the output package",
+      "The batch output is one multi-page PDF rather than separate PDFs per recipient. If recipients should receive only their own certificate, separate the appropriate pages before sharing. Sending the entire batch can disclose the full recipient list unnecessarily.",
+      "## Check the final appearance",
+      "Long names can need different treatment from short sample names. Inspect the longest names at print size, check signatures or issuer text where present, and avoid claiming the certificate has a legal or accreditation status merely because it looks formal.",
+      "### Can I assume each person gets a separate download?",
+      "No. Check the actual output and split a reviewed copy when individual distribution is required.",
+      "### What if a name is wrong after generation?",
+      "Correct the recipient source and regenerate rather than editing your only record without tracking the correction.",
+      "### How do I send one page from the batch?",
+      "Use [Extract Pages](/extract-pages) to make a separate selection, then confirm it contains only the intended recipient's certificate."
+    ]
+  }
+]
