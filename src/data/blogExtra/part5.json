@@ -1,0 +1,342 @@
+[
+  {
+    "slug": "pdf-se-page-kaise-hataye",
+    "title": "PDF Se Blank Ya Extra Page Kaise Hataye",
+    "excerpt": "PDF se blank, duplicate ya extra pages hatane ka seedha tarika. Sahi pages select karein aur download ki hui copy ko bhejne se pehle check karein.",
+    "category": "Hindi",
+    "tools": [
+      "/remove-pages",
+      "/extract-pages"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "Scanner se banaye PDF mein har page ke baad blank reverse side aa sakti hai. Aise pages hatane ke liye original ko overwrite na karein; ek nayi copy banayein aur uska content check karein.",
+      "## Pehle pages pehchanein",
+      "Thumbnail mein blank lagne wale page par halka stamp ya signature ho sakta hai. Printed page number aur PDF mein page ki position bhi alag ho sakti hai, kyunki cover aur index ko bhi PDF ginta hai. Sirf number dekhkar selection na karein.",
+      "## Extra pages hatane ke steps",
+      "1. [Remove Pages](/remove-pages) kholkar PDF add karein.",
+      "2. Jin pages ko hatana hai unhe select karein. Dhyan rahe: yahan unwanted pages chunne hain, rakhne wale pages nahi.",
+      "3. Operation chalayein aur nayi PDF download karein.",
+      "4. Download ko alag viewer mein kholkar first page, last page aur removal ke aas-paas ka content dekhein.",
+      "## Sirf kuch pages chahiye toh",
+      "Agar bade bundle se ek invoice hi bhejna hai, [Extract Pages](/extract-pages) mein rakhne wale pages select karna aasaan ho sakta hai. Invoice ka second page, payment details ya terms chhoot na jayein.",
+      "### Kya original delete hoga?",
+      "Device par rakha original nahi badalta. Use sambhalkar rakhein, taaki galat selection hone par dobara copy bana sakein.",
+      "### Kya confidential naam bhi hat jayega?",
+      "Sirf selected page hata hai. Wahi naam dusre pages mein ho sakta hai; bachi hui PDF ko search aur visually check karein.",
+      "### Kya links aur forms check karne padenge?",
+      "Haan. Page removal ke baad document-wide links, bookmarks ya forms ki working alag ho sakti hai. [Help](/help) mein tool ke sawaal pooch sakte hain."
+    ]
+  },
+  {
+    "slug": "pdf-me-page-number-kaise-dale",
+    "title": "PDF Mein Page Number Kaise Dale — Order Pehle Check Karein",
+    "excerpt": "Report ya assignment PDF par numbering lagayein. Pehle page order final karein, phir number placement aur footer overlap download mein check karein.",
+    "category": "Hindi",
+    "tools": [
+      "/add-page-numbers",
+      "/organize-pdf"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "Assignment ya report mein page number lagane se reader ko sahi section dhoondhne mein madad milti hai. Lekin numbering se pehle pages ka order final hona chahiye; baad mein pages badalne par stamped numbers apne aap update nahi hote.",
+      "## Cover aur appendix ka dhyan rakhein",
+      "College ya office ka format check karein. Cover, index aur appendix ki numbering alag ho sakti hai. Agar document mein pehle se number print hain, naya number lagakar confusion na banayein.",
+      "## Number lagane ka tarika",
+      "1. [Add Page Numbers](/add-page-numbers) mein PDF add karein.",
+      "2. Page par dikh rahe numbering aur placement options chunnein.",
+      "3. Footer, signature aur text ke paas number ki jagah check karein.",
+      "4. Numbers apply karke file download karein.",
+      "5. First page, last page aur sabse kam margin wale page ko zoom par dekhein.",
+      "## Order galat ho toh",
+      "Pehle [Organize PDF](/organize-pdf) se sequence sahi karein. Alag files ko ek report banana ho toh merge pehle karein, numbering baad mein. Printed contents page ke references bhi manually verify karne padenge.",
+      "### Kya numbering automatic contents page bana degi?",
+      "Nahi. Table of contents ke references ko alag check aur source mein update karein.",
+      "### Numbers baad mein kaise hataun?",
+      "Unnumbered original rakhein. Stamped number exported page content ka hissa hota hai; nayi numbering uske upar na lagayein.",
+      "### Print mein number cut raha hai?",
+      "Print preview aur binding margin check karein. Screen par theek dikhne wali position paper par edge ke bahut paas ho sakti hai. [Help](/help) se operation sambandhi madad mil sakti hai."
+    ]
+  },
+  {
+    "slug": "pdf-par-watermark-kaise-lagaye",
+    "title": "PDF Par DRAFT Ya Confidential Watermark Kaise Lagaye",
+    "excerpt": "PDF par readable watermark lagane ka tarika aur uski limitations. Watermark ko password protection ya sensitive text ki redaction na samjhein.",
+    "category": "Hindi",
+    "tools": [
+      "/add-watermark",
+      "/protect-pdf"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "Watermark se aap bata sakte hain ki document draft hai ya kisi particular client ke liye hai. Yeh visible label hai, document kholne se rokne wala security control nahi.",
+      "## Chhota aur saaf label chunnein",
+      "DRAFT, REVIEW COPY ya client ka naam kaafi ho sakta hai. Bahut lamba watermark paragraphs ko padhna mushkil bana sakta hai. Public file par apna phone ya email tabhi likhein jab woh sach mein public rehna chahiye.",
+      "## Watermark apply karein",
+      "1. [Add Watermark](/add-watermark) mein PDF add karein.",
+      "2. Label likhein aur available size, angle aur opacity settings adjust karein.",
+      "3. Apply karke nayi file download karein.",
+      "4. Light aur dark pages, footnotes, stamps aur signatures check karein.",
+      "5. Print ke liye bhejna ho toh ek sample page print karke dekhein.",
+      "## Security ke liye sahi tool",
+      "File kholne ke liye password chahiye toh [Protect PDF](/protect-pdf) use karein. Private number ya naam ko hatana ho toh suitable redaction workflow chahiye. CONFIDENTIAL likhne se underlying text nahi chhupta aur copying nahi rukti.",
+      "### Kya watermark ownership prove karta hai?",
+      "Yeh ek label ya claim dikhata hai, independent legal proof nahi. Original records aur permissions alag matter karte hain.",
+      "### Clean final copy kaise banaun?",
+      "Unwatermarked master rakhein. Approval ke baad usse final banayein; stamped watermark hatane par depend na karein.",
+      "### Kya faint watermark har printer par dikhega?",
+      "Nahi zaroori. Paper, printer settings aur page colours ke hisaab se visibility badal sakti hai. Preview ke saath sample print dekhein; [Help](/help) bhi available hai."
+    ]
+  },
+  {
+    "slug": "pdf-par-sign-kaise-kare",
+    "title": "PDF Par Apna Signature Kaise Lagaye Aur Verify Karein",
+    "excerpt": "PDF mein apna signature position karein aur downloaded copy check karein. Signature image aur certificate-based digital signature ka farq samjhein.",
+    "category": "Hindi",
+    "tools": [
+      "/sign-pdf",
+      "/pdf-filler"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "PDF par apna signature lagane ke liye poora document print aur scan karna zaroori nahi. Lekin receiver kis tarah ka signature accept karta hai, yeh pehle confirm karein; visible signature aur digital certificate ek cheez nahi hain.",
+      "## Form pehle complete karein",
+      "Naam, date, address aur declaration ko padhkar verify karein. Galat ya incomplete form par sign karke baad mein content badalna risky ho sakta hai. Zarurat ho toh [PDF Filler](/pdf-filler) se missing answers complete karein.",
+      "## Signature lagane ke steps",
+      "1. [Sign PDF](/sign-pdf) mein document add karein.",
+      "2. Tool mein available method se apna signature create karein.",
+      "3. Signature ko sahi jagah position karein, date ya important text ke upar nahi.",
+      "4. File download karke alag viewer mein kholein.",
+      "5. Har required signature location aur page readability check karein.",
+      "## Isse kya nahi milta",
+      "Signature image stamp karne se certificate-based verification ya tamper-evident audit trail nahi banta. Kisi aur ka signature bina permission use na karein. Signed document ko sahi recipient aur suitable channel se share karein.",
+      "### Kya har office yeh signature accept karega?",
+      "Nahi kaha ja sakta. Receiver ke instructions mein certificate signing ya original paper signature maanga ho sakta hai.",
+      "### Phone par placement kaise check karun?",
+      "Zoom karke signature area dekhein aur downloaded file dobara kholein. Chhote preview mein alignment galti chhoot sakti hai.",
+      "### Unsigned copy rakhni chahiye?",
+      "Haan. Correction ke liye source useful hai. Account aur file handling ki alag details [Privacy](/privacy) mein dekhein; har site activity ko local processing na samjhein."
+    ]
+  },
+  {
+    "slug": "photo-resize-online-form-ke-liye",
+    "title": "Online Form Ke Liye Photo Aur Signature Resize Kaise Karein",
+    "excerpt": "Photo ke pixels, format aur KB limit alag check karein. Crop aur resize ke baad saved image aur portal preview ko form submit karne se pehle dekhein.",
+    "category": "Hindi",
+    "tools": [
+      "/resize-image",
+      "/crop-image",
+      "/compress-image"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "Online form mein photo aur signature ke rules alag ho sakte hain. Ek portal ki dimensions dusre form par apply na karein; current notice se width, height, format aur file-size limit note karein.",
+      "## Pixels aur KB alag hain",
+      "Pixels image ke dimensions hain, jabki KB encoded file ka size hai. Sahi width-height hone ke bawajood file badi ho sakti hai. Aspect ratio shape batata hai; galat ratio se face ya signature stretch ho sakta hai.",
+      "## Sahi sequence follow karein",
+      "1. [Crop Image](/crop-image) se required area rakhein; face ya signature strokes na kaatein.",
+      "2. [Resize Image](/resize-image) mein required dimensions set karein.",
+      "3. Download karke image ka size aur shape verify karein.",
+      "4. KB limit se upar ho toh [Compress Image](/compress-image) try karein aur clarity dobara dekhein.",
+      "5. Portal par upload karke uska preview check karein, phir submit karein.",
+      "## Poor original ka shortcut nahi",
+      "Blurred ya dark photo ko baar-baar resize karne se original detail wapas nahi aati. Naya clear photo lena better ho sakta hai. Sirf size limit ke liye chehra unrecognisable na banayein.",
+      "### Kya sab exams ke photo rules same hote hain?",
+      "Nahi. Usi form aur application year ka official notice dekhein.",
+      "### Kya photo ki settings signature par bhi use karun?",
+      "Sirf tab jab notice dono ke same rules de. Signature ka ratio aur KB limit alag ho sakta hai.",
+      "### File chhoti hai phir bhi reject kyun hui?",
+      "Format, dimensions, content ya portal ki doosri conditions galat ho sakti hain. Error ko notice se compare karein; acceptance receiver decide karta hai."
+    ]
+  },
+  {
+    "slug": "jpg-ko-png-kaise-banaye",
+    "title": "JPG Ko PNG Banane Se Kya Badalta Hai?",
+    "excerpt": "JPG ko PNG mein convert karein aur output ka size check karein. Format badalne se lost detail ya transparent background apne aap wapas nahi aata.",
+    "category": "Hindi",
+    "tools": [
+      "/jpg-to-png",
+      "/png-to-jpg"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "JPG ko PNG banana useful ho sakta hai jab kisi editor ya upload field ko PNG chahiye. Lekin conversion photo ki lost detail recover nahi karta aur solid background ko automatically transparent nahi banata.",
+      "## Format ka kaam samjhein",
+      "PNG lossless re-encoding support karta hai, jabki JPG mein lossy compression artefacts ho sakte hain. Existing JPG ki blockiness PNG banane ke baad bhi reh sakti hai. Photos ka PNG output aksar bada hota hai, isliye actual file size check karein.",
+      "## Convert aur compare karein",
+      "1. [JPG to PNG](/jpg-to-png) mein JPG add karein.",
+      "2. Available settings ke saath convert karein.",
+      "3. Download ko image viewer mein kholein.",
+      "4. Fine details aur original dimensions compare karein.",
+      "5. Target app ya form mein format aur size requirement verify karein.",
+      "## Reverse conversion ka trade-off",
+      "[PNG to JPG](/png-to-jpg) transparency preserve nahi karta, kyunki JPG format transparent background support nahi karta. Transparent logo ko JPG mein badalte waqt result ka background dekhein. Text screenshots mein low quality se letters ke aas-paas artefacts aa sakte hain.",
+      "### Kya PNG banate hi background remove ho jayega?",
+      "Nahi. Transparency support aur background removal alag cheezein hain.",
+      "### Kya quality improve hogi?",
+      "Format change pehle se missing detail create nahi karta. Future lossy resaving avoid karne mein PNG useful ho sakta hai.",
+      "### Kya original delete kar sakta hoon?",
+      "Original rakhein, especially jab baad mein dusre formats chahiye hon. Conversion ki issue ho toh [Help](/help) mein format aur problem explain karein."
+    ]
+  },
+  {
+    "slug": "word-ko-pdf-kaise-banaye",
+    "title": "DOCX Ko PDF Kaise Banaye — Layout Ki Limitations",
+    "excerpt": "DOCX text se readable PDF banayein. Samjhein ki original images aur styling preserve nahi hoti aur image-based output mein text select nahi hota.",
+    "category": "Hindi",
+    "tools": [
+      "/word-to-pdf"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "Docunova ka Word to PDF tool DOCX ka text read karke paginated PDF banata hai. Yeh Word ke exact page layout ka export nahi hai, isliye formal letter ya designed report bhejne se pehle output check karna zaroori hai.",
+      "## Source taiyaar karein",
+      "Old DOC file ko Word ya compatible editor mein DOCX ke roop mein save karein. Sirf extension rename karna conversion nahi hai. Source mein headings, paragraph order aur spelling verify karein.",
+      "## PDF generate karein",
+      "1. [Word to PDF](/word-to-pdf) mein supported DOCX add karein.",
+      "2. Conversion chalakar PDF download karein.",
+      "3. First aur last paragraph ko source se match karein.",
+      "4. Page breaks, special characters aur long paragraphs check karein.",
+      "5. Receiver ko jo chahiye, woh content output mein hai ya nahi confirm karein.",
+      "## Exact design chahiye toh",
+      "Is workflow mein original pictures, layout aur styling preserve nahi hoti. Output image-based hai, isliye text select ya copy nahi hota. Letterhead, table layout ya accessible selectable text chahiye toh Word ka native PDF export zyada appropriate ho sakta hai.",
+      "### Kya logo aur photos bhi aayenge?",
+      "Original images is text-extraction workflow mein retain nahi hote. Native export use karein jab visuals important hon.",
+      "### Kya output edit kar sakta hoon?",
+      "Corrections source DOCX mein karein aur dobara export karein. Image-based PDF editable Word document ki jagah nahi leta.",
+      "### Formal submission se pehle kya check karun?",
+      "Page count, dates, signature area aur receiver ki format requirements check karein. Account aur file handling ki details [Privacy](/privacy) mein aur operation ki madad [Help](/help) mein milti hai."
+    ]
+  },
+  {
+    "slug": "pdf-ko-jpg-kaise-banaye",
+    "title": "PDF Ke Pages Ko JPG Images Kaise Banaye",
+    "excerpt": "PDF pages ko image format mein export karein. Resolution, clarity aur page order check karein; image ke andar ka text editable nahi hota.",
+    "category": "Hindi",
+    "tools": [
+      "/pdf-to-image",
+      "/pdf-to-png"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "PDF page ko image banakar slide, message ya thumbnail mein use kar sakte hain. Har page ek picture banega; uske words normal editable text ki tarah nahi rahenge.",
+      "## Output ka purpose decide karein",
+      "Phone par share karne aur bade display par dikhane ke liye resolution ki need alag hoti hai. Higher scale zyada pixels banata hai, lekin processing aur size bhi badha sakta hai. Poor scan mein jo detail missing hai woh render karke wapas nahi aati.",
+      "## Pages export karein",
+      "1. [PDF to Image](/pdf-to-image) mein PDF add karein.",
+      "2. Available format aur resolution options chunnein.",
+      "3. Conversion ke baad page images download karein.",
+      "4. Browser ne jo files save ki hain, unka page count aur order check karein.",
+      "5. Final viewing size par small text aur numbers read karke dekhein.",
+      "## PNG kab dekhna chahiye",
+      "Text, diagrams aur fine lines ke liye [PDF to PNG](/pdf-to-png) ka output compare kar sakte hain. PNG ka Download All individual files download karta hai, ZIP nahi. Har converter ka package ek jaisa assume na karein.",
+      "### Kya words edit kar paunga?",
+      "Image ke words PDF text boxes nahi hain. Wording badalni ho toh original editable source use karein.",
+      "### Kya JPG always small hoga?",
+      "Size content aur settings par depend karta hai. Actual file size aur clarity compare karein.",
+      "### Public share karne se pehle kya dekhein?",
+      "Har page mein private details aur sharing permission check karein. Format change se sensitive content remove nahi hota; [Privacy](/privacy) handling ko explain karta hai."
+    ]
+  },
+  {
+    "slug": "excel-ko-pdf-kaise-banaye",
+    "title": "Excel Values Ko PDF Kaise Banaye — Charts Ka Dhyan Rakhein",
+    "excerpt": "XLSX ya supported text-table file ke values ko PDF banayein. Formulas, wrapping aur original chart layout ki limitations output mein check karein.",
+    "category": "Hindi",
+    "tools": [
+      "/excel-to-pdf",
+      "/pdf-to-excel"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "Spreadsheet ke values PDF mein bhejne hain toh Docunova ka Excel to PDF useful ho sakta hai. Lekin yeh Excel ke exact print layout, charts aur styling ko reproduce nahi karta.",
+      "## Workbook pehle verify karein",
+      "Sheet names, totals aur formula results source application mein check karein. Cached formula results available hone par use kiye jaate hain; recalculation automatically hone ka assumption na rakhein. Old XLS ko XLSX mein save karein.",
+      "## Conversion ka tarika",
+      "1. [Excel to PDF](/excel-to-pdf) mein accepted XLSX, CSV ya TSV input add karein.",
+      "2. Generate karke PDF download karein.",
+      "3. Har required worksheet ka content check karein.",
+      "4. Long rows ke wrapping aur page transitions dekhein.",
+      "5. Dates, decimal values aur total ko original se compare karein.",
+      "## Kab native export use karein",
+      "Charts, exact cells ka alignment ya formal financial statement chahiye toh spreadsheet application ka PDF export use karein. Docunova ka output values-oriented aur image-based hai, ismein selectable text ya original workbook formulas nahi milte.",
+      "### Kya PDF se formulas restore ho jayenge?",
+      "Nahi. [PDF to Excel](/pdf-to-excel) positioned text ko approximate rows mein export karta hai; original workbook structure wapas nahi banata.",
+      "### CSV ka data galat columns mein aa raha hai?",
+      "Commas, quoted text aur line breaks source mein check karein. Ek separator ki galti readable output ka meaning bhi badal sakti hai.",
+      "### Master kaunsi file rakhein?",
+      "Editable workbook master rakhein, taaki calculations update aur verify ho sakein. Tool issue ke liye [Help](/help) mein source format batayein, confidential data unnecessary share na karein."
+    ]
+  },
+  {
+    "slug": "pdf-pages-ka-order-kaise-badle",
+    "title": "Scanned PDF Ke Pages Ka Order Kaise Sahi Karein",
+    "excerpt": "PDF thumbnails se reading sequence sahi karein. Merge mein whole files ka order badalta hai; individual pages ke liye Organize PDF use karein.",
+    "category": "Hindi",
+    "tools": [
+      "/organize-pdf",
+      "/merge",
+      "/reverse-pdf"
+    ],
+    "relatedPosts": [
+      "pdf-kaise-merge-karein",
+      "pdf-split-kaise-karein",
+      "image-ko-pdf-banayein"
+    ],
+    "content": [
+      "Do batches mein scan ki hui file mein pages ka order mix ho sakta hai. Pehle intended reading sequence pehchanein, phir thumbnails ko us order mein arrange karein aur downloaded file verify karein.",
+      "## Page map banayein",
+      "Cover, index, main report aur signature page ki position note karein. Printed numbers na hon toh headings se identify karein. Duplicate page aur missing page ko reorder karne se pehle alag samjhein.",
+      "## Order change karein",
+      "1. [Organize PDF](/organize-pdf) mein PDF add karein.",
+      "2. Available controls se thumbnails ko required sequence mein move karein.",
+      "3. Sideways pages ya duplicates ko content check karke correct karein.",
+      "4. Export karke saved file alag viewer mein kholein.",
+      "5. Continuing sentences, tables aur attachments ka sequence padhein.",
+      "## Merge aur organize ka farq",
+      "[Merge PDF](/merge) input files ka order badalta hai, ek file ke andar individual pages ka nahi. Puri file last-to-first hai toh [Reverse PDF](/reverse-pdf) simple option ho sakta hai. Sirf kuch pages mixed hain toh organize use karein.",
+      "### Kya missing page wapas aa jayega?",
+      "Nahi. Tool sirf present pages arrange karta hai. Missing scan sender ya original paper se lena padega.",
+      "### Printed numbering bhi update hogi?",
+      "Nahi. Existing page numbers aur contents references ko separately check karein. Order final hone ke baad hi nayi numbering lagayein.",
+      "### Final check kya hai?",
+      "Downloaded PDF ka first-last page, sequence aur important links dekhein. Original ko tab tak rakhein jab tak complete final version confirm nahi hota."
+    ]
+  }
+]
