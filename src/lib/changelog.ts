@@ -11,6 +11,16 @@ export interface ChangelogEntry {
 /** Newest first. Only list changes that actually shipped in the app. */
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: "2026-12-01",
+    title: "50 new how-to articles",
+    tags: ["feature", "accuracy"],
+    items: [
+      "Added 35 English and 15 Hinglish guides for specific tools, each with steps, honest limitations and short FAQs.",
+      "Articles link to the tools they describe and list related reading.",
+      "Removed an unsupported \"90% smaller\" promise from two older article titles.",
+    ],
+  },
+  {
     date: "2026-11-18",
     title: "Premium with real benefits",
     tags: ["feature", "accuracy"],

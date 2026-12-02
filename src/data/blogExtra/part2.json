@@ -280,7 +280,7 @@
       "## Avoid accidental extra sharing",
       "Rename the finished file clearly and remove the oversized attachment from your draft email before adding the reviewed copy. Open the actual attached file if your email client allows it. A similarly named original is easy to send by mistake.",
       "### Why did Less barely change the size?",
-      "An already efficient, text-only PDF may have little redundant information. Repeated compression does not create an unlimited reduction.",
+      "An already efficient, text-only PDF may have little redundant information. Compressing the same file again usually does not keep reducing it.",
       "### Does Split make one PDF per page?",
       "The current workflow extracts selected pages into one new PDF in original order. Repeat selections if separate attachments are needed.",
       "### Where is processing performed?",

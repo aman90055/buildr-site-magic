@@ -96,7 +96,7 @@
   <url><loc>https://docunova.online/letter-writer</loc><lastmod>2026-09-15</lastmod><changefreq>weekly</changefreq><priority>0.75</priority></url>
 
   <!-- Blog -->
-  <url><loc>https://docunova.online/blog</loc><lastmod>2026-09-15</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
+  <url><loc>https://docunova.online/blog</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>
   <url><loc>https://docunova.online/blog/ai-powered-compression</loc><lastmod>2026-09-15</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://docunova.online/blog/merge-pdfs-guide</loc><lastmod>2026-09-15</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://docunova.online/blog/ocr-technology</loc><lastmod>2026-09-15</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
@@ -113,6 +113,58 @@
   <url><loc>https://docunova.online/blog/pdf-forms-guide</loc><lastmod>2026-09-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://docunova.online/blog/pdf-seo-optimization</loc><lastmod>2026-09-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://docunova.online/blog/mobile-pdf-editing</loc><lastmod>2026-09-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Tool guide articles (added 2026-12-01) -->
+  <url><loc>https://docunova.online/blog/remove-pages-from-pdf</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/extract-pages-from-pdf</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/reorder-pdf-pages</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/rotate-pdf-pages-permanently</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/add-page-numbers-to-pdf</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/add-watermark-to-pdf</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/crop-pdf-margins</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/flatten-pdf-forms</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/grayscale-pdf-for-printing</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/edit-pdf-metadata</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/sign-pdf-online</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/fill-pdf-forms-online</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/redact-pdf-sensitive-information</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/compare-pdf-versions</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/repair-damaged-pdf</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-to-pdfa-for-archiving</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/password-protect-pdf-before-emailing</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-file-too-large-for-email</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/compress-pdf-for-online-form-upload</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/scanned-pdf-to-searchable-text</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-to-excel-tables</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-to-powerpoint-slides</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/excel-to-pdf-print-ready</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/powerpoint-to-pdf-handouts</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/html-to-pdf-save-webpage</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/markdown-to-pdf-notes</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/text-to-pdf-quick</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-to-epub-ebook</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-to-png-or-jpg</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-to-text-extract</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/compress-images-for-website</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/resize-photo-for-exam-form</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/summarize-long-pdf-with-ai</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/create-invoice-for-freelancers</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/batch-certificates-for-events</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-se-page-kaise-hataye</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-me-page-number-kaise-dale</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-par-watermark-kaise-lagaye</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-par-sign-kaise-kare</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/photo-resize-online-form-ke-liye</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/jpg-ko-png-kaise-banaye</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/word-ko-pdf-kaise-banaye</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-ko-jpg-kaise-banaye</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/excel-ko-pdf-kaise-banaye</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-pages-ka-order-kaise-badle</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/resume-kaise-banaye-free</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/invoice-kaise-banaye-free</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-ko-black-and-white-kaise-kare</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/image-ka-background-kaise-hataye</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://docunova.online/blog/pdf-summary-ai-se-kaise-banaye</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- Info Pages -->
   <url><loc>https://docunova.online/about</loc><lastmod>2026-09-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

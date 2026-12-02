@@ -1,5 +1,5 @@
 /**
- * Tool-based blog articles added on 2026-11-21.
+ * Tool-based blog articles added on 2026-12-01.
  *
  * Each JSON file in src/data/blogExtra holds an array of articles written
  * against the real tool behaviour (see src/lib/toolSeo.ts). Articles link
@@ -27,8 +27,8 @@ export interface ResolvedExtraBlogPost extends ExtraBlogPost {
   authorRole: string;
 }
 
-export const EXTRA_BLOG_ISO_DATE = "2026-11-21";
-const DISPLAY_DATE = "November 21, 2026";
+export const EXTRA_BLOG_ISO_DATE = "2026-12-01";
+const DISPLAY_DATE = "December 1, 2026";
 
 const modules = import.meta.glob<{ default: ExtraBlogPost[] }>("../data/blogExtra/*.json", {
   eager: true,

@@ -19,7 +19,7 @@ const Blog = () => {
 
   const featuredPost = {
     title: "How Smart PDF Compression Works (and What Size to Expect)",
-    excerpt: "Learn how our new AI compression algorithm analyzes your PDFs and applies intelligent optimization to dramatically reduce file sizes while maintaining quality.",
+    excerpt: "How PDF compression treats images, fonts and page structure, and why the size you save depends on what is inside your file.",
     date: "January 20, 2026",
     readTime: "5 min read",
     category: "Product Update",
@@ -27,7 +27,7 @@ const Blog = () => {
     slug: "ai-powered-compression",
   };
 
-  // Newest first: tool guides added on 2026-11-21, then the original articles.
+  // Newest first: tool guides added on 2026-12-01, then the original articles.
   const newPosts = EXTRA_BLOG_POSTS.map((p) => ({
     title: p.title,
     excerpt: p.excerpt,

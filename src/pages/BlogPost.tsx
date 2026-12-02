@@ -38,7 +38,7 @@ const blogPostsData: Record<string, {
 }> = {
   "ai-powered-compression": {
     title: "How Smart PDF Compression Works (and What Size to Expect)",
-    excerpt: "Learn how our new AI compression algorithm analyzes your PDFs and applies intelligent optimization to dramatically reduce file sizes while maintaining quality.",
+    excerpt: "How PDF compression treats images, fonts and page structure, and why the size you save depends on what is inside your file.",
     date: "January 20, 2026",
     readTime: "5 min read",
     category: "Product Update",
