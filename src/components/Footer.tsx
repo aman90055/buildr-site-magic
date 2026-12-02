@@ -2,12 +2,14 @@ import { Link } from "react-router-dom";
 import { Star, Heart, Coffee } from "lucide-react";
 import ToolSEOSection from "@/components/ToolSEOSection";
 import ToolHead from "@/components/ToolHead";
+import ToolReviews from "@/components/ToolReviews";
 import DonationDialog from "@/components/DonationDialog";
 
 const Footer = () => {
   return (
     <>
     <ToolHead />
+    <ToolReviews />
     <ToolSEOSection />
     <footer className="bg-muted/30 border-t border-border py-16 relative overflow-hidden" role="contentinfo" aria-label="Site footer">
       {/* Background decoration */}

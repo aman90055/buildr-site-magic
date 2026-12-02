@@ -438,6 +438,40 @@ export type Database = {
         }
         Relationships: []
       }
+      tool_reviews: {
+        Row: {
+          comment: string | null
+          created_at: string
+          display_name: string
+          id: string
+          rating: number
+          tool_slug: string
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          comment?: string | null
+          created_at?: string
+          display_name?: string
+          id?: string
+          rating: number
+          tool_slug: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          comment?: string | null
+          created_at?: string
+          display_name?: string
+          id?: string
+          rating?: number
+          tool_slug?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       user_premium_status: {
         Row: {
           activated_at: string
