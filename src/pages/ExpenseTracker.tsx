@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Download, FileText, Loader2, Receipt, Trash2, Upload } from "lucide-react";
-import Navbar from "@/components/Navbar";
+import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
@@ -33,7 +33,7 @@ async function fileToJpegDataUrl(file: File): Promise<string> {
     const canvas = document.createElement("canvas");
     canvas.width = vp.width;
     canvas.height = vp.height;
-    await page.render({ canvasContext: canvas.getContext("2d")!, viewport: vp }).promise;
+    await page.render({ canvasContext: canvas.getContext("2d")!, canvas, viewport: vp }).promise;
     return canvas.toDataURL("image/jpeg", 0.85);
   }
   return new Promise((resolve, reject) => {
@@ -154,7 +154,7 @@ const ExpenseTracker = () => {
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
-      <Navbar />
+      <Header />
       <main className="flex-1 container mx-auto px-4 sm:px-6 pt-28 pb-16 max-w-5xl space-y-8">
         <div className="space-y-2">
           <h1 className="text-3xl sm:text-4xl font-display font-bold text-foreground flex items-center gap-3">
