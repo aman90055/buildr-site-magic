@@ -29,6 +29,13 @@
       "when": 1796301896081,
       "tag": "0003_create_expenses_table",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796302177682,
+      "tag": "0004_tighten_rls_tautology_policies",
+      "breakpoints": true
     }
   ]
 }
