@@ -690,6 +690,15 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
       "Client details are never uploaded, which matters when you bill under an NDA.",
     ],
   ),
+  "/expenses": T(
+    "Scan invoices and receipts into an exportable expenses table",
+    "AI Receipt & Expense Tracker — Upload Invoices & Export CSV",
+    "Upload invoices and receipts as images or PDFs. AI extracts vendor, date, amount and category into a saved expenses table you can export to CSV.",
+    [
+      "Uploaded receipt images and first-page PDF renders are sent to AI to extract vendor, date, amount and category.",
+      "Sign in to save expenses to your private account table and export filtered results to CSV anytime.",
+    ],
+  ),
   "/certificate-maker": T(
     "Make certificates in bulk",
     "Certificate Maker — Bulk PDF Certificates",

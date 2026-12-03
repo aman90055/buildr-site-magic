@@ -111,6 +111,7 @@ const IlovepdfAlternative = lazy(() => import("./pages/IlovepdfAlternative"));
 const ElevenzonAlternative = lazy(() => import("./pages/ElevenzonAlternative"));
 const WebPToPNG = lazy(() => import("./pages/tools/WebPToPNG"));
 const InvoiceGenerator = lazy(() => import("./pages/tools/InvoiceGenerator"));
+const ExpenseTracker = lazy(() => import("./pages/ExpenseTracker"));
 const CertificateMaker = lazy(() => import("./pages/tools/CertificateMaker"));
 const LetterWriter = lazy(() => import("./pages/tools/LetterWriter"));
 const ReferAndEarn = lazy(() => import("./pages/ReferAndEarn"));
@@ -269,6 +270,7 @@ const App = () => (
                 <Route path="/ai-resume-analyzer" element={<AIResumeAnalyzer />} />
                 <Route path="/resume-builder" element={<ResumeBuilder />} />
                 <Route path="/invoice-generator" element={<InvoiceGenerator />} />
+                <Route path="/expenses" element={<ExpenseTracker />} />
                 <Route path="/certificate-maker" element={<CertificateMaker />} />
                 <Route path="/letter-writer" element={<LetterWriter />} />
                 <Route path="/refer" element={<ReferAndEarn />} />

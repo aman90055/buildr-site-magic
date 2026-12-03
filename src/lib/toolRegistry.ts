@@ -122,6 +122,7 @@ const NAME_MAP: Record<string, string> = {
   "/ai-data-extractor": "AI Data Extractor", "/resume-builder": "Resume Builder",
   "/invoice-generator": "Invoice Generator", "/certificate-maker": "Certificate Maker",
   "/letter-writer": "Letter Writer",
+  "/expenses": "Receipt & Expense Tracker",
 };
 
 const CATEGORY_OF: Record<string, ToolCategory> = {
@@ -142,7 +143,7 @@ const CATEGORY_OF: Record<string, ToolCategory> = {
   "/remove-background": "image", "/image-to-text": "ai", "/ai-image-enhance": "ai",
   "/ai-grammar-check": "ai", "/ai-rewriter": "ai", "/ai-data-extractor": "ai",
   "/resume-builder": "documents", "/invoice-generator": "documents",
-  "/certificate-maker": "documents", "/letter-writer": "documents",
+  "/certificate-maker": "documents", "/letter-writer": "documents", "/expenses": "ai",
 };
 
 export function getToolMeta(pathname: string): ToolMeta | null {
@@ -203,7 +204,7 @@ const FALLBACK_SLUGS = [
   "/png-to-jpg","/jpg-to-png","/webp-to-jpg","/jpg-to-webp","/webp-to-png","/rotate-image",
   "/remove-background","/image-to-text","/ai-image-enhance","/ai-grammar-check",
   "/ai-rewriter","/ai-data-extractor","/resume-builder","/invoice-generator",
-  "/certificate-maker","/letter-writer",
+  "/certificate-maker","/letter-writer","/expenses",
 ];
 
 let _all: ToolMeta[] | null = null;

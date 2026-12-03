@@ -8,6 +8,7 @@ export const AI_QUOTA_FUNCTIONS = [
   "ai-assistant",
   "ai-generate-image",
   "ai-transcribe",
+  "parse-receipt",
 ];
 
 export interface QuotaResult {

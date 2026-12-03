@@ -91,6 +91,49 @@ export type Database = {
         }
         Relationships: []
       }
+      expenses: {
+        Row: {
+          amount: number
+          category: string
+          created_at: string
+          currency: string
+          expense_date: string | null
+          file_name: string | null
+          id: string
+          notes: string | null
+          updated_at: string
+          user_id: string
+          vendor: string
+        }
+        ComputedFields: never
+        Insert: {
+          amount?: number
+          category?: string
+          created_at?: string
+          currency?: string
+          expense_date?: string | null
+          file_name?: string | null
+          id?: string
+          notes?: string | null
+          updated_at?: string
+          user_id: string
+          vendor: string
+        }
+        Update: {
+          amount?: number
+          category?: string
+          created_at?: string
+          currency?: string
+          expense_date?: string | null
+          file_name?: string | null
+          id?: string
+          notes?: string | null
+          updated_at?: string
+          user_id?: string
+          vendor?: string
+        }
+        Relationships: []
+      }
       newsletter_subscribers: {
         Row: {
           email: string
