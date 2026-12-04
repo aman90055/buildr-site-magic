@@ -1,7 +1,6 @@
 import { useLocation, Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { Home, ArrowRight } from "lucide-react";
 import { getToolMeta, CATEGORY_META, type ToolMeta } from "@/lib/toolRegistry";
 import { getRichContent } from "@/lib/richToolContent";
 import RelatedTools from "@/components/RelatedTools";
@@ -70,19 +69,6 @@ const ToolSEOSection = () => {
 
       <section className="border-t border-border bg-background" aria-labelledby="tool-guide-heading">
         <div className="container mx-auto max-w-4xl px-6 py-12">
-          {/* Breadcrumb / contextual links */}
-          <nav className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground mb-8" aria-label="Breadcrumb">
-            <Link to="/" className="inline-flex items-center gap-1 hover:text-primary transition-colors">
-              <Home className="w-3.5 h-3.5" /> Home
-            </Link>
-            <ArrowRight className="w-3 h-3" />
-            <Link to={categoryPath} className="hover:text-primary transition-colors">
-              {category.title}
-            </Link>
-            <ArrowRight className="w-3 h-3" />
-            <span className="text-foreground font-medium">{meta.name}</span>
-          </nav>
-
           {/* Usage guide (200+ words) */}
           <article className="prose prose-slate dark:prose-invert max-w-none mb-12">
             <h2 id="tool-guide-heading" className="text-2xl md:text-3xl font-bold mb-4">

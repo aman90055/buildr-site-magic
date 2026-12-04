@@ -5,6 +5,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { Card } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { ExternalLink } from "lucide-react";
+import { AV_WEBSERVICES_URL } from "@/lib/externalLinks";
 
 const projects = [
   {
@@ -46,7 +47,7 @@ const projects = [
     title: "Set AV Profile",
     tag: "Personal · Side Project",
     desc: "A polished portfolio template by the founder, built with the same design system.",
-    href: "https://avwebservices.online/",
+    href: AV_WEBSERVICES_URL,
     color: "from-accent to-primary",
     external: true,
   },
