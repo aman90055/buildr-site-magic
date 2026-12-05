@@ -1,4 +1,5 @@
 # Current tasks
+- [x] Expand guides for 13 core tools (Merge, Compress, Split, OCR, Image to Text, PDF to Image, Image to PDF, PDF to Word, Word to PDF, Protect, Unlock, Edit, Sign) with original steps, uses, trade-offs, troubleshooting, FAQs and next-step links; removed duplicate FAQ sections on those pages. Not published.
 - [x] Remove duplicate header/floating Back/Home controls; unify and verify AV Web Services links. AdSense approval remains Google's decision.
 - [x] Add 50 tool-based blog articles (35 English, 15 Hinglish) with internal links, listed on /blog and in the sitemap. Not published.
 - [x] Improve the homepage design: two-column hero with a merge-queue panel, spotlight popular tools above the full tool grid, carded privacy and FAQ sections. Not published.

@@ -5,7 +5,9 @@ import { getToolMeta, CATEGORY_META, type ToolMeta } from "@/lib/toolRegistry";
 import { getRichContent } from "@/lib/richToolContent";
 import RelatedTools from "@/components/RelatedTools";
 import RichToolContentSection from "@/components/RichToolContentSection";
+import ToolGuide from "@/components/ToolGuide";
 import { toolPrivacy } from "@/lib/toolInstructions";
+import { getToolGuide, INLINE_GUIDE_SLUGS } from "@/lib/toolGuides";
 
 
 /**
@@ -36,13 +38,16 @@ const ToolSEOSection = () => {
 
   if (!meta) return null;
 
+  const customGuide = getToolGuide(meta.slug);
+  const hasInlineGuide = INLINE_GUIDE_SLUGS.has(meta.slug);
+  const schemaFaqs = customGuide ? customGuide.faqs : meta.faqs.slice(0, 4);
 
   const category = CATEGORY_META[meta.category];
   const categoryPath = `/category/${meta.category}`;
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: meta.faqs.slice(0, 4).map((f) => ({
+    mainEntity: schemaFaqs.map((f) => ({
       "@type": "Question",
       name: f.q,
       acceptedAnswer: { "@type": "Answer", text: f.a },
@@ -65,7 +70,7 @@ const ToolSEOSection = () => {
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
       </Helmet>
 
-      {!["/merge", "/split", "/compress", "/ocr"].includes(meta.slug) && <RichToolContentSection slug={meta.slug} />}
+      {customGuide ? (!hasInlineGuide && <ToolGuide {...customGuide} />) : <RichToolContentSection slug={meta.slug} />}
 
       <section className="border-t border-border bg-background" aria-labelledby="tool-guide-heading">
         <div className="container mx-auto max-w-4xl px-6 py-12">
@@ -91,21 +96,23 @@ const ToolSEOSection = () => {
           </article>
 
           {/* FAQ accordion */}
-          <div className="mb-8">
-            <h2 className="text-2xl md:text-3xl font-bold mb-6">Frequently Asked Questions</h2>
-            <Accordion type="single" collapsible className="w-full">
-              {meta.faqs.slice(0, 4).map((f, i) => (
-                <AccordionItem key={i} value={`item-${i}`}>
-                  <AccordionTrigger className="text-left text-base font-semibold">
-                    {f.q}
-                  </AccordionTrigger>
-                  <AccordionContent className="text-muted-foreground leading-relaxed">
-                    {f.a}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
-          </div>
+          {!customGuide && (
+            <div className="mb-8">
+              <h2 className="text-2xl md:text-3xl font-bold mb-6">Frequently Asked Questions</h2>
+              <Accordion type="single" collapsible className="w-full">
+                {meta.faqs.slice(0, 4).map((f, i) => (
+                  <AccordionItem key={i} value={`item-${i}`}>
+                    <AccordionTrigger className="text-left text-base font-semibold">
+                      {f.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-muted-foreground leading-relaxed">
+                      {f.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
+            </div>
+          )}
         </div>
 
         {/* Related tools — same-category siblings */}
