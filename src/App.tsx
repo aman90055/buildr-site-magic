@@ -124,6 +124,7 @@ const Roadmap = lazy(() => import("./pages/Roadmap"));
 const Changelog = lazy(() => import("./pages/Changelog"));
 const HelpCenter = lazy(() => import("./pages/HelpCenter"));
 const Support = lazy(() => import("./pages/Support"));
+const Assistant = lazy(() => import("./pages/Assistant"));
 const Newsletter = lazy(() => import("./pages/Newsletter"));
 const Terms = lazy(() => import("./pages/legal/Terms"));
 const Cookies = lazy(() => import("./pages/legal/Cookies"));
@@ -284,6 +285,8 @@ const App = () => (
                 <Route path="/help" element={<HelpCenter />} />
                 <Route path="/support" element={<Support />} />
                 <Route path="/support/:threadId" element={<Support />} />
+                <Route path="/assistant" element={<Assistant />} />
+                <Route path="/assistant/:threadId" element={<Assistant />} />
                 <Route path="/newsletter" element={<Newsletter />} />
                 <Route path="/brand" element={<Brand />} />
                 <Route path="/press" element={<Press />} />
