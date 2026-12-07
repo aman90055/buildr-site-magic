@@ -1,4 +1,5 @@
 # Project rules
+- The app assistant uses route-derived thread IDs, AI SDK UIMessage history in browser storage, and the app-assistant Gateway streaming function with shared AI quotas; why: separate conversations restore reliably without exposing model credentials or bypassing usage limits.
 - Global page navigation uses the breadcrumb and linked header logo, without duplicated header Back or floating Back/Home controls; why: repeated controls obscure tool content.
 - Founder project destinations use the shared externalLinks module; why: promotional and portfolio links must not drift apart.
 - Additional blog articles live in typed JSON collections consumed by both the blog listing and article resolver; why: one content source prevents listed articles from opening missing pages.

@@ -6,6 +6,7 @@ export const AI_QUOTA_FUNCTIONS = [
   "ai-analyze",
   "ai-ocr",
   "ai-assistant",
+  "app-assistant",
   "ai-generate-image",
   "ai-transcribe",
   "parse-receipt",
