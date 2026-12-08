@@ -1,14 +1,8 @@
-export interface AssistantTextPart {
-  type: "text";
-  text: string;
-}
+import type { UIMessage } from "ai";
+import { z } from "zod";
+import { toast } from "sonner";
 
-export interface AssistantMessage {
-  id: string;
-  role: "user" | "assistant";
-  parts: AssistantTextPart[];
-  createdAt: number;
-}
+export type AssistantMessage = UIMessage;
 
 export interface AssistantThread {
   id: string;
@@ -17,12 +11,20 @@ export interface AssistantThread {
   messages: AssistantMessage[];
 }
 
+const storedThreadsSchema = z.array(z.object({
+  id: z.string().uuid(), title: z.string(), updatedAt: z.number(),
+  messages: z.array(z.object({
+    id: z.string(), role: z.enum(["user", "assistant"]),
+    parts: z.array(z.object({ type: z.literal("text"), text: z.string() })),
+  })),
+})).min(1);
+
 const STORAGE_KEY = "docunova_assistant_threads_v1";
 
 export const getMessageText = (msg: AssistantMessage): string =>
   msg.parts
     .filter((p) => p.type === "text")
-    .map((p) => p.text)
+    .flatMap((p) => p.type === "text" ? [p.text] : [])
     .join("");
 
 export const deriveThreadTitle = (text: string): string => {
@@ -43,7 +45,7 @@ export const saveAssistantThreads = (threads: AssistantThread[]): void => {
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(threads));
   } catch {
-    // Ignore storage quota errors in restricted browsing modes.
+    toast.error("Chat history could not be saved in this browser. Download or copy anything you need before leaving.");
   }
 };
 
@@ -57,10 +59,8 @@ export const loadOrInitAssistantThreads = (): AssistantThread[] => {
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
     if (raw) {
-      const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed) && parsed.length > 0) {
-        return parsed as AssistantThread[];
-      }
+      const parsed = storedThreadsSchema.safeParse(JSON.parse(raw));
+      if (parsed.success) return parsed.data;
     }
   } catch {
     // Fall through to fresh initial thread.
@@ -70,65 +70,3 @@ export const loadOrInitAssistantThreads = (): AssistantThread[] => {
   return initial;
 };
 
-export async function streamAppAssistant(params: {
-  messages: Array<{ role: "user" | "assistant"; content: string }>;
-  signal?: AbortSignal;
-  onDelta: (text: string) => void;
-}): Promise<void> {
-  const baseUrl = import.meta.env["VITE_SUPABASE_URL"];
-  const anonKey = import.meta.env["VITE_SUPABASE_PUBLISHABLE_KEY"];
-  if (!baseUrl || !anonKey) {
-    throw new Error("Assistant service is not configured.");
-  }
-
-  const resp = await fetch(`${baseUrl}/functions/v1/app-assistant`, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      apikey: anonKey,
-      Authorization: `Bearer ${anonKey}`,
-    },
-    body: JSON.stringify({ messages: params.messages }),
-    signal: params.signal,
-  });
-
-  if (!resp.ok) {
-    let errMsg = `Assistant request failed (${resp.status}).`;
-    try {
-      const data = await resp.json();
-      if (typeof data?.error === "string" && data.error) errMsg = data.error;
-    } catch {
-      // Use fallback message.
-    }
-    throw new Error(errMsg);
-  }
-
-  if (!resp.body) {
-    throw new Error("Assistant stream ended unexpectedly.");
-  }
-
-  const reader = resp.body.getReader();
-  const decoder = new TextDecoder();
-  let buffer = "";
-
-  while (true) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    buffer += decoder.decode(value, { stream: true });
-    const frames = buffer.split("\n\n");
-    buffer = frames.pop() ?? "";
-
-    for (const frame of frames) {
-      const line = frame.trim();
-      if (!line.startsWith("data:")) continue;
-      const jsonStr = line.slice(5).trim();
-      if (!jsonStr) continue;
-      const evt = JSON.parse(jsonStr) as { type?: string; text?: string; error?: string };
-      if (evt.type === "delta" && typeof evt.text === "string") {
-        params.onDelta(evt.text);
-      } else if (evt.type === "error") {
-        throw new Error(evt.error || "Assistant stream interrupted.");
-      }
-    }
-  }
-}

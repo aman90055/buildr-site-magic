@@ -51,18 +51,12 @@ const Assistant = () => {
   };
 
   const handleDeleteThread = (id: string) => {
-    let nextTargetId: string | null = null;
-    setThreads((prev) => {
-      const remaining = prev.filter((t) => t.id !== id);
-      const finalList = remaining.length > 0 ? remaining : [createAssistantThread()];
-      saveAssistantThreads(finalList);
-      if (id === activeThread?.id) {
-        nextTargetId = finalList[0].id;
-      }
-      return finalList;
-    });
-    if (nextTargetId) {
-      navigate(`/assistant/${nextTargetId}`, { replace: true });
+    const remaining = threads.filter((t) => t.id !== id);
+    const next = remaining.length ? remaining : [createAssistantThread()];
+    saveAssistantThreads(next);
+    setThreads(next);
+    if (id === activeThread?.id && next[0]) {
+      navigate(`/assistant/${next[0].id}`, { replace: true });
     }
   };
 
@@ -105,21 +99,24 @@ const Assistant = () => {
                 isActive ? "bg-muted font-medium text-foreground" : "text-muted-foreground hover:bg-muted/50"
               }`}
             >
-              <button
+              <Button
+                variant="ghost"
                 type="button"
                 onClick={() => handleSelectThread(t.id)}
-                className="flex-1 truncate text-left py-1 px-1"
+                className="flex-1 min-w-0 justify-start truncate text-left py-1 px-1"
               >
                 {t.title}
-              </button>
-              <button
+              </Button>
+              <Button
+                variant="ghost"
+                size="icon-sm"
                 type="button"
                 onClick={() => handleDeleteThread(t.id)}
                 aria-label={`Delete ${t.title}`}
                 className="shrink-0 rounded-md p-1 text-muted-foreground hover:text-destructive hover:bg-background transition-colors"
               >
                 <Trash2 className="h-3.5 w-3.5" />
-              </button>
+              </Button>
             </div>
           );
         })}
@@ -134,6 +131,7 @@ const Assistant = () => {
     <>
       <Helmet>
         <title>AI Assistant — Docunova</title>
+        <meta name="robots" content="noindex,follow" />
         <meta
           name="description"
           content="Ask the Docunova AI Assistant about PDF, image, OCR, and conversion tools, file privacy, and workflows."
@@ -141,12 +139,12 @@ const Assistant = () => {
       </Helmet>
       <div className="min-h-screen flex flex-col bg-background">
         <Header />
-        <main className="flex-1 pt-16 flex min-h-[calc(100vh-4rem)]">
+        <main className="flex-1 pt-28 flex min-h-[calc(100dvh-7rem)]">
           <aside className="hidden md:flex w-72 shrink-0 flex-col border-r border-border bg-card/40">
             {renderThreadList()}
           </aside>
 
-          <section className="flex-1 flex flex-col min-w-0 h-[calc(100vh-4rem)]">
+          <section className="flex-1 flex flex-col min-w-0 h-[calc(100dvh-7rem)]">
             <div className="flex items-center justify-between gap-2 border-b border-border px-4 py-2.5 md:hidden">
               <Sheet open={mobileListOpen} onOpenChange={setMobileListOpen}>
                 <SheetTrigger asChild>

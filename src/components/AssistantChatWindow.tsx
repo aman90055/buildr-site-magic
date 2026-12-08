@@ -1,5 +1,8 @@
-import { useEffect, useRef, useState } from "react";
-import type { ChatStatus } from "ai";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { DefaultChatTransport } from "ai";
+import { useChat } from "@ai-sdk/react";
+import { supabase } from "@/integrations/supabase/client";
+import { Button } from "@/components/ui/button";
 import {
   Conversation,
   ConversationContent,
@@ -22,7 +25,6 @@ import { AlertCircle } from "lucide-react";
 import docunovaLogo from "@/assets/logo.png";
 import {
   getMessageText,
-  streamAppAssistant,
   type AssistantMessage,
   type AssistantThread,
 } from "@/lib/assistantThreads";
@@ -40,112 +42,51 @@ interface AssistantChatWindowProps {
 }
 
 const AssistantChatWindow = ({ thread, onUpdateMessages }: AssistantChatWindowProps) => {
-  const [messages, setMessages] = useState<AssistantMessage[]>(thread.messages);
-  const [status, setStatus] = useState<ChatStatus>("ready");
-  const [error, setError] = useState<string | null>(null);
   const [draft, setDraft] = useState("");
-  const textareaRef = useRef<HTMLTextAreaElement>(null);
-  const abortRef = useRef<AbortController | null>(null);
-
-  const focusInput = () => {
-    requestAnimationFrame(() => textareaRef.current?.focus());
-  };
-
-  useEffect(() => {
-    focusInput();
-    return () => {
-      abortRef.current?.abort();
-    };
-  }, []);
+  const composerRef = useRef<HTMLDivElement>(null);
+  const focusInput = () => requestAnimationFrame(() => {
+    composerRef.current?.querySelector<HTMLTextAreaElement>("textarea")?.focus();
+  });
+  const transport = useMemo(() => new DefaultChatTransport({
+    api: `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/app-assistant`,
+    headers: async () => {
+      const { data } = await supabase.auth.getSession();
+      return {
+        apikey: import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY,
+        Authorization: `Bearer ${data.session?.access_token ?? import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY}`,
+      };
+    },
+    prepareSendMessagesRequest: ({ messages, headers }) => ({
+      headers,
+      body: { messages: messages.filter((m) => m.role !== "system" && getMessageText(m).trim()).map((m) => ({
+        role: m.role, content: getMessageText(m),
+      })) },
+    }),
+  }), []);
+  const { messages, sendMessage, status, stop, error } = useChat({
+    id: thread.id, messages: thread.messages, transport,
+    onFinish: ({ messages: completed, isError }) => {
+      if (!isError) onUpdateMessages(thread.id, completed);
+      focusInput();
+    },
+    onError: () => focusInput(),
+  });
+  useEffect(() => { focusInput(); }, []);
 
   const sendPrompt = async (rawText: string) => {
     const text = rawText.trim();
     if (!text || status === "submitted" || status === "streaming") return;
-
-    setError(null);
-    const userMsg: AssistantMessage = {
-      id: crypto.randomUUID(),
-      role: "user",
-      parts: [{ type: "text", text }],
-      createdAt: Date.now(),
+    if (messages.length >= 40) return;
+    const user: AssistantMessage = {
+      id: crypto.randomUUID(), role: "user", parts: [{ type: "text", text }],
     };
-    const nextWithUser = [...messages, userMsg];
-    setMessages(nextWithUser);
-    onUpdateMessages(thread.id, nextWithUser);
+    onUpdateMessages(thread.id, [...messages, user]);
     setDraft("");
-    setStatus("submitted");
+    await sendMessage(user);
     focusInput();
-
-    const controller = new AbortController();
-    abortRef.current = controller;
-
-    const assistantId = crypto.randomUUID();
-    let accumulated = "";
-    let streamingStarted = false;
-
-    try {
-      await streamAppAssistant({
-        messages: nextWithUser.map((m) => ({ role: m.role, content: getMessageText(m) })),
-        signal: controller.signal,
-        onDelta: (chunk) => {
-          accumulated += chunk;
-          if (!streamingStarted) {
-            streamingStarted = true;
-            setStatus("streaming");
-          }
-          const assistantMsg: AssistantMessage = {
-            id: assistantId,
-            role: "assistant",
-            parts: [{ type: "text", text: accumulated }],
-            createdAt: Date.now(),
-          };
-          setMessages([...nextWithUser, assistantMsg]);
-        },
-      });
-
-      if (accumulated.trim()) {
-        const finalAssistant: AssistantMessage = {
-          id: assistantId,
-          role: "assistant",
-          parts: [{ type: "text", text: accumulated }],
-          createdAt: Date.now(),
-        };
-        const completed = [...nextWithUser, finalAssistant];
-        setMessages(completed);
-        onUpdateMessages(thread.id, completed);
-      }
-      setStatus("ready");
-    } catch (err) {
-      if (controller.signal.aborted) {
-        if (accumulated.trim()) {
-          const partial: AssistantMessage = {
-            id: assistantId,
-            role: "assistant",
-            parts: [{ type: "text", text: accumulated }],
-            createdAt: Date.now(),
-          };
-          const withPartial = [...nextWithUser, partial];
-          setMessages(withPartial);
-          onUpdateMessages(thread.id, withPartial);
-        }
-        setStatus("ready");
-      } else {
-        setError(err instanceof Error ? err.message : "Could not get a response.");
-        setStatus("error");
-      }
-    } finally {
-      abortRef.current = null;
-      focusInput();
-    }
   };
-
-  const handleSubmit = (message: PromptInputMessage) => {
-    void sendPrompt(message.text);
-  };
-
-  const handleStop = () => {
-    abortRef.current?.abort();
-  };
+  const handleSubmit = (message: PromptInputMessage) => { void sendPrompt(message.text); };
+  const handleStop = () => { void stop(); focusInput(); };
 
   const isBusy = status === "submitted" || status === "streaming";
 
@@ -170,14 +111,15 @@ const AssistantChatWindow = ({ thread, onUpdateMessages }: AssistantChatWindowPr
               </div>
               <div className="grid sm:grid-cols-2 gap-2.5 max-w-2xl mx-auto text-left">
                 {STARTER_QUESTIONS.map((q) => (
-                  <button
+                  <Button
+                    variant="outline"
                     key={q}
                     type="button"
                     onClick={() => void sendPrompt(q)}
-                    className="rounded-xl border border-border bg-card px-4 py-3 text-sm text-foreground hover:bg-muted/60 transition-colors"
+                    className="h-auto whitespace-normal text-left justify-start py-3"
                   >
                     {q}
-                  </button>
+                  </Button>
                 ))}
               </div>
             </div>
@@ -221,7 +163,7 @@ const AssistantChatWindow = ({ thread, onUpdateMessages }: AssistantChatWindowPr
               className="flex items-start gap-2 rounded-xl border border-destructive/40 bg-destructive/10 px-4 py-3 text-sm text-destructive"
             >
               <AlertCircle className="h-4 w-4 shrink-0 mt-0.5" />
-              <span>{error}</span>
+              <span>{error.message}</span>
             </div>
           )}
         </ConversationContent>
@@ -229,19 +171,19 @@ const AssistantChatWindow = ({ thread, onUpdateMessages }: AssistantChatWindowPr
       </Conversation>
 
       <div className="border-t border-border bg-background/95 px-4 py-3">
-        <div className="mx-auto w-full max-w-3xl">
+        {messages.length >= 40 && <p className="text-sm text-muted-foreground mb-2">This chat has reached its length limit. Start a new chat to continue.</p>}
+        <div ref={composerRef} className="mx-auto w-full max-w-3xl">
           <PromptInput onSubmit={handleSubmit}>
             <PromptInputTextarea
-              ref={textareaRef}
               value={draft}
               onChange={(e) => setDraft(e.target.value)}
               placeholder="Ask anything about Docunova tools, privacy, or workflows..."
-              disabled={status === "submitted"}
+              maxLength={8000}
             />
             <PromptInputFooter className="justify-end">
               <PromptInputSubmit
                 status={status}
-                disabled={!isBusy && !draft.trim()}
+                disabled={!isBusy && (!draft.trim() || messages.length >= 40)}
                 onStop={handleStop}
               />
             </PromptInputFooter>
