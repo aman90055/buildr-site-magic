@@ -41,24 +41,31 @@ const PDFToPowerPoint = () => {
     setProgress(10);
     try {
       const pdf = await openPDFDocument(file);
-      const pageImages: string[] = [];
+      try {
+        const pageImages: string[] = [];
 
-      for (let i = 1; i <= pdf.numPages; i++) {
-        const page = await pdf.getPage(i);
-        const viewport = page.getViewport({ scale: 2 });
-        const canvas = document.createElement("canvas");
-        canvas.width = viewport.width;
-        canvas.height = viewport.height;
-        const ctx = canvas.getContext("2d");
-        if (!ctx) throw new Error("Canvas unavailable");
-        await page.render({ canvas, canvasContext: ctx, viewport }).promise;
-        pageImages.push(canvas.toDataURL("image/png"));
-        setProgress(10 + (i / pdf.numPages) * 80);
+        for (let i = 1; i <= pdf.numPages; i++) {
+          const page = await pdf.getPage(i);
+          const viewport = page.getViewport({ scale: 2 });
+          const canvas = document.createElement("canvas");
+          canvas.width = viewport.width;
+          canvas.height = viewport.height;
+          const ctx = canvas.getContext("2d");
+          if (!ctx) throw new Error("Canvas unavailable");
+          await page.render({ canvas, canvasContext: ctx, viewport }).promise;
+          pageImages.push(canvas.toDataURL("image/png"));
+          page.cleanup();
+          canvas.width = 0;
+          canvas.height = 0;
+          setProgress(10 + (i / pdf.numPages) * 80);
+        }
+
+        setImages(pageImages);
+        setProgress(100);
+        toast({ title: "Pages Extracted!", description: `${pdf.numPages} slides ready as images.` });
+      } finally {
+        await pdf.loadingTask.destroy();
       }
-
-      setImages(pageImages);
-      setProgress(100);
-      toast({ title: "Pages Extracted!", description: `${pdf.numPages} slides ready as images.` });
     } catch (error) {
       console.error(error);
       toast({ title: "Error", description: "Failed to convert.", variant: "destructive" });
@@ -148,7 +155,7 @@ const PDFToPowerPoint = () => {
                     {images.map((img, i) => (
                       <div key={i} className="relative group border border-border rounded-lg overflow-hidden">
                         <img src={img} alt={`Slide ${i + 1}`} className="w-full" />
-                        <Button size="sm" onClick={() => downloadSlide(img, i)} className="absolute bottom-2 right-2 bg-primary text-primary-foreground px-3 py-1 rounded text-sm opacity-0 group-hover:opacity-100 transition-opacity">
+                        <Button size="sm" onClick={() => downloadSlide(img, i)} className="absolute bottom-2 right-2 bg-primary text-primary-foreground px-3 py-1 rounded text-sm">
                           <Download className="w-3 h-3 inline mr-1" />Slide {i + 1}
                         </Button>
                       </div>

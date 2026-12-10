@@ -1,16 +1,20 @@
-import { Link } from "react-router-dom";
+import { lazy, Suspense } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { Star, Heart, Coffee } from "lucide-react";
-import ToolSEOSection from "@/components/ToolSEOSection";
+import { getToolSeo } from "@/lib/toolSeo";
 import ToolHead from "@/components/ToolHead";
 import ToolReviews from "@/components/ToolReviews";
 import DonationDialog from "@/components/DonationDialog";
 
+const ToolSEOSection = lazy(() => import("@/components/ToolSEOSection"));
+
 const Footer = () => {
+  const { pathname } = useLocation();
   return (
     <>
     <ToolHead />
     <ToolReviews />
-    <ToolSEOSection />
+    {getToolSeo(pathname) && <Suspense fallback={null}><ToolSEOSection /></Suspense>}
     <footer className="bg-muted/30 border-t border-border py-16 relative overflow-hidden" role="contentinfo" aria-label="Site footer">
       {/* Background decoration */}
       <div className="absolute bottom-0 left-0 w-full max-w-[400px] h-[200px] bg-gradient-to-tr from-primary/5 to-transparent rounded-full blur-3xl" />
@@ -26,7 +30,7 @@ const Footer = () => {
               The Docunova AI Suite
             </Link>
             <p className="text-muted-foreground mb-4 max-w-sm">
-              Next-generation AI-powered PDF tools. Merge, split, compress, and convert with unmatched accuracy and speed.
+              PDF and image tools with browser processing, plus online AI helpers. Check each tool’s output and privacy notes before sharing.
             </p>
             
             {/* Donation Section */}

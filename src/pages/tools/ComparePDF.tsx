@@ -7,7 +7,6 @@ import { Progress } from "@/components/ui/progress";
 import { GitCompare, Upload, RotateCcw, FileText, Sparkles, ArrowLeftRight } from "lucide-react";
 import { comparePdfContent } from "@/lib/pdfToolOperations";
 import { toast } from "@/hooks/use-toast";
-import AIBadge from "@/components/AIBadge";
 import { usePremium } from "@/hooks/usePremium";
 import { checkFileSizeLimit } from "@/lib/fileSizeLimit";
 
@@ -82,15 +81,15 @@ const ComparePDF = () => {
   return (
     <>
       <Helmet>
-        <title>Compare PDF - Find Differences Between PDFs | AI-Powered</title>
-        <meta name="description" content="Compare two PDF documents side by side. AI-powered difference detection. Free PDF comparison tool." />
+        <title>Compare PDF - Check Text and Page Appearance | Docunova</title>
+        <meta name="description" content="Compare two PDFs locally and identify pages with text or visible differences. Review flagged pages in the originals; no AI analysis is used." />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="The Docunova AI Suite" />
-        <meta property="og:title" content="Compare PDF - Find Differences Between PDFs | AI-Powered" />
-        <meta property="og:description" content="Compare two PDF documents side by side. AI-powered difference detection. Free PDF comparison tool." />
+        <meta property="og:title" content="Compare PDF - Check Text and Page Appearance | Docunova" />
+        <meta property="og:description" content="Compare PDF text and visible page appearance in your browser, then review flagged pages in the originals." />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Compare PDF - Find Differences Between PDFs | AI-Powered" />
-        <meta name="twitter:description" content="Compare two PDF documents side by side. AI-powered difference detection. Free PDF comparison tool." />
+        <meta name="twitter:title" content="Compare PDF - Check Text and Page Appearance | Docunova" />
+        <meta name="twitter:description" content="Compare PDF text and visible page appearance in your browser, then review flagged pages in the originals." />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">

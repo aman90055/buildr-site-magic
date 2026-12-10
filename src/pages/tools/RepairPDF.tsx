@@ -7,7 +7,6 @@ import { Progress } from "@/components/ui/progress";
 import { Wrench, Upload, Download, RotateCcw, CheckCircle, Sparkles } from "lucide-react";
 import { rasterPdf } from "@/lib/pdfToolOperations";
 import { toast } from "@/hooks/use-toast";
-import AIBadge from "@/components/AIBadge";
 import { usePremium } from "@/hooks/usePremium";
 import { checkFileSizeLimit } from "@/lib/fileSizeLimit";
 
@@ -77,15 +76,15 @@ const RepairPDF = () => {
   return (
     <>
       <Helmet>
-        <title>Repair PDF - Fix Corrupted PDF Files | AI-Powered Tool</title>
-        <meta name="description" content="Repair corrupted or damaged PDF files. AI-powered PDF repair tool. Free online PDF fixer." />
+        <title>Repair PDF - Recover Readable Pages | Docunova</title>
+        <meta name="description" content="Rebuild PDF pages that the browser can still render into an image-only PDF. Text, forms and links are not retained; severely damaged files may fail." />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="The Docunova AI Suite" />
-        <meta property="og:title" content="Repair PDF - Fix Corrupted PDF Files | AI-Powered Tool" />
-        <meta property="og:description" content="Repair corrupted or damaged PDF files. AI-powered PDF repair tool. Free online PDF fixer." />
+        <meta property="og:title" content="Repair PDF - Recover Readable Pages | Docunova" />
+        <meta property="og:description" content="Recover renderable pages as an image-only PDF in your browser. Recovery is not guaranteed." />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Repair PDF - Fix Corrupted PDF Files | AI-Powered Tool" />
-        <meta name="twitter:description" content="Repair corrupted or damaged PDF files. AI-powered PDF repair tool. Free online PDF fixer." />
+        <meta name="twitter:title" content="Repair PDF - Recover Readable Pages | Docunova" />
+        <meta name="twitter:description" content="Recover renderable pages as an image-only PDF in your browser. Recovery is not guaranteed." />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">
@@ -94,9 +93,6 @@ const RepairPDF = () => {
         <main className="flex-1 pt-24 pb-16">
           <div className="container mx-auto px-6">
             <div className="text-center mb-12 animate-fade-in">
-              <div className="inline-flex items-center gap-2 mb-4">
-                <AIBadge variant="inline" />
-              </div>
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-brand-orange/10 mb-4">
                 <Wrench className="w-8 h-8 text-brand-orange" />
               </div>

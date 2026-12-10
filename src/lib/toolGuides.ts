@@ -1,4 +1,5 @@
 import type { ToolGuideProps } from "@/components/ToolGuide";
+import { pdfToExcelGuide, pdfToPowerPointGuide, comparePdfGuide, repairPdfGuide } from "@/lib/toolGuidesAdvanced";
 import {
   mergeGuide,
   compressGuide,
@@ -25,6 +26,10 @@ export { mergeGuide, compressGuide, splitGuide, ocrGuide };
 export const INLINE_GUIDE_SLUGS = new Set(["/merge", "/split", "/compress", "/ocr"]);
 
 export const TOOL_GUIDES: Record<string, ToolGuideProps> = {
+  "/pdf-to-excel": pdfToExcelGuide,
+  "/pdf-to-powerpoint": pdfToPowerPointGuide,
+  "/compare-pdf": comparePdfGuide,
+  "/repair-pdf": repairPdfGuide,
   "/merge": mergeGuide,
   "/compress": compressGuide,
   "/split": splitGuide,
