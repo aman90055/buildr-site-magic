@@ -1,4 +1,5 @@
 # Project rules
+- Tool sharing lives beside the global breadcrumb and uses registry-derived titles and public canonical routes; why: every tool gets one share control without exposing private files or preview links.
 - The app assistant uses route-derived thread IDs, AI SDK UIMessage history in browser storage, and the app-assistant Gateway streaming function with shared AI quotas; why: separate conversations restore reliably without exposing model credentials or bypassing usage limits.
 - Global page navigation uses the breadcrumb and linked header logo, without duplicated header Back or floating Back/Home controls; why: repeated controls obscure tool content.
 - Founder project destinations use the shared externalLinks module; why: promotional and portfolio links must not drift apart.
