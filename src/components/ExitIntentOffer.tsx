@@ -4,6 +4,7 @@ import { X, Sparkles, Coffee, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { canShowExitIntent, markExitIntentShown } from "@/lib/siteSettings";
 import { useAdStatus } from "@/lib/adFree";
+import DonationDialog from "@/components/DonationDialog";
 
 /**
  * Exit-intent modal — converts leaving traffic into Premium / donations.
@@ -12,6 +13,7 @@ import { useAdStatus } from "@/lib/adFree";
  */
 const ExitIntentOffer = () => {
   const [show, setShow] = useState(false);
+  const [donationOpen, setDonationOpen] = useState(false);
   const adStatus = useAdStatus();
 
   useEffect(() => {
@@ -53,7 +55,7 @@ const ExitIntentOffer = () => {
   }, []);
 
   // Paying users already have Premium; don't upsell them.
-  if (!show || adStatus !== "ads") return null;
+  if (!show || adStatus !== "ads") return <DonationDialog hideTrigger open={donationOpen} onOpenChange={setDonationOpen} />;
 
   return (
     <div
@@ -89,15 +91,9 @@ const ExitIntentOffer = () => {
                 Go Premium
               </Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="w-full">
-              <a
-                href="https://buymeacoffee.com/amanvishwakarma"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+            <Button size="lg" variant="outline" className="w-full" onClick={() => { setShow(false); setDonationOpen(true); }}>
                 <Coffee className="h-4 w-4 mr-2" />
                 Donate
-              </a>
             </Button>
           </div>
 

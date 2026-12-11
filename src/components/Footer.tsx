@@ -5,6 +5,7 @@ import { getToolSeo } from "@/lib/toolSeo";
 import ToolHead from "@/components/ToolHead";
 import ToolReviews from "@/components/ToolReviews";
 import DonationDialog from "@/components/DonationDialog";
+import { Button } from "@/components/ui/button";
 
 const ToolSEOSection = lazy(() => import("@/components/ToolSEOSection"));
 
@@ -39,14 +40,7 @@ const Footer = () => {
                 <Heart className="w-4 h-4 text-red-500" /> Support Us
               </p>
               <div className="flex flex-wrap gap-2">
-                <a
-                  href="https://buymeacoffee.com/amanvishwakarma"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[hsl(45,100%,51%)] text-[hsl(0,0%,10%)] text-xs font-semibold hover:opacity-90 transition-opacity"
-                >
-                  <Coffee className="w-3.5 h-3.5" /> Buy Me a Coffee
-                </a>
+                <DonationDialog trigger={<Button variant="outline" size="sm" className="h-8 gap-1.5 rounded-md px-3 text-xs"><Coffee className="w-3.5 h-3.5" />Buy Me a Coffee</Button>} />
                 <DonationDialog />
               </div>
             </div>
