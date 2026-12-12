@@ -1,4 +1,6 @@
 # Current tasks
+- [ ] Expand priority guides with worked examples, output checks and accurate processing limitations; verify on desktop/mobile.
+- [ ] Remove the screenshot's 7905970907@ybl donation option; verify remaining QR, copy and payment link.
 - [x] Donate and Buy Me a Coffee open the shared donation window with both owner-approved UPI IDs and matching QR/copy/payment actions. Both footer buttons and exit-offer Donate verified on laptop/mobile; four tests passed. No payment sent; not published.
 - [x] Expanded four tool guides (PDF to Excel, PDF to PowerPoint, Compare, Repair), removed unsupported footer speed and repair/comparison AI claims, deferred unused guide/QR downloads, and released PowerPoint rendering buffers. Desktop/phone guide checks and real 4-slide PPTX downloads passed; desktop XLSX, comparison and renderable-page recovery passed. 10 regression tests passed. Not published; AdSense approval and Google indexing remain unverified.
 - [x] Add an app-aware AI Gateway assistant with URL-based threads saved in this browser; real answers, two separate threads, reload restoration and phone layout verified. 19 regression tests passed; existing unrelated lint errors remain. Not published.

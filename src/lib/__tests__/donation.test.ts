@@ -9,8 +9,8 @@ describe("Donation UPI recipient", () => {
   it("allows the donor to choose the amount", () => {
     expect(new URL(DONATION_UPI_LINK).searchParams.has("am")).toBe(false);
   });
-  it("offers both owner-approved donation IDs", () => {
-    expect(DONATION_OPTIONS.map((option) => option.id)).toEqual(["Docu2026@nyes", "7905970907@ybl"]);
+  it("only offers the remaining owner-approved donation ID", () => {
+    expect(DONATION_OPTIONS.map((option) => option.id)).toEqual(["Docu2026@nyes"]);
   });
   it("keeps each donation link matched to its displayed recipient", () => {
     for (const option of DONATION_OPTIONS) {

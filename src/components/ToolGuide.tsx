@@ -9,6 +9,8 @@ export interface ToolGuideNextStep {
   label: string;
   to: string;
   note: string;
+  example?: { title: string; scenario: string; walkthrough: string; check: string };
+  outputChecks?: string[];
 }
 
 export interface ToolGuideProps {
@@ -32,6 +34,8 @@ const ToolGuide = ({
   uses,
   noteTitle,
   note,
+  example,
+  outputChecks,
   troubleshooting,
   faqs,
   nextSteps,
@@ -55,6 +59,23 @@ const ToolGuide = ({
         <h3 className="text-lg font-semibold mb-2">{noteTitle}</h3>
         <p className="text-muted-foreground leading-relaxed">{note}</p>
       </div>
+      {example && (
+        <div className="space-y-3">
+          <h3 className="text-lg font-semibold">Worked example: {example.title}</h3>
+          <p className="text-xs text-muted-foreground">Illustrative workflow, not a measured result or customer testimonial.</p>
+          <p className="text-muted-foreground leading-relaxed">{example.scenario}</p>
+          <p className="text-muted-foreground leading-relaxed">{example.walkthrough}</p>
+          <p className="text-muted-foreground leading-relaxed"><strong className="text-foreground">Check the result: </strong>{example.check}</p>
+        </div>
+      )}
+      {outputChecks && outputChecks.length > 0 && (
+        <div>
+          <h3 className="text-lg font-semibold mb-2">Before you share the result</h3>
+          <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
+            {outputChecks.map((check) => <li key={check}>{check}</li>)}
+          </ul>
+        </div>
+      )}
       {troubleshooting && troubleshooting.length > 0 && (
         <div>
           <h3 className="text-lg font-semibold mb-3">Troubleshooting common issues</h3>

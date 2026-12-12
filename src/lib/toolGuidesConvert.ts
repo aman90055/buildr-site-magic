@@ -55,6 +55,17 @@ export const imageToPdfGuide: ToolGuideProps = {
     "Press Convert to PDF to pack each image onto its own page.",
     "Download images.pdf and check every page in a PDF viewer before sending.",
   ],
+  example: {
+    "title": "a two-sided document photographed on a phone",
+    "scenario": "Suppose an application asks for the front and back of a document in one PDF. Prepare two upright JPG or PNG photos with all four corners visible; remove unrelated background and check glare before uploading.",
+    "walkthrough": "Add the front first and the back second, then review the thumbnail list. This page embeds images in the displayed sequence; it does not offer page dragging. If the order is wrong, remove and add them again or use Organize PDF after conversion.",
+    "check": "Open both pages and ensure small letters are readable. Pages follow the images’ dimensions rather than a guaranteed A4 layout, and the PDF contains images, not newly recognised selectable text. Keep the source photos if a recipient asks for a clearer copy."
+  },
+  outputChecks: [
+    "Check the recipient’s requirements for page size, colour, resolution and file size; creating a PDF alone does not satisfy every portal.",
+    "Rotate sideways photos before conversion. Embedding does not automatically straighten perspective or correct lighting.",
+    "Photos are processed locally on this page. Do not assume all other tools use the same processing or storage behavior."
+  ],
   uses: [
     "Students: bundle phone photos of handwritten homework or lab records into one PDF submission.",
     "Job & college forms: combine front and back photos of documents into a single PDF upload.",
@@ -99,6 +110,17 @@ export const pdfToWordGuide: ToolGuideProps = {
     "Review the extracted text in the preview box to check reading order and line breaks.",
     "Click Download Word (.docx) or Copy Text to continue editing in your word processor.",
   ],
+  example: {
+    "title": "recovering paragraphs from an old report",
+    "scenario": "Suppose the original Word draft is missing but you have a PDF with selectable paragraphs. This tool can recover text for editing; it cannot recreate the original designed report with all its pictures and formatting.",
+    "walkthrough": "Try highlighting a sentence in the PDF first. Upload the file, inspect the extracted preview, then download DOCX. In your word processor, rebuild headings and paragraph spacing using styles, and remove repeated headers only after checking the source pages.",
+    "check": "Compare the first and last paragraph of each section, footnotes, bullet order and special characters. Save the recovered document under a new name. If all pages are scans, recognise page images with OCR and paste the checked text into Word instead."
+  },
+  outputChecks: [
+    "Check reading order on multi-column pages before editing; rearranged text can change the meaning of a paragraph.",
+    "Do not expect images, table structure, original fonts or a legally significant signature to be reconstructed from extracted text.",
+    "Retain the PDF as the source of record. A DOCX that opens successfully can still contain incomplete or misordered content."
+  ],
   uses: [
     "Editing drafts: recover editable text from an old PDF report when you no longer have the original Word file.",
     "Reusing clauses: pull paragraphs from a contract template or policy document into a new draft.",
@@ -138,6 +160,17 @@ export const wordToPdfGuide: ToolGuideProps = {
     "Review the extracted text preview and make any quick wording edits you need.",
     "Click Convert to PDF to generate paginated PDF pages locally.",
     "Download the finished PDF and check page breaks from start to finish.",
+  ],
+  example: {
+    "title": "sharing a plain meeting note",
+    "scenario": "Suppose you have a short DOCX containing meeting notes and want a readable PDF without installing a word processor. This workflow suits text-first content; a branded letterhead, image-heavy report or formal table needs the original application’s PDF export.",
+    "walkthrough": "Upload DOCX or paste the text, check the preview for missing paragraphs and edit the wording before converting. Older DOC files must be saved as DOCX elsewhere first. The generated pages are image-based, so visible text does not imply that search and copy will work in a PDF viewer.",
+    "check": "Read the first and last line of every page and check long words, headings and non-Latin characters. If selectable text, accessible reading order or exact pagination is required, export from Word, Google Docs or LibreOffice instead."
+  },
+  outputChecks: [
+    "Check line breaks and page boundaries in the downloaded file rather than judging only the text preview.",
+    "Verify whether the recipient requires searchable or accessible text; image-based pages are not a replacement for a tagged, text-based PDF.",
+    "Keep the editable source separately. Password protection later does not restore missing pictures or original Word formatting."
   ],
   uses: [
     "Quick sharing: send a clean, non-editable PDF copy of a text draft, notice, or meeting note.",

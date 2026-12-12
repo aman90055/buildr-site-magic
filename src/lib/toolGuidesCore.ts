@@ -4,12 +4,23 @@ export const mergeGuide: ToolGuideProps = {
   id: "merge-guide",
   title: "How to merge PDF files",
   intro:
-    "Combine two or more PDFs into one document without installing desktop software. Merging runs directly in your browser, so files stay on your device unless you are signed in and save a copy to your account.",
+    "Combine two or more PDFs into one document without installing desktop software. Merging runs directly in your browser. When you are signed in, the finished PDF is also saved to private account storage with a job record; signed-out results are not saved to an account.",
   steps: [
     "Add two or more PDFs by dropping them onto the upload box or selecting them from your device.",
     "Drag files up or down in the list to set the exact order in which each document should appear.",
     "Press Merge PDFs and wait for the browser to assemble the combined file.",
     "Download the merged PDF and open it once to confirm the page order before sharing.",
+  ],
+  example: {
+    "title": "an assignment packet in the required order",
+    "scenario": "Suppose your submission has a one-page cover, a six-page report and a two-page reference list in three PDFs. The goal is one nine-page file in that sequence, not a new layout or smaller images.",
+    "walkthrough": "Add the three files and drag the cover above the report and the references below it. Read the filenames in the queue before merging. Whole-file order determines page order; selecting files in your device picker is not a substitute for checking the queue.",
+    "check": "Open pages 1, 2, 7, 8 and 9 to inspect the boundaries between documents. Keep all three originals until the submission is accepted. If one reference page needs to move, organise the merged PDF afterwards."
+  },
+  outputChecks: [
+    "Compare the final page count with the sum of your source documents; look for duplicate cover pages or missing appendices.",
+    "Mixed portrait and landscape pages keep their own sizes. Inspect print preview if the recipient expects uniform paper.",
+    "Do not assume bookmarks, interactive forms or existing digital signatures survive a new combined file unchanged. Check those separately or keep the signed original."
   ],
   uses: [
     "Students: combine a cover page, assignment chapters, and bibliography into one upload.",
@@ -59,6 +70,17 @@ export const compressGuide: ToolGuideProps = {
     "Press Compress and compare the original and new file sizes before downloading.",
     "Open the downloaded PDF and zoom in on small text or stamps to confirm legibility.",
   ],
+  example: {
+    "title": "a scan for a portal with a size cap",
+    "scenario": "Suppose a portal accepts files below 2 MB and your scanned application is larger. That is a target to check, not a promised compression result. Save an untouched original before trying a setting.",
+    "walkthrough": "Try Less first when preserving selectable text matters. If the scan remains too large, try Recommended on the original and compare its displayed size and readability. Use Extreme only if smaller images are acceptable; repeatedly compressing the previous result can compound quality loss.",
+    "check": "Confirm the actual downloaded size satisfies the portal limit, then inspect names, fine print, QR codes and stamps at normal reading size and zoomed in. If neither setting works, remove unnecessary pages or obtain a lower-resolution source scan."
+  },
+  outputChecks: [
+    "A zero-percent reduction can be a valid outcome for an already optimised PDF; it is not proof that the tool failed.",
+    "For a resume, check text selection and copying after compression. Choose Less if the recipient needs a text-readable document.",
+    "Keep the smallest copy that is still readable, not merely the smallest copy. No fixed reduction or processing time applies to every file."
+  ],
   uses: [
     "Students: bring an assignment or thesis under a university portal's MB cap.",
     "Job seekers: keep a resume and certificate bundle light enough for email and ATS uploads.",
@@ -104,6 +126,17 @@ export const splitGuide: ToolGuideProps = {
     "Press Extract to build a new PDF containing only your selected pages.",
     "Download the extracted PDF and check the page count before sending.",
   ],
+  example: {
+    "title": "extracting a certificate from a document pack",
+    "scenario": "Suppose a twelve-page pack contains a certificate on PDF pages 5 and 6. The printed page labels may differ from the viewer positions: a cover or unnumbered insert can shift the numbers.",
+    "walkthrough": "Review the thumbnails, select the two certificate pages and use Extract. Selection builds one new PDF in source order; it does not create a separate download for each selected page. If you need two separate files, extract each page in a separate pass.",
+    "check": "Open the two-page output and confirm that both sides of the certificate are present, with no unrelated personal records. The original twelve-page pack remains your source; do not replace it until you have checked the new file."
+  },
+  outputChecks: [
+    "Check the visible page content rather than relying only on printed numbering or filenames.",
+    "Inspect stamps and signatures near the page edges. Extraction preserves pages, but sending the wrong page can still disclose private information.",
+    "Use Organize PDF for a custom sequence; selecting a later page first does not change the extracted order."
+  ],
   uses: [
     "Students: extract one chapter or reading section from a long textbook PDF.",
     "Job seekers: pull a single degree certificate out of a combined academic packet.",
@@ -138,12 +171,23 @@ export const ocrGuide: ToolGuideProps = {
   id: "ocr-guide",
   title: "How to extract text from scans and images (OCR)",
   intro:
-    "Turn scanned PDFs, printed handouts, receipts, and phone photos into editable plain text you can copy, search, or save. Optical character recognition (OCR) reads the letters in an image so you do not have to retype them.",
+    "Turn images of printed handouts, receipts, and phone photos into editable plain text you can copy or download. This page accepts images, not PDF files. For a scanned PDF, export the pages with PDF to Image first and recognise one page image at a time.",
   steps: [
-    "Upload a scanned PDF or image, or capture a page directly with your device camera.",
+    "Upload a clear page image or capture a page with your device camera. Convert PDFs to page images first.",
     "Press Extract Text and wait while the image is processed for text recognition.",
     "Proofread names, dates, and numbers carefully in the output box.",
     "Copy the text to your clipboard or download it for editing in your word processor.",
+  ],
+  example: {
+    "title": "recognising a photographed handout",
+    "scenario": "Suppose you need editable notes from a printed handout rather than a photo pasted into a document. A page image is the input; if the handout is a PDF scan, export a page image first.",
+    "walkthrough": "Take a straight-on photo with the whole text area in focus. Crop away unrelated notes before uploading, then extract the text once. Compare each paragraph against the image instead of assuming that fluent-looking output is correct. For columns, check where the reading order switches.",
+    "check": "Pay special attention to 0/O, 1/l, minus signs and decimal points. Download the text, add missing line breaks manually and keep the source image available as a reference. Recognition does not recreate the original page layout."
+  },
+  outputChecks: [
+    "Do not use unchecked recognised totals or account numbers for payments, accounting or official submissions.",
+    "Upload only images you are authorised to send to an external AI service; this is not an offline recognition tool.",
+    "A progress percentage does not measure recognition accuracy. Wait for an actual result or error, then proofread it."
   ],
   uses: [
     "Students: copy study notes from a whiteboard photo or printed textbook page.",
@@ -164,17 +208,19 @@ export const ocrGuide: ToolGuideProps = {
     },
     {
       problem: "A request is temporarily paused",
-      fix: "AI OCR endpoints apply rate limits to prevent abuse. Wait a moment before submitting the next image.",
+      fix: "Read the error message. A temporary request limit may allow a later retry, while a daily AI allowance requires waiting for it to renew. Repeated clicks do not restore your allowance.",
     },
   ],
   faqs: [
-    { q: "Which languages work best?", a: "Common languages including English and Hindi are recognised well. Rare scripts, decorative fonts, and tiny footnotes can produce lower accuracy." },
+    { q: "Can I recognise English or Hindi text?", a: "You can try either, but accuracy depends on the image and script. There is no guaranteed language count or accuracy score. Proofread the result against the source, especially for names and numbers." },
     { q: "Does OCR preserve tables and page layout?", a: "No. It returns plain text, so tables, columns, and styling will need light formatting after you copy the text." },
     { q: "When should I use OCR instead of PDF to Word?", a: "Use OCR when your PDF is a scan or photo where you cannot highlight text. If you can already highlight text in the PDF, PDF to Word extracts it directly in your browser." },
-    { q: "Is there a usage limit?", a: "AI OCR requests are rate-limited to keep the service reliable; very frequent bursts may pause briefly." },
+    { q: "Is there a usage limit?", a: "Yes. Recognition uses the shared daily AI allowance as well as temporary request limits. Follow the limit message shown by the tool; repeated retries do not bypass it." },
+    { q: "Can I upload a PDF on this page?", a: "No. This page's upload control accepts images. Use PDF to Image first, then recognise the exported page images individually." },
   ],
   nextSteps: [
     { label: "Image to Text", to: "/image-to-text", note: "extract text from a single photo and download as TXT or JSON." },
+    { label: "PDF to Image", to: "/pdf-to-image", note: "prepare page images from a scanned PDF before recognition." },
     { label: "PDF to Word", to: "/pdf-to-word", note: "convert already-selectable text PDFs directly into DOCX." },
   ],
 };
@@ -189,6 +235,17 @@ export const imageToTextGuide: ToolGuideProps = {
     "Click Extract Text and wait a few seconds for the recognised text to appear.",
     "Check the character count and proofread numbers, links, and names.",
     "Use Copy, Download TXT, or Download JSON depending on where you need the text.",
+  ],
+  example: {
+    "title": "copying an error message from a screenshot",
+    "scenario": "Suppose a colleague sends a screenshot of an error and you need the exact message for a help request. JPG, PNG or WebP is suitable; a PDF attachment needs conversion to an image first.",
+    "walkthrough": "Crop to the relevant error without removing its code or punctuation. Remove private tokens or unrelated account details before uploading the image to the AI service. Extract the text, then compare every character of the error code and file path with the screenshot.",
+    "check": "Use TXT for readable notes or JSON when you need the filename and extraction metadata alongside the text. JSON wraps the text; it does not automatically turn a receipt into verified expense categories or individual financial fields."
+  },
+  outputChecks: [
+    "Check punctuation, capital letters and spaces in URLs, code and reference numbers before copying them elsewhere.",
+    "Keep the original image when the exact source matters; plain text cannot prove how a screenshot originally looked.",
+    "If you need invoice fields and categories, use Expenses and review its results rather than treating this generic text output as accounting data."
   ],
   uses: [
     "Screenshots: copy error messages, code snippets, or slide bullet points from an image.",
