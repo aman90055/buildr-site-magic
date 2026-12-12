@@ -4,7 +4,7 @@
 - Global page navigation uses the breadcrumb and linked header logo, without duplicated header Back or floating Back/Home controls; why: repeated controls obscure tool content.
 - Founder project destinations use the shared externalLinks module; why: promotional and portfolio links must not drift apart.
 - Additional blog articles live in typed JSON collections consumed by both the blog listing and article resolver; why: one content source prevents listed articles from opening missing pages.
-- The donation QR is generated in the browser from the shared donation configuration that also drives the UPI link and displayed ID; why: the displayed QR and payment button must never send donors to different recipients.
+- Donation entry points use the shared dialog and selected donation configuration for QR, displayed ID, copy and UPI link; why: recipients cannot drift and the exit offer closes before the payment dialog opens.
 - Each `usePremium` instance uses a unique Realtime channel and a stable user-ID dependency to prevent shared subscriptions from crashing signed-in pages.
 - Office imports/exports use lazy browser libraries in shared modules; PDF password operations and image-page rebuilds use `pdfWorker.run()` to keep processing local and responsive.
 - Homepage primary PDF calls to action use the shared public entry point in `src/lib/homeAccess.ts` so marketing cannot accidentally introduce a sign-in gate.
