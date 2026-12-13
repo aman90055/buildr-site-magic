@@ -9,8 +9,6 @@ export interface ToolGuideNextStep {
   label: string;
   to: string;
   note: string;
-  example?: { title: string; scenario: string; walkthrough: string; check: string };
-  outputChecks?: string[];
 }
 
 export interface ToolGuideProps {
@@ -21,6 +19,8 @@ export interface ToolGuideProps {
   uses: string[];
   noteTitle: string;
   note: string;
+  example?: { title: string; scenario: string; walkthrough: string; check: string };
+  outputChecks?: string[];
   troubleshooting?: ToolGuideTrouble[];
   faqs: { q: string; a: string }[];
   nextSteps?: ToolGuideNextStep[];
