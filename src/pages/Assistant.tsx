@@ -6,7 +6,7 @@ import AssistantChatWindow from "@/components/AssistantChatWindow";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { PanelLeft, Plus, Trash2 } from "lucide-react";
-import docunovaLogo from "@/assets/logo.png";
+import docunovaLogo from "@/assets/docunova-logo.asset.json";
 import {
   createAssistantThread,
   deriveThreadTitle,
@@ -81,7 +81,7 @@ const Assistant = () => {
     <div className="flex h-full flex-col">
       <div className="flex items-center justify-between gap-2 p-3 border-b border-border">
         <div className="flex items-center gap-2 min-w-0">
-          <img src={docunovaLogo} alt="" className="w-6 h-6 rounded-md object-contain" />
+          <img src={docunovaLogo.url} alt="" className="w-6 h-6 rounded-md object-contain" />
           <span className="font-semibold text-sm truncate">Chats</span>
         </div>
         <Button size="sm" variant="outline" onClick={handleNewThread} className="gap-1.5">

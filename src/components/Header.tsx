@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/docunova-logo.asset.json";
 import {
   NavigationMenu,
   NavigationMenuItem,
@@ -70,7 +70,7 @@ const Header = () => {
               className="flex items-center gap-2 sm:gap-2.5 text-lg sm:text-xl font-display font-bold text-foreground shrink-0"
             >
               <img
-                src={logo}
+                src={logo.url}
                 alt="Docunova logo — free online PDF and document editing platform"
                 width={36}
                 height={36}

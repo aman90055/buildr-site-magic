@@ -22,7 +22,7 @@ import {
 } from "@/components/ai-elements/prompt-input";
 import { Shimmer } from "@/components/ai-elements/shimmer";
 import { AlertCircle } from "lucide-react";
-import docunovaLogo from "@/assets/logo.png";
+import docunovaLogo from "@/assets/docunova-logo.asset.json";
 import {
   getMessageText,
   type AssistantMessage,
@@ -97,7 +97,7 @@ const AssistantChatWindow = ({ thread, onUpdateMessages }: AssistantChatWindowPr
           {messages.length === 0 ? (
             <div className="py-10 text-center space-y-6">
               <img
-                src={docunovaLogo}
+                src={docunovaLogo.url}
                 alt="Docunova Assistant"
                 className="w-14 h-14 mx-auto rounded-2xl object-contain border border-border bg-background p-1.5"
               />
