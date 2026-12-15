@@ -3,7 +3,8 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Brain, FileText, Image, Lock, Merge, Scissors, Minimize2, Star, Search, X, PenTool, Receipt, ArrowLeftRight, LayoutGrid } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { getAllTools, type ToolCategory, type ToolMeta } from "@/lib/toolRegistry";
+import { CATEGORY_META, getAllTools, type ToolCategory, type ToolMeta } from "@/lib/toolRegistry";
+import type { HomepageContent } from "@/lib/homepageContent";
 
 const categories: { value: ToolCategory | "all" | "favorites" | "recent"; label: string }[] = [
   { value: "all", label: "All tools" }, { value: "organize", label: "Organize PDF" },
@@ -14,17 +15,15 @@ const categories: { value: ToolCategory | "all" | "favorites" | "recent"; label:
 ];
 const icons = { organize: LayoutGrid, convert: ArrowLeftRight, edit: PenTool, security: Lock, image: Image, ai: Brain, documents: Receipt };
 const colors = { organize: "bg-brand-blue/10 text-brand-blue", convert: "bg-brand-green/10 text-brand-green", edit: "bg-brand-orange/10 text-brand-orange", security: "bg-brand-blue/10 text-brand-blue", image: "bg-brand-cyan/10 text-brand-cyan", ai: "bg-brand-purple/10 text-brand-purple", documents: "bg-brand-pink/10 text-brand-pink" };
-const featured = ["/merge", "/split", "/compress", "/image-to-pdf", "/pdf-to-word", "/image-to-text", "/edit-pdf", "/sign-pdf"];
 const summaries: Record<string, string> = {
   "/merge": "Combine PDF files in the order you choose.", "/split": "Separate a PDF or extract selected page ranges.",
   "/compress": "Reduce PDF size; results depend on the file.", "/image-to-pdf": "Turn photos and images into PDF pages.",
   "/pdf-to-word": "Export extracted text to a Word document.", "/image-to-text": "Recognise text in an image with online OCR.",
   "/edit-pdf": "Add text and annotations to PDF pages.", "/sign-pdf": "Add a typed or drawn signature to a PDF.",
 };
-const tools = [...getAllTools()].sort((a, b) => {
-  const ai = featured.indexOf(a.slug), bi = featured.indexOf(b.slug);
-  return (ai < 0 ? featured.length : ai) - (bi < 0 ? featured.length : bi);
-});
+const allTools = getAllTools();
+const groupOrder: ToolCategory[] = ["organize", "convert", "edit", "security", "image", "ai", "documents"];
+const labelFor = (value: ToolCategory) => categories.find(item => item.value === value)?.label ?? value;
 function readList(key: string): string[] {
   try { const value: unknown = JSON.parse(localStorage.getItem(key) ?? "[]"); return Array.isArray(value) ? value.filter((item): item is string => typeof item === "string") : []; } catch { return []; }
 }
@@ -52,7 +51,8 @@ const ToolCard = ({ tool, size, isFav, onOpen, onFav }: CardProps) => {
   );
 };
 
-const PopularTools = () => {
+type Props = { featured: string[]; showPopular: boolean; heading: string; subheading: string };
+const PopularTools = ({ featured, showPopular, heading, subheading }: Props) => {
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState<(typeof categories)[number]["value"]>("all");
   const [favorites, setFavorites] = useState<string[]>([]);
@@ -64,35 +64,60 @@ const PopularTools = () => {
     setFavorites(next); save("depai_tool_favorites", next);
   };
   const open = (slug: string) => { const next = [slug, ...recent.filter(value => value !== slug)].slice(0, 12); setRecent(next); save("depai_tool_recent", next); };
-  const filtered = useMemo(() => tools.filter(tool => {
+  const query = search.trim().toLowerCase();
+  const filtered = useMemo(() => allTools.filter(tool => {
     const matchesCategory = category === "all" || (category === "favorites" ? favorites.includes(tool.slug) : category === "recent" ? recent.includes(tool.slug) : tool.category === category);
-    const query = search.trim().toLowerCase();
-    return matchesCategory && `${tool.name} ${tool.short}`.toLowerCase().includes(query);
-  }), [search, category, favorites, recent]);
-  const browsingAll = category === "all" && !search.trim();
-  const spotlightTools = browsingAll ? filtered.filter(tool => featured.includes(tool.slug)) : [];
-  const restTools = browsingAll ? filtered.filter(tool => !featured.includes(tool.slug)) : filtered;
+    return matchesCategory && `${tool.name} ${tool.short} ${labelFor(tool.category)}`.toLowerCase().includes(query);
+  }), [query, category, favorites, recent]);
+  const counts = useMemo(() => {
+    const out: Record<string, number> = { all: allTools.length, favorites: favorites.length, recent: recent.length };
+    allTools.forEach(tool => { out[tool.category] = (out[tool.category] ?? 0) + 1; });
+    return out;
+  }, [favorites, recent]);
+  const browsingAll = category === "all" && !query;
+  const spotlightTools = browsingAll && showPopular
+    ? featured.map(slug => allTools.find(tool => tool.slug === slug)).filter((tool): tool is ToolMeta => Boolean(tool))
+    : [];
+  const groups = browsingAll ? groupOrder.map(value => ({ value, tools: allTools.filter(tool => tool.category === value) })).filter(group => group.tools.length > 0) : [];
   const cardProps = (tool: ToolMeta) => ({ tool, isFav: favorites.includes(tool.slug), onOpen: open, onFav: toggleFavorite });
+  const grid = "grid grid-cols-1 gap-3 min-[400px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4";
   return (
     <section id="tools" className="mx-auto max-w-7xl scroll-mt-24 px-5 py-10 sm:px-8 sm:py-12" aria-labelledby="tools-heading">
       <div className="mb-6 flex flex-col justify-between gap-5 md:flex-row md:items-center">
-        <div><h2 id="tools-heading" className="font-display text-2xl font-bold sm:text-3xl">What do you need to do?</h2><p className="mt-2 text-sm text-muted-foreground">PDFs, images and everyday documents.</p></div>
-        <div className="relative w-full md:w-80"><Search className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" /><Input aria-label="Search tools" placeholder="Search tools…" value={search} onChange={event => setSearch(event.target.value)} className="h-10 rounded-lg bg-card pl-10 pr-10" />{search && <Button variant="ghost" size="icon-xs" aria-label="Clear search" className="absolute right-2 top-2" onClick={() => setSearch("")}><X /></Button>}</div>
+        <div className="min-w-0"><h2 id="tools-heading" className="font-display text-2xl font-bold sm:text-3xl">{heading}</h2><p className="mt-2 text-sm text-muted-foreground">{subheading}</p></div>
+        <div className="relative w-full shrink-0 md:w-80"><Search className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" /><Input aria-label="Search tools" placeholder="Search all tools…" value={search} onChange={event => setSearch(event.target.value)} className="h-10 rounded-lg bg-card pl-10 pr-10" />{search && <Button variant="ghost" size="icon-xs" aria-label="Clear search" className="absolute right-2 top-2" onClick={() => setSearch("")}><X /></Button>}</div>
       </div>
-      <div className="mb-6 flex flex-wrap gap-2" role="group" aria-label="Tool categories">{categories.map(item => <Button key={item.value} size="sm" variant={category === item.value ? "default" : "ghost"} aria-pressed={category === item.value} onClick={() => setCategory(item.value)} className="rounded-lg px-3">{item.label}</Button>)}</div>
-      <p className="mb-4 text-xs text-muted-foreground" aria-live="polite">{filtered.length} tools{browsingAll ? " · Popular choices first" : " found"}</p>
-      {browsingAll && spotlightTools.length > 0 && (
-        <>
+      <div className="-mx-5 mb-6 flex gap-2 overflow-x-auto px-5 pb-2 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0" role="group" aria-label="Tool categories">
+        {categories.map(item => (
+          <Button key={item.value} size="sm" variant={category === item.value ? "default" : "outline"} aria-pressed={category === item.value} onClick={() => setCategory(item.value)} className="shrink-0 rounded-lg px-3">
+            {item.label}<span className={`ml-1.5 text-xs tabular-nums ${category === item.value ? "opacity-80" : "text-muted-foreground"}`}>{counts[item.value] ?? 0}</span>
+          </Button>
+        ))}
+      </div>
+      <p className="mb-4 text-xs text-muted-foreground" aria-live="polite">{browsingAll ? `${allTools.length} tools in ${groups.length} categories` : `${filtered.length} ${filtered.length === 1 ? "tool" : "tools"} found`}</p>
+      {spotlightTools.length > 0 && (
+        <div className="mb-10">
           <h3 className="mb-3 font-display text-sm font-semibold uppercase tracking-wide text-muted-foreground">Popular right now</h3>
           <div className="grid grid-cols-1 gap-3 min-[400px]:grid-cols-2 lg:grid-cols-4">
             {spotlightTools.map(tool => <ToolCard key={tool.slug} size="spotlight" {...cardProps(tool)} />)}
           </div>
-          <h3 className="mb-3 mt-10 font-display text-sm font-semibold uppercase tracking-wide text-muted-foreground">Every tool</h3>
-        </>
+        </div>
       )}
-      <div className="grid grid-cols-1 gap-3 min-[400px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        {restTools.map(tool => <ToolCard key={tool.slug} size="compact" {...cardProps(tool)} />)}
-      </div>
+      {browsingAll ? (
+        <div className="space-y-10">
+          {groups.map(group => (
+            <div key={group.value} data-testid={`tool-group-${group.value}`}>
+              <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                <h3 className="font-display text-lg font-semibold">{labelFor(group.value)} <span className="text-sm font-normal text-muted-foreground">· {group.tools.length}</span></h3>
+                <Link to={`/category/${group.value}`} className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline" aria-label={`About ${CATEGORY_META[group.value].title}`}>About this category<ArrowRight className="h-3 w-3" /></Link>
+              </div>
+              <div className={grid}>{group.tools.map(tool => <ToolCard key={tool.slug} size="compact" {...cardProps(tool)} />)}</div>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div className={grid}>{filtered.map(tool => <ToolCard key={tool.slug} size="compact" {...cardProps(tool)} />)}</div>
+      )}
       {filtered.length === 0 && <div className="py-12 text-center"><Search className="mx-auto mb-4 h-6 w-6 text-muted-foreground" /><h3 className="font-display text-lg font-semibold">{category === "favorites" ? "No favorites yet" : category === "recent" ? "No recent tools" : "No matching tools"}</h3><Button variant="link" onClick={() => { setCategory("all"); setSearch(""); }}>View all tools</Button></div>}
     </section>
   );

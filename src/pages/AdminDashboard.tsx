@@ -268,10 +268,11 @@ const AdminDashboard = () => {
                   <p className="text-muted-foreground">Revenue, conversions & user insights</p>
                 </div>
               </div>
-              <div className="flex gap-2">
+              <div className="flex flex-wrap gap-2">
                 <Button variant="outline" size="sm" onClick={fetchAll} disabled={loading}>
                   <RefreshCw className={`w-4 h-4 mr-1 ${loading ? "animate-spin" : ""}`} /> Refresh
                 </Button>
+                <Button asChild size="sm" variant="outline"><Link to="/admin/homepage">Edit homepage</Link></Button>
                 <Link to="/admin/payments">
                   <Button size="sm" variant="default">
                     Payments <ArrowUpRight className="w-3 h-3 ml-1" />

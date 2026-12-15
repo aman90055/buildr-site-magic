@@ -36,6 +36,20 @@
       "when": 1796302177682,
       "tag": "0004_tighten_rls_tautology_policies",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797313128549,
+      "tag": "0005_create_homepage_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797313155410,
+      "tag": "0006_homepage_settings_policy_speed",
+      "breakpoints": true
     }
   ]
 }

@@ -6,9 +6,11 @@ import Footer from "@/components/Footer";
 import HomeContent from "@/components/HomeContent";
 import AdSlot from "@/components/ads/AdSlot";
 import { AD_SLOTS } from "@/lib/adSlots";
+import { useHomepageContent } from "@/hooks/useHomepageContent";
 
 
 const Index = () => {
+  const { content } = useHomepageContent();
   return (
     <>
       <Helmet>
@@ -28,9 +30,9 @@ const Index = () => {
       <div className="home-workspace min-h-screen">
         <Header />
         <main className="pt-[70px]">
-          <Hero />
-          <PopularTools />
-          <HomeContent />
+          <Hero content={content.hero} />
+          <PopularTools featured={content.featured} showPopular={content.sections.popular} heading={content.tools.heading} subheading={content.tools.subheading} />
+          <HomeContent sections={content.sections} faqs={content.faqs} />
           <AdSlot config={AD_SLOTS.midContent} className="max-w-5xl mx-auto px-4 py-6" />
           <AdSlot config={AD_SLOTS.footer} className="max-w-5xl mx-auto px-4 py-6" />
         </main>

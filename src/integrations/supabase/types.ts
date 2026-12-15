@@ -134,6 +134,28 @@ export type Database = {
         }
         Relationships: []
       }
+      homepage_settings: {
+        Row: {
+          content: NonNullable<Json>
+          id: number
+          updated_at: string
+          updated_by: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          content?: NonNullable<Json>
+          id?: number
+          updated_at?: string
+          updated_by?: string | null
+        }
+        Update: {
+          content?: NonNullable<Json>
+          id?: number
+          updated_at?: string
+          updated_by?: string | null
+        }
+        Relationships: []
+      }
       newsletter_subscribers: {
         Row: {
           email: string

@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { trackCTA } from "@/lib/analytics";
 import { PUBLIC_PDF_START_PATH } from "@/lib/homeAccess";
 import workspace from "@/assets/home-document-workspace.jpg";
+import type { HomepageContent } from "@/lib/homepageContent";
 
 const queue = [
   { name: "assignment-part-1.pdf", pages: 12, tone: "bg-brand-blue/10 text-brand-blue" },
@@ -11,26 +12,26 @@ const queue = [
   { name: "cover-page.pdf", pages: 1, tone: "bg-brand-green/10 text-brand-green" },
 ];
 
-const Hero = () => (
+const Hero = ({ content }: { content: HomepageContent["hero"] }) => (
   <section className="relative isolate overflow-hidden border-b border-border" aria-labelledby="home-heading">
     <img src={workspace} alt="" width={1536} height={768} className="absolute inset-0 -z-20 h-full w-full object-cover object-center opacity-70 dark:opacity-15" />
     <div className="absolute inset-0 -z-10 bg-gradient-to-r from-background via-background/90 to-background/45 dark:via-background/92 dark:to-background/70" />
     <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-12 sm:px-8 sm:py-14 lg:grid-cols-[1.05fr_0.95fr] lg:py-16">
       <div className="max-w-2xl">
         <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/5 px-3 py-1 text-xs font-medium text-primary sm:text-sm">
-          <Files className="h-4 w-4" />Your everyday document workspace
+          <Files className="h-4 w-4 shrink-0" />{content.eyebrow}
         </p>
         <h1 id="home-heading" className="font-display text-4xl font-bold leading-[1.08] sm:text-5xl lg:text-6xl">
           Docunova
           <br />
-          <span className="text-gradient">Free PDF tools online.</span>
+          <span className="text-gradient">{content.headline}</span>
         </h1>
         <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-          Merge assignments, split a document or compress an attachment. Get your PDF ready to send, submit or share.
+          {content.intro}
         </p>
         <div className="mt-7 flex flex-wrap gap-3">
           <Button asChild size="lg" className="h-12 rounded-lg px-6">
-            <Link to={PUBLIC_PDF_START_PATH} onClick={() => trackCTA("Start Free", "hero", PUBLIC_PDF_START_PATH)}>Start Free<ArrowRight /></Link>
+            <Link to={PUBLIC_PDF_START_PATH} onClick={() => trackCTA("Start Free", "hero", PUBLIC_PDF_START_PATH)}>{content.ctaLabel}<ArrowRight /></Link>
           </Button>
           <Button asChild variant="outline" size="lg" className="h-12 rounded-lg bg-background/80 px-6">
             <a href="#tools" onClick={() => trackCTA("Browse tools", "hero", "#tools")}>Browse tools</a>
@@ -40,7 +41,7 @@ const Hero = () => (
           <span className="inline-flex items-center gap-2 rounded-lg border border-border/70 bg-card/70 px-3 py-1.5">No sign-in for core PDF tools</span>
           <span className="inline-flex items-center gap-2 rounded-lg border border-border/70 bg-card/70 px-3 py-1.5"><ShieldCheck className="h-4 w-4 text-brand-green" />Browser-based PDF processing</span>
         </div>
-        <p className="mt-4 max-w-xl text-xs leading-relaxed text-muted-foreground">Signed-in Merge, Split and Compress results also save to private account storage. AI tools send submitted content online and have separate limits.</p>
+        <p className="mt-4 max-w-xl text-xs leading-relaxed text-muted-foreground">{content.note}</p>
       </div>
       <div aria-hidden="true" className="relative mx-auto w-full max-w-md lg:max-w-none">
         <div className="rounded-2xl border border-border/60 bg-card/85 p-4 shadow-2xl shadow-primary/10 backdrop-blur-xl sm:p-5">
