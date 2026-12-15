@@ -1,14 +1,15 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { 
-  Menu, X, FileUp, Scissors, Minimize2, ScanText, 
+  Menu, FileUp, Scissors, Minimize2, ScanText, 
   Image, FileText, Presentation, Table, Code,
   FileImage, FileType, FileSpreadsheet, FileBadge,
-  LogIn, LogOut, User, LayoutDashboard, Sparkles, Brain,
+  LogIn, LogOut, User, LayoutDashboard,
   ChevronDown, ChevronUp, Gift, Crown
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Sheet, SheetContent, SheetTrigger, SheetClose } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetTrigger, SheetClose, SheetTitle } from "@/components/ui/sheet";
+import logo from "@/assets/docunova-logo.asset.json";
 import { useAuth } from "@/hooks/useAuth";
 import { useToast } from "@/hooks/use-toast";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
@@ -81,21 +82,15 @@ const MobileNav = () => {
           <span className="sr-only">Toggle menu</span>
         </Button>
       </SheetTrigger>
-      <SheetContent side="left" className="w-[300px] p-0 glass">
+      <SheetContent side="left" aria-describedby={undefined} className="w-[300px] max-w-[100vw] p-0 glass [&>button]:top-6 [&>button]:right-5">
+        <SheetTitle className="sr-only">Docunova menu</SheetTitle>
         <div className="flex flex-col h-full">
           {/* Header */}
-          <div className="flex items-center justify-between p-4 border-b border-border/50">
+          <div className="flex items-center justify-between p-4 pr-14 border-b border-border/50">
             <Link to="/" className="flex items-center gap-2 text-lg font-display font-bold" onClick={() => setOpen(false)}>
-              <div className="w-8 h-8 rounded-xl bg-gradient-ai flex items-center justify-center">
-                <Sparkles className="w-4 h-4 text-white" />
-              </div>
+              <img src={logo.url} alt="Docunova logo" width={32} height={32} className="w-8 h-8 rounded-xl object-contain" decoding="async" />
               <span>Docunova</span>
             </Link>
-            <SheetClose asChild>
-              <Button variant="ghost" size="icon" className="rounded-xl" aria-label="Close menu">
-                <X className="h-5 w-5" />
-              </Button>
-            </SheetClose>
           </div>
 
           {/* Navigation */}

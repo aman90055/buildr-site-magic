@@ -1,5 +1,6 @@
 # Project rules
-- Header and assistant logos use the shared lightweight logo asset pointer; browser and home-screen icons derive from the same design so brand artwork stays consistent.
+- Header, compact menu and assistant logos use the shared lightweight logo asset pointer; browser and home-screen icons derive from the same design so brand artwork stays consistent.
+- The compact menu uses SheetContent's built-in close control, not a second custom close button; why: duplicate controls overlap in the menu header.
 - Tool sharing lives beside the global breadcrumb and uses registry-derived titles and public canonical routes; why: every tool gets one share control without exposing private files or preview links.
 - The app assistant uses route-derived thread IDs, AI SDK UIMessage history in browser storage, and the app-assistant Gateway streaming function with shared AI quotas; why: separate conversations restore reliably without exposing model credentials or bypassing usage limits.
 - Global page navigation uses the breadcrumb and linked header logo, without duplicated header Back or floating Back/Home controls; why: repeated controls obscure tool content.
