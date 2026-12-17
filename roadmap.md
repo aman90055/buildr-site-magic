@@ -25,3 +25,5 @@
 - [x] Correct homepage free/paid claims and open a public PDF tool from Start Free.
 - [x] Test signed-out PDF processing and save the investigation report.
 - [x] Add the existing Docunova logo in a lightweight 3D style beside tool navigation. All 75 tool pages show the shared logo; phone/tablet/laptop and light/dark checks passed, with no page errors or overflow. Sharing tests passed. Not published.
+
+- [x] Give all 75 homepage tools operation-specific 3D-style icons and conversion-format labels. Mobile/tablet/desktop and light/dark checks passed; search, favorites and tool links exercised. Processing behavior unchanged. Not published.

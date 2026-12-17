@@ -263,6 +263,64 @@
 
 /* Premium users: hide any ad AdSense may have auto-placed before their plan loaded. */
 @layer components {
+  .tool-icon-3d {
+    position: relative;
+    display: inline-flex;
+    width: 56px;
+    height: 60px;
+    align-items: flex-start;
+    justify-content: center;
+    isolation: isolate;
+  }
+
+  .tool-icon-3d-face {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    border: 1px solid hsl(var(--tool-tone) / 0.35);
+    color: hsl(var(--tool-tone));
+    background: linear-gradient(145deg, hsl(var(--card)), hsl(var(--tool-tone) / 0.22));
+    transform: perspective(180px) rotateX(9deg) rotateY(-12deg);
+    box-shadow: inset 1px 1px 0 hsl(var(--background) / 0.85),
+      3px 4px 0 hsl(var(--tool-tone) / 0.4), 5px 9px 12px hsl(var(--tool-tone) / 0.15);
+  }
+
+  .tool-icon-3d-symbol {
+    width: 27px;
+    height: 27px;
+    filter: drop-shadow(1px 2px 0 hsl(var(--tool-tone) / 0.22));
+  }
+
+  .tool-icon-3d-format {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font-size: 8px;
+    line-height: 14px;
+    font-weight: 700;
+    padding: 0 4px;
+    border-radius: 4px;
+    border: 1px solid hsl(var(--tool-tone) / 0.3);
+    background: hsl(var(--card));
+    color: hsl(var(--tool-tone));
+  }
+
+  .tool-icon-3d-spotlight {
+    width: 64px;
+    height: 68px;
+  }
+
+  .tool-icon-3d-spotlight .tool-icon-3d-face {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+  }
+
   .tool-brand-logo {
     position: relative;
     display: inline-flex;

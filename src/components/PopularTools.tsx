@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Brain, FileText, Image, Lock, Merge, Scissors, Minimize2, Star, Search, X, PenTool, Receipt, ArrowLeftRight, LayoutGrid } from "lucide-react";
+import { ArrowRight, Star, Search, X } from "lucide-react";
+import ToolIcon3D from "@/components/ToolIcon3D";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { CATEGORY_META, getAllTools, type ToolCategory, type ToolMeta } from "@/lib/toolRegistry";
@@ -13,8 +14,6 @@ const categories: { value: ToolCategory | "all" | "favorites" | "recent"; label:
   { value: "ai", label: "AI & OCR" }, { value: "documents", label: "Documents" },
   { value: "favorites", label: "Favorites" }, { value: "recent", label: "Recent" },
 ];
-const icons = { organize: LayoutGrid, convert: ArrowLeftRight, edit: PenTool, security: Lock, image: Image, ai: Brain, documents: Receipt };
-const colors = { organize: "bg-brand-blue/10 text-brand-blue", convert: "bg-brand-green/10 text-brand-green", edit: "bg-brand-orange/10 text-brand-orange", security: "bg-brand-blue/10 text-brand-blue", image: "bg-brand-cyan/10 text-brand-cyan", ai: "bg-brand-purple/10 text-brand-purple", documents: "bg-brand-pink/10 text-brand-pink" };
 const summaries: Record<string, string> = {
   "/merge": "Combine PDF files in the order you choose.", "/split": "Separate a PDF or extract selected page ranges.",
   "/compress": "Reduce PDF size; results depend on the file.", "/image-to-pdf": "Turn photos and images into PDF pages.",
@@ -27,20 +26,15 @@ const labelFor = (value: ToolCategory) => categories.find(item => item.value ===
 function readList(key: string): string[] {
   try { const value: unknown = JSON.parse(localStorage.getItem(key) ?? "[]"); return Array.isArray(value) ? value.filter((item): item is string => typeof item === "string") : []; } catch { return []; }
 }
-const iconFor = (slug: string, category: ToolCategory) =>
-  slug === "/merge" ? Merge : slug === "/split" ? Scissors : slug === "/compress" ? Minimize2 : icons[category] ?? FileText;
 
 type CardProps = { tool: ToolMeta; size: "spotlight" | "compact"; isFav: boolean; onOpen: (slug: string) => void; onFav: (slug: string) => void };
 const ToolCard = ({ tool, size, isFav, onOpen, onFav }: CardProps) => {
-  const Icon = iconFor(tool.slug, tool.category);
   const spotlight = size === "spotlight";
   return (
     <article className={`group relative rounded-xl border border-border bg-card/80 transition-colors hover:border-primary/50 hover:shadow-md ${spotlight ? "p-5" : ""}`}>
       <Link to={tool.slug} onClick={() => onOpen(tool.slug)} className="block h-full rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
         <div className={spotlight ? "" : "p-5"}>
-          <div className={`mb-4 flex items-center justify-center rounded-xl ${colors[tool.category]} ${spotlight ? "h-12 w-12" : "h-10 w-10"}`}>
-            <Icon className={spotlight ? "h-6 w-6" : "h-5 w-5"} />
-          </div>
+          <ToolIcon3D tool={tool} spotlight={spotlight} />
           <h3 className={`pr-2 font-display font-semibold group-hover:text-primary ${spotlight ? "text-lg" : "text-base"}`}>{tool.name}</h3>
           <p className={`mt-2 line-clamp-2 text-sm leading-5 text-muted-foreground ${spotlight ? "min-h-10" : "min-h-10"}`}>{summaries[tool.slug] ?? tool.short}</p>
           <span className="mt-4 flex items-center gap-2 text-xs font-medium text-primary">Open tool<ArrowRight className="h-3 w-3" /></span>
