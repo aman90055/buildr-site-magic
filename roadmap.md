@@ -24,3 +24,4 @@
 - [x] Compare Search Console pages and queries for Aug 19–Sep 15 and Sep 16–Oct 13; separate evidence from hypotheses.
 - [x] Correct homepage free/paid claims and open a public PDF tool from Start Free.
 - [x] Test signed-out PDF processing and save the investigation report.
+- [x] Add the existing Docunova logo in a lightweight 3D style beside tool navigation. All 75 tool pages show the shared logo; phone/tablet/laptop and light/dark checks passed, with no page errors or overflow. Sharing tests passed. Not published.

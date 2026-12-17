@@ -262,6 +262,31 @@
 }
 
 /* Premium users: hide any ad AdSense may have auto-placed before their plan loaded. */
+@layer components {
+  .tool-brand-logo {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    border: 1px solid hsl(var(--color-cyan) / 0.3);
+    background: linear-gradient(145deg, hsl(var(--card)), hsl(var(--color-blue) / 0.16));
+    box-shadow: inset 1px 1px 0 hsl(var(--background) / 0.8),
+      0 3px 0 hsl(var(--color-blue) / 0.38),
+      0 7px 12px hsl(var(--color-blue) / 0.2);
+  }
+
+  .tool-brand-logo img {
+    object-fit: contain;
+    transform: perspective(120px) rotateY(-12deg) rotateX(8deg) translateY(-1px);
+    filter: drop-shadow(2px 3px 1px hsl(var(--color-blue) / 0.35));
+  }
+
+}
+
 html[data-ad-free="true"] ins.adsbygoogle,
 html[data-ad-free="true"] .google-auto-placed,
 html[data-ad-free="true"] .adsbygoogle-noablate {
