@@ -31,13 +31,13 @@ type CardProps = { tool: ToolMeta; size: "spotlight" | "compact"; isFav: boolean
 const ToolCard = ({ tool, size, isFav, onOpen, onFav }: CardProps) => {
   const spotlight = size === "spotlight";
   return (
-    <article className={`group relative rounded-xl border border-border bg-card/80 transition-colors hover:border-primary/50 hover:shadow-md ${spotlight ? "p-5" : ""}`}>
-      <Link to={tool.slug} onClick={() => onOpen(tool.slug)} className="block h-full rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-        <div className={spotlight ? "" : "p-5"}>
+    <article className={`group relative flex h-full flex-col rounded-xl border border-border bg-card/80 transition-colors hover:border-primary/50 hover:shadow-md ${spotlight ? "p-5" : ""}`}>
+      <Link to={tool.slug} onClick={() => onOpen(tool.slug)} className="flex flex-1 flex-col rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+        <div className={`flex flex-1 flex-col ${spotlight ? "" : "p-5"}`}>
           <ToolIcon3D tool={tool} spotlight={spotlight} />
-          <h3 className={`pr-2 font-display font-semibold group-hover:text-primary ${spotlight ? "text-lg" : "text-base"}`}>{tool.name}</h3>
+          <h3 className={`pr-8 font-display font-semibold group-hover:text-primary ${spotlight ? "text-lg" : "text-base"}`}>{tool.name}</h3>
           <p className={`mt-2 line-clamp-2 text-sm leading-5 text-muted-foreground ${spotlight ? "min-h-10" : "min-h-10"}`}>{summaries[tool.slug] ?? tool.short}</p>
-          <span className="mt-4 flex items-center gap-2 text-xs font-medium text-primary">Open tool<ArrowRight className="h-3 w-3" /></span>
+          <span className="mt-auto flex items-center gap-2 pt-4 text-xs font-medium text-primary">Open tool<ArrowRight className="h-3 w-3" /></span>
         </div>
       </Link>
       <Button variant="ghost" size="icon-sm" aria-label={`${isFav ? "Remove" : "Add"} ${tool.name} ${isFav ? "from" : "to"} favorites`} aria-pressed={isFav} title={isFav ? "Remove from favorites" : "Add to favorites"} onClick={() => onFav(tool.slug)} className="absolute right-3 top-3 rounded-lg"><Star className={isFav ? "fill-brand-orange text-brand-orange" : "text-muted-foreground"} /></Button>
