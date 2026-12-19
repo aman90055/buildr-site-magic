@@ -31,11 +31,11 @@ type CardProps = { tool: ToolMeta; size: "spotlight" | "compact"; isFav: boolean
 const ToolCard = ({ tool, size, isFav, onOpen, onFav }: CardProps) => {
   const spotlight = size === "spotlight";
   return (
-    <article className={`group relative flex h-full flex-col rounded-xl border border-border bg-card/80 transition-colors hover:border-primary/50 hover:shadow-md ${spotlight ? "p-5" : ""}`}>
+    <article className="group relative flex h-full min-w-0 flex-col rounded-xl border border-border bg-card/80 transition-colors hover:border-primary/50 hover:shadow-md">
       <Link to={tool.slug} onClick={() => onOpen(tool.slug)} className="flex flex-1 flex-col rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-        <div className={`flex flex-1 flex-col ${spotlight ? "" : "p-5"}`}>
+        <div className="flex flex-1 flex-col p-5 sm:p-6">
           <ToolIcon3D tool={tool} spotlight={spotlight} />
-          <h3 className={`pr-8 font-display font-semibold group-hover:text-primary ${spotlight ? "text-lg" : "text-base"}`}>{tool.name}</h3>
+          <h3 className={`min-h-12 font-display font-semibold leading-6 group-hover:text-primary ${spotlight ? "text-lg" : "text-base"}`}>{tool.name}</h3>
           <p className={`mt-2 line-clamp-2 text-sm leading-5 text-muted-foreground ${spotlight ? "min-h-10" : "min-h-10"}`}>{summaries[tool.slug] ?? tool.short}</p>
           <span className="mt-auto flex items-center gap-2 pt-4 text-xs font-medium text-primary">Open tool<ArrowRight className="h-3 w-3" /></span>
         </div>
@@ -74,7 +74,7 @@ const PopularTools = ({ featured, showPopular, heading, subheading }: Props) => 
     : [];
   const groups = browsingAll ? groupOrder.map(value => ({ value, tools: allTools.filter(tool => tool.category === value) })).filter(group => group.tools.length > 0) : [];
   const cardProps = (tool: ToolMeta) => ({ tool, isFav: favorites.includes(tool.slug), onOpen: open, onFav: toggleFavorite });
-  const grid = "grid grid-cols-1 gap-3 min-[400px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4";
+  const grid = "grid grid-cols-1 items-stretch gap-4 min-[540px]:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6 xl:grid-cols-4";
   return (
     <section id="tools" className="mx-auto max-w-7xl scroll-mt-24 px-5 py-10 sm:px-8 sm:py-12" aria-labelledby="tools-heading">
       <div className="mb-6 flex flex-col justify-between gap-5 md:flex-row md:items-center">
@@ -90,18 +90,18 @@ const PopularTools = ({ featured, showPopular, heading, subheading }: Props) => 
       </div>
       <p className="mb-4 text-xs text-muted-foreground" aria-live="polite">{browsingAll ? `${allTools.length} tools in ${groups.length} categories` : `${filtered.length} ${filtered.length === 1 ? "tool" : "tools"} found`}</p>
       {spotlightTools.length > 0 && (
-        <div className="mb-10">
-          <h3 className="mb-3 font-display text-sm font-semibold uppercase tracking-wide text-muted-foreground">Popular right now</h3>
-          <div className="grid grid-cols-1 gap-3 min-[400px]:grid-cols-2 lg:grid-cols-4">
+        <div className="mb-12 sm:mb-14">
+          <h3 className="mb-4 font-display text-sm font-semibold uppercase tracking-wide text-muted-foreground">Popular right now</h3>
+          <div className={grid}>
             {spotlightTools.map(tool => <ToolCard key={tool.slug} size="spotlight" {...cardProps(tool)} />)}
           </div>
         </div>
       )}
       {browsingAll ? (
-        <div className="space-y-10">
+        <div className="space-y-12 sm:space-y-14">
           {groups.map(group => (
             <div key={group.value} data-testid={`tool-group-${group.value}`}>
-              <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+              <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
                 <h3 className="font-display text-lg font-semibold">{labelFor(group.value)} <span className="text-sm font-normal text-muted-foreground">· {group.tools.length}</span></h3>
                 <Link to={`/category/${group.value}`} className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline" aria-label={`About ${CATEGORY_META[group.value].title}`}>About this category<ArrowRight className="h-3 w-3" /></Link>
               </div>
