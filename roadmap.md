@@ -1,4 +1,6 @@
 # Current tasks
+- [x] Refresh homepage styling and verify search, favorites, public navigation, and phone/tablet/laptop layouts in light and dark modes.
+- [ ] Add the owner-selected looping homepage video; generated scenes selected, preparing a lightweight silent clip.
 - [x] Expand eight priority guides (Merge, Compress, Split, OCR, Image to Text, Image to PDF, PDF to Word, Word to PDF) with illustrative workflows and output checklists. Correct OCR image-only input and shared AI allowance wording. All eight checked on desktop/mobile, six regression tests passed. Not published; AdSense approval remains unverified.
 - [x] Remove 7905970907@ybl from donations; retain only Docu2026@nyes and hide the redundant selector. Both footer entry points, remaining QR, copy and payment link verified on desktop/mobile; four donation tests passed. No payment sent; not published.
 - [x] Expanded four tool guides (PDF to Excel, PDF to PowerPoint, Compare, Repair), removed unsupported footer speed and repair/comparison AI claims, deferred unused guide/QR downloads, and released PowerPoint rendering buffers. Desktop/phone guide checks and real 4-slide PPTX downloads passed; desktop XLSX, comparison and renderable-page recovery passed. 10 regression tests passed. Not published; AdSense approval and Google indexing remain unverified.
