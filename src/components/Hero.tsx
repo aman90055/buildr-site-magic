@@ -1,3 +1,5 @@
+import { useEffect, useRef, useState } from "react";
+import homeLoop from "@/assets/docunova-home-loop.asset.json";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Files, GripVertical, ShieldCheck, Sparkles, Check, FileCheck2 } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -12,9 +14,32 @@ const queue = [
   { name: "cover-page.pdf", pages: 1, tone: "bg-brand-green/10 text-brand-green" },
 ];
 
-const Hero = ({ content }: { content: HomepageContent["hero"] }) => (
+const Hero = ({ content }: { content: HomepageContent["hero"] }) => {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [playBackground, setPlayBackground] = useState(false);
+  useEffect(() => {
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const update = () => setPlayBackground(!media.matches);
+    update();
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    const update = () => {
+      if (document.hidden) video.pause();
+      else void video.play().catch(() => {});
+    };
+    document.addEventListener("visibilitychange", update);
+    return () => document.removeEventListener("visibilitychange", update);
+  }, [playBackground]);
+  return (
   <section className="home-hero relative isolate overflow-hidden border-b border-border/60" aria-labelledby="home-heading">
     <img src={workspace} alt="" width={1536} height={768} className="absolute inset-0 -z-20 h-full w-full object-cover object-center opacity-[0.12] dark:opacity-[0.07]" />
+    {playBackground && <video ref={videoRef} data-testid="home-background-video" autoPlay muted loop playsInline preload="metadata" poster={workspace} aria-hidden="true" className="pointer-events-none absolute inset-0 -z-20 h-full w-full object-cover opacity-25 dark:opacity-10">
+      <source src={homeLoop.url} type="video/mp4" />
+    </video>}
     <div className="home-hero-wash absolute inset-0 -z-10" />
     <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16 lg:py-24">
       <div className="max-w-2xl">
@@ -83,5 +108,6 @@ const Hero = ({ content }: { content: HomepageContent["hero"] }) => (
       </div>
     </div>
   </section>
-);
+  );
+};
 export default Hero;
