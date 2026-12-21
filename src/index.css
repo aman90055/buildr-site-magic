@@ -6,7 +6,8 @@
 
 @layer base {
   :root {
-    --background: 220 30% 99%;
+    color-scheme: light;
+    --background: 0 0% 100%;
     --foreground: 230 35% 8%;
 
     --card: 0 0% 100%;
@@ -133,7 +134,7 @@
   }
 
   .home-workspace {
-    --background: 218 40% 98%;
+    --background: 0 0% 100%;
     --primary: 215 85% 45%;
     --ring: 215 85% 45%;
     --color-blue: 215 85% 45%;

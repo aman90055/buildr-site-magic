@@ -19,7 +19,6 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { useToast } from "@/hooks/use-toast";
-import ThemeToggle from "./ThemeToggle";
 import SearchDialog from "./SearchDialog";
 import MobileNav from "./MobileNav";
 
@@ -142,7 +141,6 @@ const Header = () => {
                 <Search className="h-4 w-4" />
               </Button>
 
-              <ThemeToggle />
               
               {loading ? (
                 <Loader2 className="h-5 w-5 animate-spin text-muted-foreground" />
