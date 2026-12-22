@@ -7,10 +7,12 @@ import HomeContent from "@/components/HomeContent";
 import AdSlot from "@/components/ads/AdSlot";
 import { AD_SLOTS } from "@/lib/adSlots";
 import { useHomepageContent } from "@/hooks/useHomepageContent";
+import { useState } from "react";
 
 
 const Index = () => {
   const { content } = useHomepageContent();
+  const [motionPaused, setMotionPaused] = useState(false);
   return (
     <>
       <Helmet>
@@ -27,10 +29,10 @@ const Index = () => {
         <meta name="twitter:title" content="Free PDF Tools Online — Merge, Split & Compress | Docunova" />
         <meta name="twitter:description" content="Merge, split, compress and convert PDFs in your browser for free, with no sign-in and no file-size cap. Also includes OCR, image tools and AI helpers." />
       </Helmet>
-      <div className="home-workspace min-h-screen">
+      <div className="home-workspace min-h-screen" data-motion={motionPaused ? "paused" : "active"}>
         <Header />
         <main className="pt-[70px]">
-          <Hero content={content.hero} />
+          <Hero content={content.hero} motionPaused={motionPaused} onToggleMotion={() => setMotionPaused(value => !value)} />
           <PopularTools featured={content.featured} showPopular={content.sections.popular} heading={content.tools.heading} subheading={content.tools.subheading} />
           <HomeContent sections={content.sections} faqs={content.faqs} />
           <AdSlot config={AD_SLOTS.midContent} className="max-w-5xl mx-auto px-4 py-6" />

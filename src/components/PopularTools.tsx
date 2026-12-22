@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { CATEGORY_META, getAllTools, type ToolCategory, type ToolMeta } from "@/lib/toolRegistry";
 import type { HomepageContent } from "@/lib/homepageContent";
+import HomeReveal from "@/components/HomeReveal";
 
 const categories: { value: ToolCategory | "all" | "favorites" | "recent"; label: string }[] = [
   { value: "all", label: "All tools" }, { value: "organize", label: "Organize PDF" },
@@ -90,23 +91,25 @@ const PopularTools = ({ featured, showPopular, heading, subheading }: Props) => 
       </div>
       <p className="mb-4 text-xs text-muted-foreground" aria-live="polite">{browsingAll ? `${allTools.length} tools in ${groups.length} categories` : `${filtered.length} ${filtered.length === 1 ? "tool" : "tools"} found`}</p>
       {spotlightTools.length > 0 && (
-        <div className="mb-12 sm:mb-14">
+        <HomeReveal variant="scale" className="home-spotlight mb-12 rounded-3xl border border-primary/10 bg-primary/[0.025] p-4 sm:mb-14 sm:p-7">
           <h3 className="mb-5 font-display text-base font-semibold tracking-tight text-foreground">Popular right now</h3>
           <div className={grid}>
             {spotlightTools.map(tool => <ToolCard key={tool.slug} size="spotlight" {...cardProps(tool)} />)}
           </div>
-        </div>
+        </HomeReveal>
       )}
       {browsingAll ? (
         <div className="space-y-12 sm:space-y-14">
           {groups.map(group => (
-            <div key={group.value} data-testid={`tool-group-${group.value}`}>
+            <HomeReveal key={group.value}>
+            <div data-testid={`tool-group-${group.value}`}>
               <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
                 <h3 className="font-display text-xl font-semibold tracking-tight">{labelFor(group.value)} <span className="text-sm font-normal text-muted-foreground">· {group.tools.length}</span></h3>
                 <Link to={`/category/${group.value}`} className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline" aria-label={`About ${CATEGORY_META[group.value].title}`}>About this category<ArrowRight className="h-3 w-3" /></Link>
               </div>
               <div className={grid}>{group.tools.map(tool => <ToolCard key={tool.slug} size="compact" {...cardProps(tool)} />)}</div>
             </div>
+            </HomeReveal>
           ))}
         </div>
       ) : (

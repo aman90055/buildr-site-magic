@@ -287,6 +287,52 @@
     box-shadow: 0 30px 70px -25px hsl(var(--primary) / 0.22), 0 8px 25px -15px hsl(var(--foreground) / 0.12);
   }
   .home-tool-card:hover { transform: translateY(-3px); }
+  .home-tool-card { overflow: hidden; }
+  .home-tool-card::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 25%, hsl(var(--primary) / 0.045) 48%, transparent 72%);
+    transform: translateX(-120%);
+    transition: transform 650ms ease;
+  }
+  .home-tool-card:hover::after { transform: translateX(120%); }
+  .home-tool-card .tool-icon-3d-face { transition: transform 350ms ease, box-shadow 350ms ease; }
+  .home-tool-card:hover .tool-icon-3d-face { transform: perspective(200px) rotateX(0deg) rotateY(0deg) translateY(-3px); }
+  .home-tool-card a span > svg, .home-primary-cta svg { transition: transform 250ms ease; }
+  .home-tool-card:hover a span > svg, .home-primary-cta:hover svg { transform: translateX(4px); }
+  .home-task-card { transition: border-color 250ms ease, box-shadow 250ms ease; }
+  .home-task-card:hover { border-color: hsl(var(--primary) / 0.3); box-shadow: 0 12px 35px -20px hsl(var(--primary) / 0.25); }
+  .home-primary-cta { position: relative; overflow: hidden; }
+  .home-heading-gradient { background-size: 200% 100%; animation: home-gradient 4s ease-in-out; }
+  .home-hero-copy { animation: home-rise 750ms ease-out; }
+  .home-preview { animation: home-scale 900ms ease-out; }
+  .home-queue-row { animation: home-slide 650ms ease-out backwards; }
+  .home-floating-note { animation: home-float 4s ease-in-out; }
+  .home-floating-caption { animation: home-float 4s 350ms ease-in-out reverse; }
+  .home-workflow { box-shadow: 0 12px 40px -25px hsl(var(--primary) / 0.18); }
+  .home-step-icon { transition: transform 250ms ease; }
+  .home-workflow > div:hover .home-step-icon { transform: translateY(-3px) rotate(-5deg); }
+  .home-orbit { position: absolute; z-index: -1; pointer-events: none; border: 1px solid hsl(var(--primary) / 0.06); border-radius: 50%; }
+  .home-orbit-one { width: 480px; height: 480px; top: -260px; left: -180px; animation: home-orbit 4s ease-out; }
+  .home-orbit-two { width: 600px; height: 600px; bottom: -380px; right: -180px; animation: home-orbit 4s ease-out reverse; }
+  .home-reveal[data-revealed="true"][data-reveal="rise"] { animation: home-rise 650ms ease-out; }
+  .home-reveal[data-revealed="true"][data-reveal="slide"] { animation: home-slide 650ms ease-out; }
+  .home-reveal[data-revealed="true"][data-reveal="scale"] { animation: home-scale 650ms ease-out; }
+  @keyframes home-rise { from { opacity: 0.5; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes home-slide { from { opacity: 0.5; transform: translateX(-12px); } to { opacity: 1; transform: translateX(0); } }
+  @keyframes home-scale { from { opacity: 0.6; transform: scale(0.97); } to { opacity: 1; transform: scale(1); } }
+  @keyframes home-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  @keyframes home-gradient { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+  @keyframes home-orbit { from { transform: scale(0.85); opacity: 0.3; } to { transform: scale(1); opacity: 1; } }
+  .home-workspace[data-motion="paused"] *, .home-workspace[data-motion="paused"] *::before, .home-workspace[data-motion="paused"] *::after { animation: none !important; transition: none !important; }
+  .home-workspace[data-motion="paused"] .home-tool-card:hover { transform: none; }
+  .home-workspace[data-motion="paused"] .home-tool-card::after { display: none; }
+  .home-workspace[data-motion="paused"] .home-tool-card:hover .tool-icon-3d-face,
+  .home-workspace[data-motion="paused"] .home-workflow > div:hover .home-step-icon,
+  .home-workspace[data-motion="paused"] .home-primary-cta:hover svg,
+  .home-workspace[data-motion="paused"] .home-tool-card:hover a span > svg { transform: none; }
   .home-privacy {
     background: linear-gradient(120deg, hsl(var(--primary) / 0.045), hsl(var(--color-cyan) / 0.065));
   }
@@ -294,6 +340,10 @@
     .home-preview-frame { transform: none; }
   }
   @media (prefers-reduced-motion: reduce) {
+    .home-workspace *, .home-workspace *::before, .home-workspace *::after { animation: none !important; transition: none !important; }
+    .home-tool-card::after { display: none; }
+    .home-tool-card:hover .tool-icon-3d-face, .home-workflow > div:hover .home-step-icon,
+    .home-primary-cta:hover svg, .home-tool-card:hover a span > svg { transform: none; }
     .home-tool-card { transition: none; }
     .home-tool-card:hover { transform: none; }
   }

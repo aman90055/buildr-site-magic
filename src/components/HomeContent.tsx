@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { ArrowRight, ShieldCheck, Cloud, Brain } from "lucide-react";
 import type { HomepageContent } from "@/lib/homepageContent";
+import HomeReveal from "@/components/HomeReveal";
 const tasks = [
   { to: "/merge", job: "Send several files as one", tool: "Merge PDF", text: "Add the PDFs, drag them into order and download one file. Whole files are reordered, not single pages." },
   { to: "/compress", job: "An attachment is too large", tool: "Compress PDF", text: "Try the lighter setting first. Stronger settings can turn pages into images, so check the text afterwards." },
@@ -17,12 +18,12 @@ const cards = [
 ];
 const HomeContent = ({ sections, faqs }: Pick<HomepageContent, "sections" | "faqs">) => (
   <>
-    {sections.taskGuide && <section className="mx-auto max-w-7xl px-5 pb-16 sm:px-8 sm:pb-24" aria-labelledby="task-guide-heading">
+    {sections.taskGuide && <HomeReveal variant="slide"><section className="mx-auto max-w-7xl px-5 pb-16 sm:px-8 sm:pb-24" aria-labelledby="task-guide-heading">
       <h2 id="task-guide-heading" className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Not sure which tool? Start from the job.</h2>
       <p className="mt-2 max-w-2xl text-sm text-muted-foreground">Six common document jobs, the tool that does each one, and what to check before you share the result.</p>
       <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {tasks.map(task => (
-          <li key={task.to} className="rounded-2xl border border-border/70 bg-card p-6">
+          <li key={task.to} className="home-task-card rounded-2xl border border-border/70 bg-card p-6">
             <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">{task.job}</p>
             <h3 className="mt-2 font-display text-lg font-semibold">{task.tool}</h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{task.text}</p>
@@ -30,8 +31,8 @@ const HomeContent = ({ sections, faqs }: Pick<HomepageContent, "sections" | "faq
           </li>
         ))}
       </ul>
-    </section>}
-    {sections.privacy && <section className="home-privacy border-y border-border/60 py-16 sm:py-20" aria-labelledby="privacy-heading">
+    </section></HomeReveal>}
+    {sections.privacy && <HomeReveal variant="scale"><section className="home-privacy border-y border-border/60 py-16 sm:py-20" aria-labelledby="privacy-heading">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <h2 id="privacy-heading" className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Your files. Clear choices.</h2>
         <p className="mt-2 max-w-2xl text-sm text-muted-foreground">Three things happen to a document here, depending on the tool you open.</p>
@@ -46,8 +47,8 @@ const HomeContent = ({ sections, faqs }: Pick<HomepageContent, "sections" | "faq
         </div>
         <Link to="/privacy" className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary">Read our privacy policy<ArrowRight className="h-4 w-4" /></Link>
       </div>
-    </section>}
-    {sections.faq && <><section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24" aria-labelledby="home-faq-heading">
+    </section></HomeReveal>}
+    {sections.faq && <><HomeReveal><section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24" aria-labelledby="home-faq-heading">
       <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
         <div>
           <h2 id="home-faq-heading" className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Before you start</h2>
@@ -67,7 +68,7 @@ const HomeContent = ({ sections, faqs }: Pick<HomepageContent, "sections" | "faq
           ))}
         </Accordion>
       </div>
-    </section>
+    </section></HomeReveal>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(({ q, a }) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }) }} /></>}
   </>
 );
