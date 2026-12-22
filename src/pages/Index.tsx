@@ -5,6 +5,7 @@ import PopularTools from "@/components/PopularTools";
 import Footer from "@/components/Footer";
 import HomeContent from "@/components/HomeContent";
 import AdSlot from "@/components/ads/AdSlot";
+import PromoCards from "@/components/ads/PromoCards";
 import { AD_SLOTS } from "@/lib/adSlots";
 import { useHomepageContent } from "@/hooks/useHomepageContent";
 import { useState } from "react";
@@ -33,6 +34,7 @@ const Index = () => {
         <Header />
         <main className="pt-[70px]">
           <Hero content={content.hero} motionPaused={motionPaused} onToggleMotion={() => setMotionPaused(value => !value)} />
+          <PromoCards className="py-8 sm:py-10" />
           <PopularTools featured={content.featured} showPopular={content.sections.popular} heading={content.tools.heading} subheading={content.tools.subheading} />
           <HomeContent sections={content.sections} faqs={content.faqs} />
           <AdSlot config={AD_SLOTS.midContent} className="max-w-5xl mx-auto px-4 py-6" />

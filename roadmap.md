@@ -1,4 +1,5 @@
 # Current tasks
+- [x] Restore the three existing homepage promo cards in white styling. AV Web Services, Lovable and Canva destinations and phone/tablet/laptop visibility verified; premium/pending suppression and AV destination tests passed. Not published.
 - [x] Refresh the white homepage with varied entrance, scroll, floating and card animations, a three-step workflow and animation pause/resume. Phone/tablet/laptop, reduced motion, video resume, search, favorites, FAQ and public Merge navigation passed; five homepage regression tests passed. Not published.
 - [x] Refresh homepage styling and verify search, favorites, public navigation, and phone/tablet/laptop layouts in light and dark modes.
 - [x] Add a lightweight generated looping homepage video (silent, 114 KB); playback, reduced-motion fallback and layouts verified on phone/tablet/laptop. Not published.

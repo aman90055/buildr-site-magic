@@ -1,6 +1,7 @@
 import { ExternalLink, Sparkles, Rocket, Palette, type LucideIcon } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
 import { AV_WEBSERVICES_URL } from "@/lib/externalLinks";
+import { useAdStatus } from "@/lib/adFree";
 
 export interface PromoCard {
   id: string;
@@ -20,36 +21,36 @@ const defaultCards: PromoCard[] = [
     badge: "New",
     title: "Set AV Profile",
     description:
-      "Create a stunning developer profile in seconds — beautiful, shareable, and 100% free. Showcase skills, projects, and socials with one link.",
+      "Explore AV Web Services and the founder’s website projects.",
     url: AV_WEBSERVICES_URL,
     cta: "Visit Site",
     icon: Sparkles,
-    accent: "from-cyan-400 to-blue-600 shadow-cyan-500/30",
-    glow: "bg-cyan-400/20",
+    accent: "from-brand-cyan to-brand-blue shadow-primary/10",
+    glow: "bg-brand-cyan/10",
   },
   {
     id: "build-with-lovable",
     badge: "Featured",
     title: "Build with Lovable",
     description:
-      "Spin up production-ready apps with AI. From idea to deployed product in minutes — no boilerplate, no setup.",
+      "Explore Lovable for creating websites and apps with AI.",
     url: "https://lovable.dev/",
     cta: "Try Free",
     icon: Rocket,
-    accent: "from-fuchsia-400 to-pink-600 shadow-fuchsia-500/30",
-    glow: "bg-fuchsia-400/20",
+    accent: "from-brand-purple to-brand-pink shadow-primary/10",
+    glow: "bg-brand-purple/10",
   },
   {
     id: "design-tools",
     badge: "Popular",
     title: "Design Toolkit",
     description:
-      "Free icons, palettes, gradients, and UI inspiration to ship beautiful interfaces faster than ever.",
+      "Explore Canva for presentations, graphics and other design projects.",
     url: "https://www.canva.com/",
     cta: "Explore",
     icon: Palette,
-    accent: "from-amber-400 to-orange-600 shadow-orange-500/30",
-    glow: "bg-amber-400/20",
+    accent: "from-brand-orange to-brand-pink shadow-primary/10",
+    glow: "bg-brand-orange/10",
   },
 ];
 
@@ -66,6 +67,7 @@ const PromoCards = ({
   location = "home",
   heading = "Sponsored",
 }: PromoCardsProps) => {
+  const adStatus = useAdStatus();
   const handleClick = (card: PromoCard, index: number) => {
     const isBrowser = typeof window !== "undefined";
     const width = isBrowser ? window.innerWidth : 0;
@@ -84,10 +86,12 @@ const PromoCards = ({
     });
   };
 
+  if (adStatus !== "ads") return null;
+
   return (
     <section className={`w-full ${className}`} aria-label="Sponsored promotions">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground/60 mb-4 text-center">
+        <p className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-4 text-center">
           {heading}
         </p>
 
@@ -104,10 +108,10 @@ const PromoCards = ({
                 onAuxClick={(e) => {
                   if (e.button === 1) handleClick(card, index);
                 }}
-                className="group relative flex h-full w-full overflow-hidden rounded-2xl border border-white/15 bg-white/5 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.25)] transition-all duration-300 hover:scale-[1.02] hover:border-white/25 hover:shadow-[0_12px_48px_rgba(56,189,248,0.2)]"
+                className="group relative flex h-full w-full overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:shadow-lg hover:shadow-primary/5 motion-reduce:transform-none motion-reduce:transition-none"
                 data-promo-id={card.id}
               >
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/5 via-transparent to-white/5" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5" />
                 <div
                   className={`pointer-events-none absolute -top-16 -right-16 sm:-top-20 sm:-right-20 w-40 h-40 sm:w-56 sm:h-56 rounded-full blur-3xl transition-colors ${card.glow} group-hover:opacity-80`}
                 />
@@ -120,10 +124,10 @@ const PromoCards = ({
                     <div
                       className={`flex-shrink-0 w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br ${card.accent} flex items-center justify-center shadow-lg`}
                     >
-                      <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
+                      <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-primary-foreground" />
                     </div>
                     {card.badge && (
-                      <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-white/10 border border-white/15 text-foreground/80">
+                      <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-secondary border border-border text-foreground/80">
                         {card.badge}
                       </span>
                     )}
@@ -138,7 +142,7 @@ const PromoCards = ({
                     </p>
                   </div>
 
-                  <span className="mt-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 backdrop-blur-md text-sm font-semibold text-foreground group-hover:bg-white/20 group-hover:border-white/30 transition-all w-full sm:w-fit">
+                  <span className="mt-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-primary/5 border border-primary/15 backdrop-blur-md text-sm font-semibold text-foreground group-hover:bg-primary/10 group-hover:border-primary/30 transition-all w-full sm:w-fit">
                     {card.cta}
                     <ExternalLink className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </span>
