@@ -1,4 +1,5 @@
 # Current tasks
+- [x] Redesign the homepage opening as a centered animated document studio with linked floating Merge/Split/Compress cards. Phone/tablet/laptop, public Start Free, pause/resume and reduced motion verified; five homepage tests passed. White mode and privacy wording preserved. Not published.
 - [x] Add authentic AV Web Services, Lovable and Canva logos to the three homepage promotion cards; image loading, AV destination and phone/tablet/laptop layout verified. Existing premium suppression tests passed. Not published.
 - [x] Restore the three existing homepage promo cards in white styling. AV Web Services, Lovable and Canva destinations and phone/tablet/laptop visibility verified; premium/pending suppression and AV destination tests passed. Not published.
 - [x] Refresh the white homepage with varied entrance, scroll, floating and card animations, a three-step workflow and animation pause/resume. Phone/tablet/laptop, reduced motion, video resume, search, favorites, FAQ and public Merge navigation passed; five homepage regression tests passed. Not published.

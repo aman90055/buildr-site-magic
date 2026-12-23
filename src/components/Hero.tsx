@@ -1,17 +1,17 @@
 import { useEffect, useRef, useState } from "react";
 import homeLoop from "@/assets/docunova-home-loop.asset.json";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Files, GripVertical, ShieldCheck, Sparkles, Check, FileCheck2, Pause, Play, Upload, Download, SlidersHorizontal } from "lucide-react";
+import { ArrowRight, Files, ShieldCheck, Check, Scissors, Minimize2, Pause, Play, Upload, Download, SlidersHorizontal } from "lucide-react";
 import { Link } from "react-router-dom";
 import { trackCTA } from "@/lib/analytics";
 import { PUBLIC_PDF_START_PATH } from "@/lib/homeAccess";
 import workspace from "@/assets/home-document-workspace.jpg";
 import type { HomepageContent } from "@/lib/homepageContent";
 
-const queue = [
-  { name: "assignment-part-1.pdf", pages: 12, tone: "bg-brand-blue/10 text-brand-blue" },
-  { name: "lecture-notes-scan.pdf", pages: 8, tone: "bg-brand-cyan/10 text-brand-cyan" },
-  { name: "cover-page.pdf", pages: 1, tone: "bg-brand-green/10 text-brand-green" },
+const studioTools = [
+  { title: "Merge PDF", caption: "Bring your documents together", path: "/merge", icon: Files, file: "combined-document.pdf", label: "Combine files", tone: "text-primary bg-primary/10" },
+  { title: "Split PDF", caption: "Keep just the pages you need", path: "/split", icon: Scissors, file: "selected-pages.pdf", label: "Choose pages", tone: "text-brand-cyan bg-brand-cyan/10" },
+  { title: "Compress PDF", caption: "Prepare a lighter attachment", path: "/compress", icon: Minimize2, file: "ready-to-send.pdf", label: "Adjust size", tone: "text-brand-green bg-brand-green/10" },
 ];
 
 const Hero = ({ content, motionPaused = false, onToggleMotion }: { content: HomepageContent["hero"]; motionPaused?: boolean; onToggleMotion?: () => void }) => {
@@ -44,71 +44,46 @@ const Hero = ({ content, motionPaused = false, onToggleMotion }: { content: Home
     <div className="home-hero-wash absolute inset-0 -z-10" />
     <div className="home-orbit home-orbit-one" aria-hidden="true" />
     <div className="home-orbit home-orbit-two" aria-hidden="true" />
-    <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 pb-12 pt-14 sm:px-8 sm:pt-20 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16 lg:pt-24">
-      <div className="home-hero-copy max-w-2xl">
-        <p className="mb-7 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/5 px-4 py-2 text-xs font-medium text-primary sm:text-sm">
+    <div className="mx-auto max-w-7xl px-5 pb-10 pt-12 sm:px-8 sm:pt-16 lg:pt-20">
+      <div className="home-hero-copy mx-auto max-w-3xl text-center">
+        <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-card px-4 py-2 text-xs font-medium text-primary sm:text-sm">
           <Files className="h-4 w-4 shrink-0" />{content.eyebrow}
         </p>
-        <h1 id="home-heading" className="font-display text-[2.8rem] font-bold leading-[1.04] tracking-[-0.055em] sm:text-6xl lg:text-[4.6rem]">
-          <span className="mb-4 block text-base font-semibold tracking-normal text-foreground/70">Made simple. Made for you.</span>
+        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">Less paperwork. More possibility.</p>
+        <h1 id="home-heading" className="font-display text-[2.65rem] font-bold leading-[1.05] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
           <span className="home-heading-gradient text-gradient">{content.headline}</span>
         </h1>
-        <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">
-          {content.intro}
-        </p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Button asChild size="lg" className="home-primary-cta h-14 rounded-xl px-7 shadow-lg shadow-primary/20">
+        <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">{content.intro}</p>
+        <div className="mt-7 flex flex-wrap justify-center gap-3">
+          <Button asChild size="lg" className="home-primary-cta h-14 rounded-full px-8 shadow-lg shadow-primary/20">
             <Link to={PUBLIC_PDF_START_PATH} onClick={() => trackCTA("Start Free", "hero", PUBLIC_PDF_START_PATH)}>{content.ctaLabel}<ArrowRight /></Link>
           </Button>
-          <Button asChild variant="outline" size="lg" className="h-14 rounded-xl border-border bg-card/80 px-7">
+          <Button asChild variant="outline" size="lg" className="h-14 rounded-full border-border bg-card px-8">
             <a href="#tools" onClick={() => trackCTA("Browse tools", "hero", "#tools")}>Browse tools</a>
           </Button>
         </div>
-        <div className="mt-7 flex flex-wrap gap-x-5 gap-y-3 text-xs text-foreground">
-          <span className="inline-flex items-center gap-2 py-1"><Check className="h-4 w-4 text-brand-green" />No sign-in for core PDF tools</span>
-          <span className="inline-flex items-center gap-2 py-1"><ShieldCheck className="h-4 w-4 text-brand-green" />Browser-based PDF processing</span>
+        <div className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-foreground">
+          <span className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-brand-green" />No sign-in for core PDF tools</span>
+          <span className="inline-flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-brand-green" />Browser-based PDF processing</span>
         </div>
-        <p className="mt-5 max-w-lg text-[11px] leading-relaxed text-muted-foreground">{content.note}</p>
       </div>
-      <div aria-hidden="true" className="home-preview relative mx-auto w-full max-w-md lg:max-w-none">
-        <div className="home-preview-frame rounded-[1.75rem] border border-border/80 bg-card/90 p-5 shadow-2xl shadow-primary/10 backdrop-blur-xl sm:p-7">
-          <div className="mb-6 flex items-center justify-between border-b border-border/60 pb-4">
-            <span className="flex gap-1.5">{[1, 2, 3].map(dot => <span key={dot} className="h-2 w-2 rounded-full bg-muted-foreground/25" />)}</span>
-            <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">Your document workspace</span>
-          </div>
-          <div className="mb-4 flex items-center justify-between gap-3">
-            <div className="flex items-center gap-2">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/10 text-primary"><Files className="h-4 w-4" /></span>
-              <div>
-                <p className="font-display text-sm font-semibold">Merge PDF</p>
-                <p className="text-xs text-muted-foreground">3 files · 21 pages</p>
-              </div>
+      <div className="home-studio mx-auto mt-10 grid max-w-4xl gap-4 sm:mt-14 sm:grid-cols-3 sm:gap-5" aria-label="Document studio shortcuts">
+        {studioTools.map(({ title, caption, path, icon: Icon, file, label, tone }, index) => (
+          <Link key={path} to={path} className="home-studio-card group relative flex flex-col rounded-[1.5rem] border border-border bg-card p-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:p-6" style={{ animationDelay: `${index * -1.5}s` }}>
+            <div className="mb-5 flex items-center justify-between"><span className={`flex h-10 w-10 items-center justify-center rounded-xl ${tone}`}><Icon className="h-5 w-5" /></span><span className="text-[10px] font-semibold uppercase tracking-widest text-muted-foreground">0{index + 1}</span></div>
+            <div aria-hidden="true" className="home-studio-paper relative mx-auto mb-5 h-32 w-24 rounded-lg border border-border bg-background p-3 shadow-sm">
+              <div className={`mb-4 inline-flex rounded px-1.5 py-1 text-[9px] font-bold ${tone}`}>PDF</div>
+              <div className="space-y-2"><div className="h-1.5 rounded-full bg-muted" /><div className="h-1.5 w-4/5 rounded-full bg-muted" /><div className="h-1.5 rounded-full bg-muted" /><div className="h-1.5 w-3/5 rounded-full bg-primary/15" /></div>
+              <span className="absolute -bottom-2 -right-3 flex h-7 w-7 items-center justify-center rounded-full border border-border bg-card text-brand-green"><Check className="h-3.5 w-3.5" /></span>
             </div>
-            <span className="rounded-full bg-brand-green/10 px-2.5 py-1 text-xs font-medium text-brand-green">Ready</span>
-          </div>
-          <ul className="space-y-3">
-            {queue.map((file, index) => (
-              <li key={file.name} style={{ animationDelay: `${index * 140 + 250}ms` }} className="home-queue-row flex items-center gap-3 rounded-xl border border-border/60 bg-background/70 px-3 py-3.5">
-                <GripVertical className="h-4 w-4 shrink-0 text-muted-foreground" />
-                <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-[10px] font-semibold ${file.tone}`}>PDF</span>
-                <span className="min-w-0 flex-1 truncate text-sm font-medium">{file.name}</span>
-                <span className="shrink-0 text-xs text-muted-foreground">{file.pages} page{file.pages === 1 ? "" : "s"}</span>
-              </li>
-            ))}
-          </ul>
-          <div className="mt-4 flex items-center justify-between gap-3 rounded-xl bg-primary/5 px-3 py-3.5">
-            <span className="text-xs text-muted-foreground">Order you set, in one file</span>
-            <span className="inline-flex items-center gap-1.5 rounded-lg bg-primary px-3 py-1.5 text-xs font-medium text-primary-foreground">Merge files<ArrowRight className="h-3 w-3" /></span>
-          </div>
-        </div>
-        <div className="home-floating-note absolute -right-3 -top-5 hidden items-center gap-3 rounded-2xl border border-border bg-card px-4 py-3 shadow-lg sm:flex">
-          <span className="rounded-xl bg-brand-green/10 p-2 text-brand-green"><FileCheck2 className="h-5 w-5" /></span>
-          <div><p className="text-xs font-semibold">A little less paperwork.</p><p className="mt-0.5 text-[10px] text-muted-foreground">A lot more possibility.</p></div>
-        </div>
-        <div className="home-floating-caption absolute -bottom-4 -left-3 hidden items-center gap-2 rounded-xl border border-border/60 bg-card/90 px-3 py-2 text-xs shadow-lg backdrop-blur-xl sm:flex">
-          <Sparkles className="h-3.5 w-3.5 text-brand-cyan" />Illustrative merge preview
-        </div>
+            <p aria-hidden="true" className="mb-4 truncate text-center text-[10px] text-muted-foreground">{file}</p>
+            <h2 className="font-display text-lg font-semibold text-foreground">{title}</h2>
+            <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{caption}</p>
+            <span className="mt-5 inline-flex items-center justify-between border-t border-border pt-4 text-xs font-semibold text-primary">{label}<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1 motion-reduce:transform-none" /></span>
+          </Link>
+        ))}
       </div>
+      <p className="mx-auto mt-7 max-w-2xl text-center text-[11px] leading-relaxed text-muted-foreground">{content.note}</p>
     </div>
     <div className="mx-auto max-w-7xl px-5 pb-8 sm:px-8 sm:pb-10">
       <div className="home-workflow grid gap-4 rounded-2xl border border-border/70 bg-card/85 p-5 backdrop-blur-sm sm:grid-cols-3 sm:gap-6 sm:p-6">

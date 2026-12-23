@@ -271,8 +271,23 @@
     background: hsl(var(--background));
   }
   .home-hero-wash {
-    background: radial-gradient(ellipse at 85% 30%, hsl(var(--color-cyan) / 0.12), transparent 48%),
-      linear-gradient(110deg, hsl(var(--background)) 20%, hsl(var(--background) / 0.78));
+    background: radial-gradient(ellipse at 50% 65%, hsl(var(--color-cyan) / 0.09), transparent 60%),
+      linear-gradient(180deg, hsl(var(--background)) 15%, hsl(var(--background) / 0.94));
+  }
+  .home-studio-card {
+    box-shadow: 0 16px 45px -25px hsl(var(--primary) / 0.25);
+    animation: studio-drift 6s ease-in-out infinite;
+    transition: border-color 250ms ease, box-shadow 250ms ease;
+  }
+  .home-studio-card:hover {
+    border-color: hsl(var(--primary) / 0.35);
+    box-shadow: 0 20px 45px -20px hsl(var(--primary) / 0.24);
+  }
+  .home-studio-paper { transform: rotate(-5deg); }
+  .home-studio-card:nth-child(2) .home-studio-paper { transform: rotate(4deg); }
+  @keyframes studio-drift { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  @media (max-width: 639px) {
+    .home-studio-card { animation: home-rise 650ms ease-out both; animation-delay: 0s !important; }
   }
   .home-preview::before {
     content: "";
