@@ -2,6 +2,9 @@ import { ExternalLink, Sparkles, Rocket, Palette, type LucideIcon } from "lucide
 import { trackEvent } from "@/lib/analytics";
 import { AV_WEBSERVICES_URL } from "@/lib/externalLinks";
 import { useAdStatus } from "@/lib/adFree";
+import avLogo from "@/assets/av-web-services-logo.asset.json";
+import lovableLogo from "@/assets/lovable-service-logo.asset.json";
+import canvaLogo from "@/assets/canva-service-logo.asset.json";
 
 export interface PromoCard {
   id: string;
@@ -11,6 +14,7 @@ export interface PromoCard {
   url: string;
   cta: string;
   icon: LucideIcon;
+  logo?: { src: string; alt: string };
   accent: string; // tailwind gradient classes for icon bg
   glow: string; // tailwind class for blob color
 }
@@ -25,6 +29,7 @@ const defaultCards: PromoCard[] = [
     url: AV_WEBSERVICES_URL,
     cta: "Visit Site",
     icon: Sparkles,
+    logo: { src: avLogo.url, alt: "AV Web Services logo" },
     accent: "from-brand-cyan to-brand-blue shadow-primary/10",
     glow: "bg-brand-cyan/10",
   },
@@ -37,6 +42,7 @@ const defaultCards: PromoCard[] = [
     url: "https://lovable.dev/",
     cta: "Try Free",
     icon: Rocket,
+    logo: { src: lovableLogo.url, alt: "Lovable logo" },
     accent: "from-brand-purple to-brand-pink shadow-primary/10",
     glow: "bg-brand-purple/10",
   },
@@ -49,6 +55,7 @@ const defaultCards: PromoCard[] = [
     url: "https://www.canva.com/",
     cta: "Explore",
     icon: Palette,
+    logo: { src: canvaLogo.url, alt: "Canva logo" },
     accent: "from-brand-orange to-brand-pink shadow-primary/10",
     glow: "bg-brand-orange/10",
   },
@@ -120,14 +127,24 @@ const PromoCards = ({
                 />
 
                 <div className="relative flex flex-col gap-4 p-5 sm:p-6 h-full w-full">
-                  <div className="flex items-center gap-3 flex-wrap">
-                    <div
+                  <div className="relative flex h-28 items-center justify-center rounded-xl border border-border bg-card sm:h-32">
+                    {card.logo ? (
+                      <img
+                        src={card.logo.src}
+                        alt={card.logo.alt}
+                        width={80}
+                        height={80}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-20 w-20 object-contain"
+                      />
+                    ) : (<div
                       className={`flex-shrink-0 w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br ${card.accent} flex items-center justify-center shadow-lg`}
                     >
                       <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-primary-foreground" />
-                    </div>
+                    </div>)}
                     {card.badge && (
-                      <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-secondary border border-border text-foreground/80">
+                      <span className="absolute right-2 top-2 inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-secondary border border-border text-foreground/80">
                         {card.badge}
                       </span>
                     )}
