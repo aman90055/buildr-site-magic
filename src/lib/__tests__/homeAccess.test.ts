@@ -1,8 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { PUBLIC_PDF_START_PATH } from "../homeAccess";
+import { PUBLIC_PDF_START_PATH, HOME_REGISTRATION_PATH } from "../homeAccess";
 import { checkFileSizeLimit, FREE_FILE_SIZE_LIMIT } from "../fileSizeLimit";
 
 describe("Public PDF access", () => {
+  it("opens registration from the homepage Start Free button", () => {
+    expect(HOME_REGISTRATION_PATH).toBe("/auth?mode=signup");
+  });
   it("starts at the public merge tool, not sign-in", () => {
     expect(PUBLIC_PDF_START_PATH).toBe("/merge");
   });
