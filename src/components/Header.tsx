@@ -183,7 +183,7 @@ const Header = () => {
                     </Link>
                   </Button>
                   <Button size="sm" asChild className="rounded-xl bg-gradient-ai hover:opacity-90 transition-opacity font-display font-semibold">
-                    <Link to="/merge">Get Started</Link>
+                    <Link to="/auth?mode=signup">Get Started</Link>
                   </Button>
                 </>
               )}

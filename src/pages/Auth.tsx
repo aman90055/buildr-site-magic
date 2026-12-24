@@ -17,6 +17,7 @@ import {
 } from "@/components/ui/input-otp";
 import { useToast } from "@/hooks/use-toast";
 import { FileText, Loader2, Mail, Phone, KeyRound } from "lucide-react";
+import { getAuthEntryMode } from "@/lib/authEntryMode";
 
 const emailSchema = z.string().trim().email().max(255);
 const passwordSchema = z.string().min(6).max(100);
@@ -35,7 +36,10 @@ const Auth = () => {
   }, [params]);
 
   const [tab, setTab] = useState<"password" | "email-otp" | "phone-otp">("password");
-  const [mode, setMode] = useState<"login" | "signup" | "forgot">("login");
+  const [mode, setMode] = useState<"login" | "signup" | "forgot">(() => getAuthEntryMode(params.get("mode")));
+  useEffect(() => {
+    setMode(getAuthEntryMode(params.get("mode")));
+  }, [params]);
   const [isSubmitting, setIsSubmitting] = useState(false);
  const [isGoogleLoading, setIsGoogleLoading] = useState(false);
 const [isAppleLoading, setIsAppleLoading] = useState(false);

@@ -187,7 +187,7 @@ const MobileNav = () => {
                   <span>Sign In</span>
                 </NavLink>
                 <SheetClose asChild>
-                  <Link to="/merge">
+                  <Link to="/auth?mode=signup">
                     <Button className="w-full rounded-xl bg-gradient-ai hover:opacity-90 font-display font-semibold">
                       Get Started
                     </Button>
