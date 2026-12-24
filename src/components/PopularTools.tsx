@@ -77,7 +77,7 @@ const PopularTools = ({ featured, showPopular, heading, subheading }: Props) => 
   const cardProps = (tool: ToolMeta) => ({ tool, isFav: favorites.includes(tool.slug), onOpen: open, onFav: toggleFavorite });
   const grid = "grid grid-cols-1 items-stretch gap-4 min-[540px]:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6 xl:grid-cols-4";
   return (
-    <section id="tools" className="mx-auto max-w-7xl scroll-mt-24 px-5 py-14 sm:px-8 sm:py-20" aria-labelledby="tools-heading">
+    <section id="tools" className="home-toolbox mx-auto max-w-7xl scroll-mt-24 px-5 py-14 sm:px-8 sm:py-20" aria-labelledby="tools-heading">
       <div className="mb-6 flex flex-col justify-between gap-5 md:flex-row md:items-center">
         <div className="min-w-0"><p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">THE TOOLBOX</p><h2 id="tools-heading" className="font-display text-3xl font-bold tracking-tight sm:text-4xl">{heading}</h2><p className="mt-2 text-sm text-muted-foreground">{subheading}</p></div>
         <div className="relative w-full shrink-0 md:w-80"><Search className="absolute left-3 top-4 h-4 w-4 text-muted-foreground" /><Input aria-label="Search tools" placeholder="Search all tools…" value={search} onChange={event => setSearch(event.target.value)} className="h-12 rounded-xl border-border/80 bg-card pl-10 pr-10 shadow-sm" />{search && <Button variant="ghost" size="icon-xs" aria-label="Clear search" className="absolute right-2 top-3" onClick={() => setSearch("")}><X /></Button>}</div>

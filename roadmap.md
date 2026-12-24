@@ -1,4 +1,5 @@
 # Current tasks
+- [x] Polish the white homepage with glass document studio, blue/cyan accents, refined toolbox surfaces and an existing-assistant shortcut. Four phone/tablet/laptop widths, pause/resume, search, favorites and public Start Free verified; five homepage tests and build checks passed. Not published.
 - [x] Redesign the homepage opening as a centered animated document studio with linked floating Merge/Split/Compress cards. Phone/tablet/laptop, public Start Free, pause/resume and reduced motion verified; five homepage tests passed. White mode and privacy wording preserved. Not published.
 - [x] Add authentic AV Web Services, Lovable and Canva logos to the three homepage promotion cards; image loading, AV destination and phone/tablet/laptop layout verified. Existing premium suppression tests passed. Not published.
 - [x] Restore the three existing homepage promo cards in white styling. AV Web Services, Lovable and Canva destinations and phone/tablet/laptop visibility verified; premium/pending suppression and AV destination tests passed. Not published.

@@ -38,7 +38,7 @@ const HomeContent = ({ sections, faqs }: Pick<HomepageContent, "sections" | "faq
         <p className="mt-2 max-w-2xl text-sm text-muted-foreground">Three things happen to a document here, depending on the tool you open.</p>
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {cards.map(({ icon: Icon, tone, title, text }) => (
-            <div key={title} className="rounded-2xl border border-border/70 bg-card p-6 backdrop-blur-sm">
+            <div key={title} className="home-privacy-card rounded-2xl border border-border/70 bg-card p-6 backdrop-blur-sm">
               <span className={`mb-4 flex h-10 w-10 items-center justify-center rounded-xl ${tone}`}><Icon className="h-5 w-5" /></span>
               <h3 className="font-display text-lg font-semibold">{title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{text}</p>
