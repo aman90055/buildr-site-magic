@@ -13,10 +13,10 @@
 import { ADSENSE_CLIENT } from "./adSlots";
 import { hasMarketingConsent } from "./adConsent";
 import { logAdPolicy } from "./adPolicyLog";
-import { getRichContent } from "./richToolContent";
+import { isIndexableTool } from "./contentPolicy";
 import { getAdStatus } from "./adFree";
 
-const hasRichContent = (pathname: string): boolean => !!getRichContent(pathname);
+const hasRichContent = isIndexableTool;
 
 
 /** Routes with substantial, original publisher content. */

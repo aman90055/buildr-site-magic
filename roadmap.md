@@ -1,36 +1,8 @@
 # Current tasks
-- [x] Polish the white homepage with glass document studio, blue/cyan accents, refined toolbox surfaces and an existing-assistant shortcut. Four phone/tablet/laptop widths, pause/resume, search, favorites and public Start Free verified; five homepage tests and build checks passed. Not published.
-- [x] Redesign the homepage opening as a centered animated document studio with linked floating Merge/Split/Compress cards. Phone/tablet/laptop, public Start Free, pause/resume and reduced motion verified; five homepage tests passed. White mode and privacy wording preserved. Not published.
-- [x] Add authentic AV Web Services, Lovable and Canva logos to the three homepage promotion cards; image loading, AV destination and phone/tablet/laptop layout verified. Existing premium suppression tests passed. Not published.
-- [x] Restore the three existing homepage promo cards in white styling. AV Web Services, Lovable and Canva destinations and phone/tablet/laptop visibility verified; premium/pending suppression and AV destination tests passed. Not published.
-- [x] Refresh the white homepage with varied entrance, scroll, floating and card animations, a three-step workflow and animation pause/resume. Phone/tablet/laptop, reduced motion, video resume, search, favorites, FAQ and public Merge navigation passed; five homepage regression tests passed. Not published.
-- [x] Refresh homepage styling and verify search, favorites, public navigation, and phone/tablet/laptop layouts in light and dark modes.
-- [x] Add a lightweight generated looping homepage video (silent, 114 KB); playback, reduced-motion fallback and layouts verified on phone/tablet/laptop. Not published.
-- [x] Expand eight priority guides (Merge, Compress, Split, OCR, Image to Text, Image to PDF, PDF to Word, Word to PDF) with illustrative workflows and output checklists. Correct OCR image-only input and shared AI allowance wording. All eight checked on desktop/mobile, six regression tests passed. Not published; AdSense approval remains unverified.
-- [x] Remove 7905970907@ybl from donations; retain only Docu2026@nyes and hide the redundant selector. Both footer entry points, remaining QR, copy and payment link verified on desktop/mobile; four donation tests passed. No payment sent; not published.
-- [x] Expanded four tool guides (PDF to Excel, PDF to PowerPoint, Compare, Repair), removed unsupported footer speed and repair/comparison AI claims, deferred unused guide/QR downloads, and released PowerPoint rendering buffers. Desktop/phone guide checks and real 4-slide PPTX downloads passed; desktop XLSX, comparison and renderable-page recovery passed. 10 regression tests passed. Not published; AdSense approval and Google indexing remain unverified.
-- [x] Add an app-aware AI Gateway assistant with URL-based threads saved in this browser; real answers, two separate threads, reload restoration and phone layout verified. 19 regression tests passed; existing unrelated lint errors remain. Not published.
-- [x] Expand guides for 13 core tools (Merge, Compress, Split, OCR, Image to Text, PDF to Image, Image to PDF, PDF to Word, Word to PDF, Protect, Unlock, Edit, Sign) with original steps, uses, trade-offs, troubleshooting, FAQs and next-step links; removed duplicate FAQ sections on those pages. Not published.
-- [x] Remove duplicate header/floating Back/Home controls; unify and verify AV Web Services links. AdSense approval remains Google's decision.
-- [x] Add 50 tool-based blog articles (35 English, 15 Hinglish) with internal links, listed on /blog and in the sitemap. Not published.
-- [x] Improve the homepage design: two-column hero with a merge-queue panel, spotlight popular tools above the full tool grid, carded privacy and FAQ sections. Not published.
-- [x] Bring back an honest Careers & Internships page (no openings, CV by email); /internships redirects to it; footer link. Not published.
-- [x] Premium gives real benefits in the app: no ads for active paid users; Premium page lists only real benefits; UPI payments to Docu2026@nyes.
-- [ ] Deploy daily AI limits (10/30/100/300/1000) and 30-day manual activation to the server — blocked: Lovable Cloud paused (workspace out of Cloud credits).
-- [x] Remove placeholder pages with unbacked promises (developer API, integrations, partner programmes, job listings, enterprise), redirect old links, fix broken internal links; rewrite changelog and roadmap with real dated changes. Not published.
-- [x] Donation UPI ID changed to the owner-provided ID; QR now generated from the same setting. No real payment sent; not published.
-- [x] Research audience communities/directories and save four tailored draft packages with rules and blocked destinations. No posting or ad activation.
-- [x] Redesign the homepage with readable headings, an accurate searchable tool catalogue and concise privacy information.
-- [x] Verify homepage links, search, persistent favorites and mobile/tablet/laptop layouts; public Start Free and access tests passed. Not published.
-- [x] Replace repetitive tool guides with concise, tool-specific instructions and honest limitations.
-- [x] Correct FAQ/privacy claims about cloud storage, AI processing and unverified benefits.
-- [x] Check 75 tool routes and four information pages on desktop/mobile; nine regression tests passed, no page errors or horizontal overflow. Invoice downloads verified; not every processing feature was retested.
-- [x] Audit tool handlers and reproduce confirmed failures; all 74 registered routes open.
-- [x] Fix real Office/EPUB output, text redaction, password handling, PDF comparison, repair recovery, archive preparation and OCR image encoding.
-- [x] Verify changed tools with real files, signed-in OCR, downloaded PDF inspection and regression tests; fix the shared premium subscription blank-page crash.
-- [x] Compare Search Console pages and queries for Aug 19–Sep 15 and Sep 16–Oct 13; separate evidence from hypotheses.
-- [x] Correct homepage free/paid claims and open a public PDF tool from Start Free.
-- [x] Test signed-out PDF processing and save the investigation report.
-- [x] Add the existing Docunova logo in a lightweight 3D style beside tool navigation. All 75 tool pages show the shared logo; phone/tablet/laptop and light/dark checks passed, with no page errors or overflow. Sharing tests passed. Not published.
-
-- [x] Give all 75 homepage tools operation-specific 3D-style icons and conversion-format labels. Mobile/tablet/desktop and light/dark checks passed; search, favorites and tool links exercised. Processing behavior unchanged. Not published.
+- [ ] Unify tool guide resolution and reviewed-page indexability; expand guides using verified tool behaviour.
+- [ ] Improve short blog articles with operation-specific examples and output checks; retain original languages.
+- [ ] Correct static homepage privacy/metadata and generate crawlable per-route pages and sitemap.
+- [ ] Update maintenance history from verified shipped work; add transparent review attribution.
+- [ ] Verify tests, preview and production output; commit changes.
+- [ ] Publish and verify 15 live pages — blocked: Lovable Cloud paused; requires resume.
+- [ ] Verify real reviews and signed-in behaviour — blocked: Lovable Cloud paused.

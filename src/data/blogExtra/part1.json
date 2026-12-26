@@ -31,8 +31,15 @@
       "### Will the remaining pages become pictures?",
       "This operation copies the retained PDF pages rather than taking screenshots. Still check selectable text and interactive features in the output.",
       "### What if the document will not open?",
-      "Try opening it in a PDF viewer first. A password-protected or unreadable source needs attention before page selection can work; see [Help](/help)."
-    ]
+      "Try opening it in a PDF viewer first. A password-protected or unreadable source needs attention before page selection can work; see [Help](/help).",
+      "## Worked example: Remove scanner blanks from a six-page application",
+      "Suppose pages 2 and 4 are blank reverse sides. Enter 2,4, not the numbers printed on the paper. Before removing them, open those pages at full size: a faint stamp or a handwritten note may be invisible in the small preview. Keep the first page and every attachment required by the recipient.",
+      "## Checks that decide whether the result is usable",
+      "The example should produce four pages in the order 1,3,5,6. Read the section immediately before and after each gap. A form instruction referring to page 4 may now be misleading even though the retained pages look correct.",
+      "## When to choose another workflow",
+      "Deletion is not document sanitisation. It does not find names elsewhere, and copied pages may lose interactive navigation. If you only need a small portion, choosing pages to keep is less error-prone than marking most of a long document for deletion."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "extract-pages-from-pdf",
@@ -66,8 +73,15 @@
       "### Are forms and links preserved?",
       "Page copying avoids rasterising text, but document-wide forms, bookmarks and links may behave differently in a reduced document. Inspect anything the recipient needs to use.",
       "### Can I rearrange the extracted pages?",
-      "Use [Organize PDF](/organize-pdf) when the final page order needs changing. Extraction should not be treated as a substitute for a deliberate ordering review."
-    ]
+      "Use [Organize PDF](/organize-pdf) when the final page order needs changing. Extraction should not be treated as a substitute for a deliberate ordering review.",
+      "## Worked example: Share one invoice from a bundled PDF",
+      "For a twelve-page bundle where an invoice occupies pages 5 and 6, enter 5-6. These are PDF positions, not invoice numbers. Include the terms page if it is part of that invoice. Extracting just the page with the amount may leave the recipient without payment conditions or supplier details.",
+      "## Checks that decide whether the result is usable",
+      "Expect one two-page PDF, not two separate downloads. Confirm the supplier name and invoice number match on both pages. Open the output and check whether any source form fields or bookmarks still work before relying on them.",
+      "## When to choose another workflow",
+      "Extraction cannot turn a scanned invoice into editable text. It copies pages. Use OCR separately if the text is not selectable, and remember that OCR sends submitted content online rather than merely rearranging local pages."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "reorder-pdf-pages",
@@ -102,8 +116,15 @@
       "### Should I number pages before or after organizing?",
       "Finalize the sequence first, then add numbering if needed. Otherwise the stamped numbers may describe the old order.",
       "### What should I keep?",
-      "Keep both the original scan and the reviewed final copy until the recipient confirms it is complete."
-    ]
+      "Keep both the original scan and the reviewed final copy until the recipient confirms it is complete.",
+      "## Worked example: Put an attachment between two report sections",
+      "If a report arrived in the order introduction, appendix, findings, move the numbered page cards so the findings precede the appendix. Work from a written list of intended page positions for a long file. The current page organizer reorders numbered cards; do not assume it also supplies rotation or deletion controls.",
+      "## Checks that decide whether the result is usable",
+      "Check the new first and last pages and read every chapter transition. A table of contents may still display the old printed numbering. Reordering pages does not automatically rewrite cross-references, page-number stamps or headings inside those pages.",
+      "## When to choose another workflow",
+      "Merge reorders whole input files, whereas Organize changes page order inside one PDF. For mixed operations, merge the files first and then organize the combined result. Rotation and removal have separate tools."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "rotate-pdf-pages-permanently",
@@ -137,8 +158,15 @@
       "### Can I rotate only one page?",
       "Use page selection instead of applying a change to the entire document. Review unselected pages in the download too.",
       "### What if a phone photo is sideways before PDF creation?",
-      "Correct the photo with [Rotate Image](/rotate-image) first, then build the PDF from the correctly oriented images."
-    ]
+      "Correct the photo with [Rotate Image](/rotate-image) first, then build the PDF from the correctly oriented images.",
+      "## Worked example: Correct a sideways scan",
+      "Choose 90 degrees for a quarter turn, 180 for an upside-down scan or 270 for the opposite quarter turn. This page applies the selected angle to the document; it is not a per-page rotation editor. Check the source first because a mixed-orientation document may need more careful handling than a uniform scan.",
+      "## Checks that decide whether the result is usable",
+      "Reopen the download rather than relying on the viewer rotation button. The pages should open in the intended orientation in a fresh viewer. Portrait and landscape page dimensions may differ, so also inspect any print preview before sending a print job.",
+      "## When to choose another workflow",
+      "Rotation does not improve blurry text, deskew an angled photograph or change the document reading order. It also does not erase identifying content. Keep a source copy so you can repeat the operation if the direction was wrong."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "add-page-numbers-to-pdf",
@@ -173,8 +201,15 @@
       "### Can I remove numbers later?",
       "Keep an unnumbered copy. A stamped number is part of the exported page content, not a convenient editable document-wide counter.",
       "### How do I number combined attachments?",
-      "Merge the attachments in the intended order first, then number the combined PDF. [Merge PDF](/merge) reorders whole files during that preparation."
-    ]
+      "Merge the attachments in the intended order first, then number the combined PDF. [Merge PDF](/merge) reorders whole files during that preparation.",
+      "## Worked example: Number a report that will be printed",
+      "Choose a position with clear space, then set the first number and a readable font size. A start number of 5 means the first PDF page is labelled 5; it does not mean skip the first four pages. The current controls do not provide a cover-page exclusion or custom Page X of Y template.",
+      "## Checks that decide whether the result is usable",
+      "Inspect a short page, a dense page and any landscape pages. Check that the last number follows the first by exactly the number of pages minus one. A footer, a stamp or an existing number must not be covered by the new text.",
+      "## When to choose another workflow",
+      "These are visible numbers added to page content, not an automatically updated table of contents. If you reorder or remove pages later, old stamps remain. Finish the page order first, and number a clean source copy only once to avoid double numbers."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "add-watermark-to-pdf",
@@ -209,8 +244,15 @@
       "### Will faint watermarks always print?",
       "Printer settings, paper and document colours affect visibility. Check a sample rather than assuming the screen is representative.",
       "### Can I watermark selected confidential words?",
-      "A watermark is not a text-removal tool. Use an appropriate redaction workflow when the actual words must not remain available."
-    ]
+      "A watermark is not a text-removal tool. Use an appropriate redaction workflow when the actual words must not remain available.",
+      "## Worked example: Mark a draft without obscuring it",
+      "Enter a short text watermark such as DRAFT, choose its placement, then adjust opacity and font size. This tool adds text; it does not upload a logo watermark. Try a moderate size on a short sample before processing a dense document, because the same setting can obscure a signature or a table on another page.",
+      "## Checks that decide whether the result is usable",
+      "Read text beneath the mark and inspect pages with dark illustrations. Ensure the watermark appears where intended on all pages. A faint mark can disappear when printed, while a large opaque mark can make the document unusable for its recipient.",
+      "## When to choose another workflow",
+      "A watermark identifies a copy but is not access control, encryption or redaction. A recipient may still copy text or recreate the document. If the goal is password protection, use Protect PDF; if the goal is removing sensitive information, review the redaction workflow instead."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "crop-pdf-margins",
@@ -244,8 +286,15 @@
       "### Can cropping be reversed?",
       "Keep the original to undo your choice safely. Never rely on a crop as permanent removal of confidential material.",
       "### What should I check before printing?",
-      "Review scale and page size in print preview; a cropped page can be fitted differently from its source."
-    ]
+      "Review scale and page size in print preview; a cropped page can be fitted differently from its source.",
+      "## Worked example: Trim a consistent scanner border",
+      "Begin with small margins and inspect the top, bottom, left and right edges before increasing them. The same crop margins apply to every page. A setting suitable for an A4 portrait page can cut information from a smaller receipt or a landscape attachment, so mixed-size PDFs need particular care.",
+      "## Checks that decide whether the result is usable",
+      "Check a page with content close to each edge and compare it with the original. The resulting visible area must still contain page numbers, signatures and reference codes. If content is clipped, return to the original and reduce the crop rather than saving over your only source.",
+      "## When to choose another workflow",
+      "Cropping changes the visible page box, not the underlying content. Hidden information can still remain in the PDF and may be revealed by other software. Do not use crop to hide private information; use a removal or redaction workflow and inspect the final document separately."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "flatten-pdf-forms",
@@ -280,8 +329,15 @@
       "### Can I recover the editable fields later?",
       "Keep the editable original. A genuine flattening workflow may discard field structure permanently.",
       "### Where can I ask about a failed form appearance?",
-      "Use [Help](/help) with a description of the issue. Avoid sending personal form contents unless necessary and authorised."
-    ]
+      "Use [Help](/help) with a description of the issue. Avoid sending personal form contents unless necessary and authorised.",
+      "## Worked example: Prepare a completed form for review",
+      "Save an editable original before trying this tool. The current implementation creates a new copy by copying pages; it does not guarantee that every AcroForm field or annotation is flattened. A successful download alone is therefore not evidence that the form has become non-interactive.",
+      "## Checks that decide whether the result is usable",
+      "Open the result in another viewer and click fields, checkboxes and comments. Verify that every answer is visible in print preview. If a value disappears or a field is still editable, do not send it as a verified flattened form; use a PDF editor with a documented flattening operation.",
+      "## When to choose another workflow",
+      "Flattening is not encryption or a cryptographic signature. Even a non-interactive appearance can be changed with an editor. For compliance-sensitive submissions, follow the recipient requirements and independently verify the output instead of relying on this tool name."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "grayscale-pdf-for-printing",
@@ -314,8 +370,15 @@
       "### Will coloured chart lines remain distinguishable?",
       "Sometimes, but not always. Check the converted chart and add labels or line styles in the source if necessary.",
       "### Should I keep the colour original?",
-      "Yes. You may need it for a screen presentation or to recover details that are clearer in colour. See [File Processing information](/privacy) for the broader handling of documents and account data."
-    ]
+      "Yes. You may need it for a screen presentation or to recover details that are clearer in colour. See [File Processing information](/privacy) for the broader handling of documents and account data.",
+      "## Worked example: Make a colour chart usable in grayscale",
+      "Before conversion, identify charts where two series are distinguished only by red and green. Add labels or line styles in the source if possible. The converter renders pages as images and maps the colours to gray values; it cannot redesign a chart so the series become easier to tell apart.",
+      "## Checks that decide whether the result is usable",
+      "Check charts, pale annotations and highlighted text at the size the document will be printed. Confirm the page count and orientation, and test text selection: the output is image-based. Compare file sizes rather than assuming grayscale necessarily produces a smaller document.",
+      "## When to choose another workflow",
+      "This is a visual conversion, not a guarantee of cheaper printing or smaller files. Coloured details can become indistinguishable. Retain the original if searchable text, accessibility, live forms or vector sharpness are important."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "edit-pdf-metadata",
@@ -349,7 +412,14 @@
       "### Can I erase all personal information here?",
       "No. Inspect page content and other document features separately; metadata editing is not a privacy guarantee.",
       "### What should the keywords contain?",
-      "Use accurate descriptors if they serve a document-management purpose. Repeating search phrases is not a substitute for useful content. [Help](/help) can assist with tool-specific questions."
-    ]
+      "Use accurate descriptors if they serve a document-management purpose. Repeating search phrases is not a substitute for useful content. [Help](/help) can assist with tool-specific questions.",
+      "## Worked example: Remove an outdated author name from document information",
+      "Read the displayed title, author, subject, keywords and creator fields before changing them. Use a meaningful title that describes the document rather than an internal filename. If the purpose is privacy, also inspect the pages: clearing the author field does not remove a name typed into the footer.",
+      "## Checks that decide whether the result is usable",
+      "Reopen the downloaded PDF and check its document properties. Search the visible text for the old name, and look for comments or attachments using a separate viewer when those matter. The fields shown here are not a complete inventory of everything a PDF can contain.",
+      "## When to choose another workflow",
+      "Metadata editing is not a full sanitisation tool. Other metadata streams, embedded files, annotations or visible text may still identify a person. A privacy-sensitive publication needs a broader inspection than merely blanking the author and creator fields."
+    ],
+    "reviewedAt": "2026-12-25"
   }
 ]

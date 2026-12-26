@@ -1,3 +1,4 @@
+import { CONTENT_REVIEW_DATE } from "@/lib/contentPolicy";
 import { Link } from "react-router-dom";
 
 export interface ToolGuideTrouble {
@@ -44,6 +45,7 @@ const ToolGuide = ({
     <div className="container mx-auto max-w-3xl px-6 py-10 space-y-8">
       <div>
         <h2 id={id} className="text-2xl font-bold mb-3">{title}</h2>
+        <p className="text-xs text-muted-foreground mb-4">Content reviewed {CONTENT_REVIEW_DATE} · Maintained by <Link to="/about" className="text-primary hover:underline">Aman Vishwakarma</Link> · Examples are illustrative.</p>
         {intro && <p className="text-muted-foreground leading-relaxed mb-4">{intro}</p>}
         <ol className="list-decimal pl-5 space-y-1 text-muted-foreground">
           {steps.map((s) => <li key={s}>{s}</li>)}

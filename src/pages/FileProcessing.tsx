@@ -37,8 +37,8 @@ const FileProcessing = () => {
             numbers, protect/unlock, sign, flatten, redact, image conversion and resizing, plus the
             document builders (resume, invoice, certificate, letter) — are performed locally using
             JavaScript running on your device. The file is read into memory in the browser tab and
-            the result is written back to a download. <strong>When signed in, Merge, Split and
-            Compress also upload the finished PDF to your private account storage and save a job
+            the result is written back to a download. <strong>When signed in, Merge, Split, Compress, Rotate, Remove Pages, Extract Pages, Page Numbers and
+            Watermark also upload the finished PDF to your private account storage and save a job
             record.</strong> Signed-out use of these tools does not save results to an account.
             Closing the tab or signing out does not delete account files or projects saved on your device.
             No universal automatic file-deletion deadline has been verified.
@@ -77,7 +77,7 @@ const FileProcessing = () => {
           </div>
           <ul className="text-sm text-muted-foreground list-disc list-inside space-y-1">
             <li>Your account email and sign-in metadata, if you create an account</li>
-            <li>Job records and finished PDFs saved by signed-in Merge, Split and Compress workflows</li>
+            <li>Job records and finished PDFs saved by signed-in Merge, Split, Compress, Rotate, Remove Pages, Extract Pages, Page Numbers and Watermark workflows</li>
             <li>Support chat conversations, including requests for a person to review them</li>
             <li>Contact-form messages and newsletter subscriptions you submit</li>
             <li>Payment verification details you submit for a premium plan</li>

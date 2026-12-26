@@ -13,7 +13,7 @@ const PrivacyPolicy = () => {
         "**Personal Information**: When you create an account, we collect your email address and any profile information you choose to provide.",
         "**Usage Data**: Usage records can include tool types, job status and interactions. These records are separate from finished PDFs saved to your account and content you submit to AI features.",
         "**Device Information**: We collect information about the device you use to access our services, including browser type, operating system, and IP address.",
-        "**Files**: Most PDF and image processing runs in your browser. When signed in, Merge, Split and Compress also upload the finished PDF to private account storage and save a job record. AI features send submitted text or images to an AI service.",
+        "**Files**: Most PDF and image processing runs in your browser. When signed in, Merge, Split, Compress, Rotate, Remove Pages, Extract Pages, Page Numbers and Watermark also upload the finished PDF to private account storage and save a job record. AI features send submitted text or images to an AI service.",
       ],
     },
     {
@@ -40,7 +40,7 @@ const PrivacyPolicy = () => {
       icon: Database,
       title: "File Storage & Retention",
       content: [
-        "**Signed-in processing**: Merge, Split and Compress process PDFs in your browser, then also upload the finished PDF to private account storage and save a job record. Local processing does not mean that no result is stored online.",
+        "**Signed-in processing**: Merge, Split, Compress, Rotate, Remove Pages, Extract Pages, Page Numbers and Watermark process PDFs in your browser, then also upload the finished PDF to private account storage and save a job record. Local processing does not mean that no result is stored online.",
         "**Signed-out processing**: These three tools do not save a result to an account when you are signed out. This does not apply to content you submit to AI features.",
         "**Retention**: Closing the tab or signing out does not delete finished PDFs already saved to your account. We do not promise deletion after one hour or any other universal automatic deadline.",
         "**Deletion requests**: Contact support from your account email and identify the account files or records you want removed. Downloads and projects saved on your device must be deleted on that device. AI providers may handle retention separately.",

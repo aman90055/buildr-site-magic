@@ -1,0 +1,212 @@
+{
+  "/remove-pages": {
+    "title": "Remove scanner blanks from a six-page application",
+    "preparation": "Suppose pages 2 and 4 are blank reverse sides. Enter 2,4, not the numbers printed on the paper. Before removing them, open those pages at full size: a faint stamp or a handwritten note may be invisible in the small preview. Keep the first page and every attachment required by the recipient.",
+    "checks": "The example should produce four pages in the order 1,3,5,6. Read the section immediately before and after each gap. A form instruction referring to page 4 may now be misleading even though the retained pages look correct.",
+    "limitation": "Deletion is not document sanitisation. It does not find names elsewhere, and copied pages may lose interactive navigation. If you only need a small portion, choosing pages to keep is less error-prone than marking most of a long document for deletion.",
+    "next": "/extract-pages"
+  },
+  "/extract-pages": {
+    "title": "Share one invoice from a bundled PDF",
+    "preparation": "For a twelve-page bundle where an invoice occupies pages 5 and 6, enter 5-6. These are PDF positions, not invoice numbers. Include the terms page if it is part of that invoice. Extracting just the page with the amount may leave the recipient without payment conditions or supplier details.",
+    "checks": "Expect one two-page PDF, not two separate downloads. Confirm the supplier name and invoice number match on both pages. Open the output and check whether any source form fields or bookmarks still work before relying on them.",
+    "limitation": "Extraction cannot turn a scanned invoice into editable text. It copies pages. Use OCR separately if the text is not selectable, and remember that OCR sends submitted content online rather than merely rearranging local pages.",
+    "next": "/split"
+  },
+  "/organize-pdf": {
+    "title": "Put an attachment between two report sections",
+    "preparation": "If a report arrived in the order introduction, appendix, findings, move the numbered page cards so the findings precede the appendix. Work from a written list of intended page positions for a long file. The current page organizer reorders numbered cards; do not assume it also supplies rotation or deletion controls.",
+    "checks": "Check the new first and last pages and read every chapter transition. A table of contents may still display the old printed numbering. Reordering pages does not automatically rewrite cross-references, page-number stamps or headings inside those pages.",
+    "limitation": "Merge reorders whole input files, whereas Organize changes page order inside one PDF. For mixed operations, merge the files first and then organize the combined result. Rotation and removal have separate tools.",
+    "next": "/merge"
+  },
+  "/rotate-pdf": {
+    "title": "Correct a sideways scan",
+    "preparation": "Choose 90 degrees for a quarter turn, 180 for an upside-down scan or 270 for the opposite quarter turn. This page applies the selected angle to the document; it is not a per-page rotation editor. Check the source first because a mixed-orientation document may need more careful handling than a uniform scan.",
+    "checks": "Reopen the download rather than relying on the viewer rotation button. The pages should open in the intended orientation in a fresh viewer. Portrait and landscape page dimensions may differ, so also inspect any print preview before sending a print job.",
+    "limitation": "Rotation does not improve blurry text, deskew an angled photograph or change the document reading order. It also does not erase identifying content. Keep a source copy so you can repeat the operation if the direction was wrong.",
+    "next": "/organize-pdf"
+  },
+  "/add-page-numbers": {
+    "title": "Number a report that will be printed",
+    "preparation": "Choose a position with clear space, then set the first number and a readable font size. A start number of 5 means the first PDF page is labelled 5; it does not mean skip the first four pages. The current controls do not provide a cover-page exclusion or custom Page X of Y template.",
+    "checks": "Inspect a short page, a dense page and any landscape pages. Check that the last number follows the first by exactly the number of pages minus one. A footer, a stamp or an existing number must not be covered by the new text.",
+    "limitation": "These are visible numbers added to page content, not an automatically updated table of contents. If you reorder or remove pages later, old stamps remain. Finish the page order first, and number a clean source copy only once to avoid double numbers.",
+    "next": "/organize-pdf"
+  },
+  "/add-watermark": {
+    "title": "Mark a draft without obscuring it",
+    "preparation": "Enter a short text watermark such as DRAFT, choose its placement, then adjust opacity and font size. This tool adds text; it does not upload a logo watermark. Try a moderate size on a short sample before processing a dense document, because the same setting can obscure a signature or a table on another page.",
+    "checks": "Read text beneath the mark and inspect pages with dark illustrations. Ensure the watermark appears where intended on all pages. A faint mark can disappear when printed, while a large opaque mark can make the document unusable for its recipient.",
+    "limitation": "A watermark identifies a copy but is not access control, encryption or redaction. A recipient may still copy text or recreate the document. If the goal is password protection, use Protect PDF; if the goal is removing sensitive information, review the redaction workflow instead.",
+    "next": "/protect-pdf"
+  },
+  "/crop-pdf": {
+    "title": "Trim a consistent scanner border",
+    "preparation": "Begin with small margins and inspect the top, bottom, left and right edges before increasing them. The same crop margins apply to every page. A setting suitable for an A4 portrait page can cut information from a smaller receipt or a landscape attachment, so mixed-size PDFs need particular care.",
+    "checks": "Check a page with content close to each edge and compare it with the original. The resulting visible area must still contain page numbers, signatures and reference codes. If content is clipped, return to the original and reduce the crop rather than saving over your only source.",
+    "limitation": "Cropping changes the visible page box, not the underlying content. Hidden information can still remain in the PDF and may be revealed by other software. Do not use crop to hide private information; use a removal or redaction workflow and inspect the final document separately.",
+    "next": "/redact-pdf"
+  },
+  "/flatten-pdf": {
+    "title": "Prepare a completed form for review",
+    "preparation": "Save an editable original before trying this tool. The current implementation creates a new copy by copying pages; it does not guarantee that every AcroForm field or annotation is flattened. A successful download alone is therefore not evidence that the form has become non-interactive.",
+    "checks": "Open the result in another viewer and click fields, checkboxes and comments. Verify that every answer is visible in print preview. If a value disappears or a field is still editable, do not send it as a verified flattened form; use a PDF editor with a documented flattening operation.",
+    "limitation": "Flattening is not encryption or a cryptographic signature. Even a non-interactive appearance can be changed with an editor. For compliance-sensitive submissions, follow the recipient requirements and independently verify the output instead of relying on this tool name.",
+    "next": "/pdf-filler"
+  },
+  "/grayscale-pdf": {
+    "title": "Make a colour chart usable in grayscale",
+    "preparation": "Before conversion, identify charts where two series are distinguished only by red and green. Add labels or line styles in the source if possible. The converter renders pages as images and maps the colours to gray values; it cannot redesign a chart so the series become easier to tell apart.",
+    "checks": "Check charts, pale annotations and highlighted text at the size the document will be printed. Confirm the page count and orientation, and test text selection: the output is image-based. Compare file sizes rather than assuming grayscale necessarily produces a smaller document.",
+    "limitation": "This is a visual conversion, not a guarantee of cheaper printing or smaller files. Coloured details can become indistinguishable. Retain the original if searchable text, accessibility, live forms or vector sharpness are important.",
+    "next": "/compress"
+  },
+  "/pdf-metadata": {
+    "title": "Remove an outdated author name from document information",
+    "preparation": "Read the displayed title, author, subject, keywords and creator fields before changing them. Use a meaningful title that describes the document rather than an internal filename. If the purpose is privacy, also inspect the pages: clearing the author field does not remove a name typed into the footer.",
+    "checks": "Reopen the downloaded PDF and check its document properties. Search the visible text for the old name, and look for comments or attachments using a separate viewer when those matter. The fields shown here are not a complete inventory of everything a PDF can contain.",
+    "limitation": "Metadata editing is not a full sanitisation tool. Other metadata streams, embedded files, annotations or visible text may still identify a person. A privacy-sensitive publication needs a broader inspection than merely blanking the author and creator fields.",
+    "next": "/redact-pdf"
+  },
+  "/pdf-filler": {
+    "title": "Complete a form and verify the saved answers",
+    "preparation": "Upload the form and see whether interactive fields are detected. For a flat scanned form, add positioned text instead. Use the actual PDF page position for each text box and check its coordinates carefully. Long answers may need concise wording so they remain inside the space provided.",
+    "checks": "After downloading, open the PDF in a separate viewer and inspect every answer, checkbox, date and signature line. Do not assume text is correctly placed merely because it appeared in the editor. Check print preview as well if the recipient expects a printed copy.",
+    "limitation": "Filling adds answers; it does not certify their accuracy, provide a cryptographic signature or guarantee full flattening. Keep a blank original and a completed copy. Ask the recipient whether a visual signature is acceptable before using Sign PDF.",
+    "next": "/sign-pdf"
+  },
+  "/redact-pdf": {
+    "title": "Mask a selectable reference number before sharing",
+    "preparation": "The input is exact text to find in the PDF text layer. When a match is found, the tool masks the entire matching line and rebuilds all pages as images. A number printed in a scan is not searchable text, so it will not be detected by this matching operation.",
+    "checks": "Search and try copying the private phrase in the output, but also inspect every page visually: an image-only file naturally has no selectable text even if the sensitive words remain visible. Check headers, repeated values, charts and pages where the phrase appeared with different spacing.",
+    "limitation": "This is not an automatic privacy audit. It removes the original text layer by rebuilding pages, but you must verify that the intended information is actually masked. For highly sensitive documents or a mandated redaction process, use independently validated software and follow your organisation policy.",
+    "next": "/pdf-to-text"
+  },
+  "/pdf-to-text": {
+    "title": "Extract paragraphs from a text-based report",
+    "preparation": "Try selecting a sentence in the original first. If you can, the tool can read its text layer. If not, the page may be a scan and requires OCR. The extraction follows stored text fragments, not the visual meaning of a page, so multi-column layouts and tables often need cleanup.",
+    "checks": "Compare the beginning and end of each extracted section with the source. Check whether headers interrupt sentences, whether columns have interleaved and whether symbols or footnotes survived. For a table, verify that values remain paired with the correct labels before copying them elsewhere.",
+    "limitation": "Plain text does not preserve pictures, formatting or page geometry. A readable download is not a layout reproduction or an OCR result. Use the original as the authority for figures, citations and legal wording.",
+    "next": "/ocr"
+  },
+  "/pdf-to-epub": {
+    "title": "Make a text report easier to read on a small screen",
+    "preparation": "Use a PDF containing selectable paragraphs. The EPUB packages extracted text for reflowable reading; it does not preserve the source illustrations or page design. A novel or prose report is more suitable than a comic, slide deck or layout-heavy magazine.",
+    "checks": "Open the EPUB in your intended reader and change the font size. Review chapter breaks, paragraph order and any footnotes. Compare several sections with the PDF, because reflow can reveal extraction errors that were not obvious in the initial preview.",
+    "limitation": "Conversion does not obtain publishing permission, repair scanned text or provide professional ebook typesetting. Keep the PDF when images or exact page references are essential, and review the extracted content before distributing an ebook to others.",
+    "next": "/pdf-to-text"
+  },
+  "/pdf-to-excel": {
+    "title": "Recover a small table for manual cleanup",
+    "preparation": "Use a PDF with selectable text rather than a photograph of a table. Rows are approximated from the positions of text fragments. Merged cells, multi-line labels and multiple tables on one page are especially likely to need correction after the XLSX opens.",
+    "checks": "Count rows, compare headings and check every amount against the PDF. Watch decimal commas, thousands separators and values that Excel treats as dates. A usable spreadsheet is only an intermediate result; do not calculate business totals until the columns and numbers have been verified.",
+    "limitation": "This does not recover formulas, original cell formatting or a scanned table through OCR. For a scan, extract and proofread the text separately. When the original workbook exists, request it instead of reconstructing cells from a PDF.",
+    "next": "/pdf-to-text"
+  },
+  "/pdf-to-powerpoint": {
+    "title": "Present PDF pages without recreating the layout",
+    "preparation": "Each PDF page is rendered into an image and placed on a slide in a PPTX. This is useful for showing a report page as supplied, not for recovering editable headings, chart series or speaker notes. A long PDF will also produce a long slide deck.",
+    "checks": "Open the PPTX in PowerPoint or your presentation viewer, check the slide count and inspect a dense page in full-screen mode. Text suitable for a printed report may be too small for an audience. Crop or redesign the source when legibility matters more than reproducing its page.",
+    "limitation": "Slides contain page images rather than editable source objects. Repeated rendering consumes device memory and can make large decks heavy. Use original presentation files if you need to edit individual objects or keep accessibility information.",
+    "next": "/pdf-to-image"
+  },
+  "/excel-to-pdf": {
+    "title": "Share worksheet values as a readable document",
+    "preparation": "Upload XLSX or paste supported delimited rows. Older XLS files need to be saved as XLSX first. The import reads cell values and available cached formula results, not the worksheet print layout, charts or conditional formatting. Preview the imported rows before converting.",
+    "checks": "Check row counts, headings, long labels and totals against the workbook. A formula without a cached result can be missing or different from what the spreadsheet app displays. Open and save the workbook in its source application if you need fresh calculated values.",
+    "limitation": "The result is image-based text pages, not an exact Excel print export. For finance reports that require charts, page breaks, repeated headers or selectable text, use the workbook application export and verify it independently.",
+    "next": "/pdf-to-excel"
+  },
+  "/powerpoint-to-pdf": {
+    "title": "Make simple handouts from slide text",
+    "preparation": "Upload PPTX or type slide titles and content in the editor. Review the extracted text slide by slide; diagrams and photos are not imported into the handout. Long slide text may span more than one PDF page, so source slide count is not a guaranteed output page count.",
+    "checks": "Compare titles, bullet order and important numbers with the deck. Check that explanatory text from a diagram has not been omitted. If the original uses imagery to explain the message, add a clear written explanation or use PowerPoint own export instead.",
+    "limitation": "This converter creates image-based PDF pages from text. It does not retain original slide styling, images, animations or notes. Choose the source application export when an exact visual handout is required.",
+    "next": "/pdf-to-powerpoint"
+  },
+  "/html-to-pdf": {
+    "title": "Save the text of an HTML receipt",
+    "preparation": "Paste HTML or provide an HTML file as supported by the page. Tags are stripped and the extracted text is laid out on PDF pages. Include the actual receipt text rather than an empty app shell that expects JavaScript to fetch its contents after loading.",
+    "checks": "Check supplier details, totals and line breaks in the result. CSS columns, tables, remote images and visual branding are not reproduced. A receipt where meaning depends on a table layout may need to be reformatted as explicit labels before conversion.",
+    "limitation": "This is not a website screenshot or a browser print engine. External scripts are not executed. For an exact visual record of a webpage, use your browser print-to-PDF operation and compare the print preview before saving.",
+    "next": "/text-to-pdf"
+  },
+  "/markdown-to-pdf": {
+    "title": "Turn plain Markdown notes into a handout",
+    "preparation": "Remove YAML front matter and preview unusual syntax before conversion. Basic headings and lists are recognised, but complex tables, embedded images and full Markdown styling are not reproduced. Convert a short representative sample before a long technical document.",
+    "checks": "Inspect headings, indentation, code and characters such as braces or backticks. A removed emphasis marker is not the same as a bold span. Make sure a command remains correct after line wrapping before anyone copies it from the PDF.",
+    "limitation": "The built-in text handling is intentionally simple. Use a dedicated Markdown renderer when syntax highlighting, mathematical notation, exact tables or complex nested lists are essential.",
+    "next": "/text-to-pdf"
+  },
+  "/text-to-pdf": {
+    "title": "Create a readable PDF from plain notes",
+    "preparation": "Paste the text, add a title if needed and choose the available font size. Keep paragraphs explicit: plain text has no rich formatting to preserve. For logs or code, check long lines and indentation with a small sample before converting the entire file.",
+    "checks": "Compare the first and last paragraphs with the source and inspect wrapping around long words. The built-in PDF font supports only a limited character set. Test names, symbols and non-Latin text before relying on the result for an official document.",
+    "limitation": "This does not format a document like a word processor, recognise a scan or turn URLs into a captured webpage. If characters cannot be represented or exact layout matters, use a document editor with appropriate fonts.",
+    "next": "/markdown-to-pdf"
+  },
+  "/pdf-to-png": {
+    "title": "Export a diagram page for a document",
+    "preparation": "Choose the rendering settings offered by the page and export the PDF pages. Higher resolution uses more memory and produces larger images. Start with a small page sample when the source contains fine engineering lines or densely printed text.",
+    "checks": "Open the PNG at its intended display size and inspect small labels, line edges and page borders. Confirm the number of exported images matches the pages you intended to use. For a long document, check that a ZIP or batch download contains the expected names.",
+    "limitation": "PNG encoding is lossless after rendering, but rendering still turns vectors and text into pixels. Increasing display size later does not recover detail absent from the original export. Use the PDF if scalable text and vector graphics are required.",
+    "next": "/pdf-to-image"
+  },
+  "/compress-image": {
+    "title": "Prepare a photo for an upload form",
+    "preparation": "Read the recipient file-type and byte-size requirements first. The current compressor re-encodes an image to JPEG using its quality slider. Reducing quality can shrink a photograph, but it is not equivalent to resizing its pixel dimensions.",
+    "checks": "Compare the original and output byte counts, then inspect fine text and edges at normal size. Confirm the output is JPEG and meets the receiving form requirement. If the file remains too large, reduce dimensions using Resize Image before another compression attempt.",
+    "limitation": "JPEG does not retain transparency, and a compressed result is not guaranteed to be smaller than every source image. Avoid repeatedly recompressing a download; return to the original for each attempt so you do not accumulate artefacts.",
+    "next": "/resize-image"
+  },
+  "/resize-image": {
+    "title": "Meet a photo dimension requirement",
+    "preparation": "Read the required width, height and format before changing a photo. Keep the aspect-ratio lock on if you want proportional scaling. If the required ratio differs from the source, crop it first instead of turning off the lock and stretching a face.",
+    "checks": "Open the download and verify its pixel dimensions in image properties. Byte size is a separate constraint: a file can have correct dimensions yet exceed the upload allowance. Inspect small text or faces after scaling and compare with the source.",
+    "limitation": "Upscaling cannot reconstruct missing detail. The tool asks the browser to encode using the input file type, so check the actual output format and transparency rather than assuming they survived. Use the source photograph when another edit is needed.",
+    "next": "/crop-image"
+  },
+  "/jpg-to-png": {
+    "title": "Provide a PNG version of an existing JPG",
+    "preparation": "Use this when another program requires PNG rather than expecting a photographic quality upgrade. The pixels decoded from the JPG are saved in a new format. Existing JPEG blur and block artefacts remain part of those pixels.",
+    "checks": "Compare dimensions and appearance and check the output file type. A photograph often occupies more bytes as PNG. Do not interpret a larger file as recovered detail. Converting to PNG also does not automatically remove a background or make a rectangular photograph transparent.",
+    "limitation": "PNG supports transparency, but this conversion does not invent a transparent subject. Keep the original photo for editing and use a specific background workflow only if it suits the source.",
+    "next": "/png-to-jpg"
+  },
+  "/remove-background": {
+    "title": "Make a plain light backdrop transparent",
+    "preparation": "Use a dark subject on a white or very light background. The tool removes light pixels based on their colour; it does not identify a person or object. A white shirt, pale lettering or a reflective surface can be removed along with the backdrop.",
+    "checks": "Open the PNG over both a light and a dark background. Look for holes inside the subject and white edges around it. If important pale details vanish, this pixel-threshold approach is unsuitable for that photograph; do not keep retrying it as though it were subject-aware AI.",
+    "limitation": "Coloured, textured and complex backgrounds are not automatically separated. The output is PNG with transparency, but the tool does not promise professional masking or edge recovery. Use manual masking software for an intricate subject.",
+    "next": "/crop-image"
+  },
+  "/invoice-generator": {
+    "title": "Create a basic INR invoice",
+    "preparation": "Enter sender and client details, invoice number and date. Add a description, quantity and price for each line. For example, two units at INR 250 produce a line amount of INR 500. Review the running total before generating the file.",
+    "checks": "Check all client details, item quantities, invoice number and the grand total in the downloaded PDF. The tool does not calculate tax, discounts or legal invoice requirements. If these apply to your business, calculate and document them using an appropriate invoicing process.",
+    "limitation": "The PDF uses INR text for the currency to suit the built-in font. Creating a document is not recording a payment, verifying a tax registration or marking an invoice paid. Avoid unsupported characters in names and notes and inspect their rendering.",
+    "next": "/expenses"
+  },
+  "/certificate-maker": {
+    "title": "Prepare certificates from a recipient list",
+    "preparation": "Choose the template and enter the organisation, reason, date and signatory. Check the recipient names before generating: spelling mistakes repeated across a batch create avoidable rework. Make one representative certificate first if you have long names or a long organisation title.",
+    "checks": "Check every recipient, title, date and signatory in the downloads. The page produces one PDF with one certificate page per recipient, not a ZIP of individual files. The generated certificate is a document you create, not verification that a course was completed or an accreditation was awarded.",
+    "limitation": "The standard font may not support every script or emoji. Use only accurately stated achievements and authorised organisation names. A visual signatory label does not create a cryptographic certificate or verify the issuing institution.",
+    "next": "/sign-pdf"
+  },
+  "/word-to-pdf": {
+    "title": "Convert DOCX text into a simple reading copy",
+    "preparation": "Upload DOCX, TXT or Markdown. Older DOC files need to be saved as DOCX first. Text is extracted from the input and laid out on image-based pages. Pictures, original styling, headers and intricate tables are not reproduced as they appear in Word.",
+    "checks": "Compare paragraph order and the beginning and end of the document. Check names, symbols and line breaks. Because the output is image-based, do not expect selectable text or the accessibility structure of a professionally exported Word PDF.",
+    "limitation": "For an official document with exact formatting, use Word or your document editor export. This tool is useful for a basic text reading copy, not a replacement for preserving a designed source document.",
+    "next": "/pdf-to-word"
+  },
+  "/ocr": {
+    "title": "Proofread OCR before using the recognised text",
+    "preparation": "Start with a clear, upright page and avoid glare, blur and curved paper. This tool sends submitted page images to an AI service. Do not upload sensitive content without permission, and read the account and request limits before processing a long document.",
+    "checks": "Check names, dates, invoice numbers and decimal points against the image. An answer that looks fluent can still contain a substituted digit or a missing line. Read columns separately and confirm the output order before using the text in another tool.",
+    "limitation": "OCR is not guaranteed transcription accuracy or an independent validation of the original document. A textual output is not automatically a searchable PDF with a preserved page layout. Use the source image as the reference for all consequential information.",
+    "next": "/image-to-text"
+  }
+}

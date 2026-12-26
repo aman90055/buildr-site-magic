@@ -1,3 +1,4 @@
+import { isIndexableTool } from "@/lib/contentPolicy";
 import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
@@ -37,6 +38,7 @@ const ToolHead = ({ metaTitle, metaDescription, jsonLd = [] }: ToolHeadProps) =>
 
   return (
     <Helmet>
+      {seo && <meta name="robots" content={isIndexableTool(pathname) ? "index, follow" : "noindex, follow"} />}
       {title ? <title>{title}</title> : null}
       {description ? <meta name="description" content={description} /> : null}
       <link rel="canonical" href={url} />

@@ -74,10 +74,13 @@ for (const [slug, input] of Object.entries(AI_INPUTS)) {
   TOOL_STEPS[slug] = [input, "Run the tool; the submitted text is sent to an AI service.", "Review the response against your source before copying or downloading it."];
 }
 
+export const ACCOUNT_RESULT_TOOLS = new Set(["/merge", "/split", "/compress", "/rotate-pdf", "/remove-pages", "/extract-pages", "/add-page-numbers", "/add-watermark"]);
+
 export function toolPrivacy(slug: string): string {
-  if (["/merge", "/split", "/compress"].includes(slug)) {
-    return "PDF processing runs in your browser. When signed in, the finished PDF is also uploaded to your private account storage and a job record is saved. Signed-out processing does not save a result to an account. Smart compression sends file statistics for an AI suggestion if you choose it.";
+  if (ACCOUNT_RESULT_TOOLS.has(slug)) {
+    return "PDF processing runs in your browser. When signed in, the finished PDF is also uploaded to your private account storage and a job record is saved. Signed-out processing does not save a result to an account. Only the Compress tool sends file statistics for an AI suggestion when you choose smart compression.";
   }
+  if (slug === "/expenses") return "Receipt images and first-page PDF renders are sent to an AI service. Sign-in is required to save extracted expenses in your private account table. Exported CSV data downloads to your device.";
   if ((slug.startsWith("/ai-") && slug !== "/ai-image-enhance") || ["/ocr", "/image-to-text"].includes(slug)) {
     return "The submitted text or image is sent to an AI service. Sign-in and request limits may apply. Do not send information you are not authorised to share; see Privacy & File Processing for account storage and provider handling.";
   }
