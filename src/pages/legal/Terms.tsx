@@ -5,7 +5,7 @@ const Terms = () => (
     slug="terms"
     title="Terms & Conditions"
     description="The rules that govern your use of The Docunova AI Suite — accounts, acceptable use, payments, liability, and how disputes are handled."
-    updated="2026-09-15"
+    updated="2026-12-25"
     intro="These Terms set out the agreement between you and The Docunova AI Suite when you use our website, tools, AI features, and paid plans. By using the service you agree to these Terms."
     sections={[
       {
@@ -49,9 +49,9 @@ We reserve the right to remove content and terminate accounts that violate these
       {
         id: "your-content",
         heading: "5. Your Files & Content",
-        body: `You retain full ownership of every file you upload. We never sell your files or use them to train third-party AI models.
+        body: `You retain full ownership of every file you upload. Provider handling differs by feature; we do not make a blanket claim about third-party model training or retention.
 
-Most tools process files entirely in your browser. For tools that require server processing (AI summarisation, OCR, large conversions), files are stored only as long as required to complete the job and are automatically deleted shortly after — typically within minutes.
+Most tools process files entirely in your browser. Signed-in result-saving tools also upload finished PDFs to private account storage and save job records. AI features send submitted content online. Closing a tab does not delete account files, and no universal automatic deletion deadline is promised. See Privacy & File Processing.
 
 By uploading content you grant us a limited, revocable, non-exclusive licence to process that content solely to provide the requested tool output.`,
       },
@@ -60,7 +60,7 @@ By uploading content you grant us a limited, revocable, non-exclusive licence to
         heading: "6. Payments, Plans & Credits",
         body: `Premium plans and credit packs are billed through Razorpay (and other regional processors). All prices are listed on the pricing and premium pages and may include applicable taxes.
 
-By starting a paid subscription you authorise the processor to charge the listed amount on each renewal cycle until you cancel. You can cancel at any time from your account; cancellation takes effect at the end of the current paid period.
+The payment and access conditions shown for your selected plan apply. Do not assume automatic renewal or an in-account cancellation control. Contact support with your order ID about an existing payment.
 
 Refunds are handled per our published Refund Policy. Credits expire as described in your plan and have no cash value.`,
       },

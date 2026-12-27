@@ -12,9 +12,9 @@ const amanPhoto = amanPhotoAsset.url;
 const About = () => {
   const stats = [
     { label: "Tools Available", value: String(TOOL_COUNT), icon: Zap },
-    { label: "Cost To Use", value: "₹0", icon: Users },
-    { label: "Tool Categories", value: "7", icon: Target },
-    { label: "AI Features", value: "10+", icon: Sparkles },
+    { label: "Cost To Use", value: "Free core tools", icon: Users },
+    { label: "Tool Categories", value: "6", icon: Target },
+    { label: "AI Features", value: "Separate limits", icon: Sparkles },
   ];
 
   const values = [
@@ -105,7 +105,7 @@ const About = () => {
                     I started this project to solve a common problem - making PDF editing accessible to everyone.
                   </p>
                   <p className="text-muted-foreground mb-6 leading-relaxed">
-                    What started as a personal project has grown into a comprehensive suite of 25+ tools 
+                    What started as a personal project has grown into a document workspace 
                     that solve real document problems. I believe in building products that are not just 
                     functional but delightful to use.
                   </p>
@@ -117,7 +117,7 @@ const About = () => {
                     <Badge variant="secondary">Full-Stack</Badge>
                   </div>
                   <a
-                    href="https://www.linkedin.com/in/aman-vishwakarma-ai/"
+                    href="https://www.linkedin.com/in/aman-vishwakarma-446708294"
                     target="_top"
                     rel="noreferrer"
                   >
@@ -135,13 +135,13 @@ const About = () => {
                         <h3 className="text-xl font-semibold">Aman Vishwakarma</h3>
                         <p className="text-sm text-muted-foreground mb-3">Founder & Lead Developer</p>
                         <div className="flex items-center gap-3">
-                          <a href="https://www.linkedin.com/in/aman-vishwakarma-ai/" target="_top" rel="noreferrer" aria-label="Aman Vishwakarma on LinkedIn" className="w-9 h-9 rounded-lg bg-[hsl(210,80%,40%)]/10 hover:bg-[hsl(210,80%,40%)]/20 flex items-center justify-center transition-colors">
+                          <a href="https://www.linkedin.com/in/aman-vishwakarma-446708294" target="_top" rel="noreferrer" aria-label="Aman Vishwakarma on LinkedIn" className="w-9 h-9 rounded-lg bg-[hsl(210,80%,40%)]/10 hover:bg-[hsl(210,80%,40%)]/20 flex items-center justify-center transition-colors">
                             <Linkedin className="w-4 h-4 text-[hsl(210,80%,40%)]" />
                           </a>
                           <a href="https://x.com/AmanVishwa15356" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-lg bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-colors">
                             <Twitter className="w-4 h-4 text-primary" />
                           </a>
-                          <a href="https://github.com/aman90055" target="_blank" rel="noopener noreferrer" aria-label="Aman Vishwakarma on GitHub" className="w-9 h-9 rounded-lg bg-muted hover:bg-muted/80 flex items-center justify-center transition-colors">
+                          <a href="https://github.com/aman9005573" target="_blank" rel="noopener noreferrer" aria-label="Aman Vishwakarma on GitHub" className="w-9 h-9 rounded-lg bg-muted hover:bg-muted/80 flex items-center justify-center transition-colors">
                             <Github className="w-4 h-4 text-foreground" />
                           </a>
                         </div>

@@ -11,8 +11,7 @@ const facts = [
   { label: "Founder", value: "Aman Vishwakarma" },
   { label: "HQ", value: "India · Remote" },
   { label: "Tools", value: "60+" },
-  { label: "OCR languages", value: "74" },
-  { label: "Pricing", value: "Free forever" },
+  { label: "Pricing", value: "Free core tools; AI limits apply" },
 ];
 
 export default function Press() {

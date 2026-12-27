@@ -42,7 +42,7 @@ const Blog = () => {
   const blogPosts = [
     ...newPosts,
     {
-      title: "How to Merge Multiple PDFs in Seconds",
+      title: "How to Merge Multiple PDFs in Order",
       excerpt: "A step-by-step guide to combining multiple PDF documents into one file using our merge tool.",
       date: "January 18, 2026",
       readTime: "3 min read",
@@ -142,7 +142,7 @@ const Blog = () => {
       image: "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&auto=format&fit=crop&q=60",
     },
     {
-      title: "5 Ways to Reduce PDF File Size Without Losing Quality",
+      title: "How to Reduce PDF File Size and Check Quality",
       excerpt: "Learn proven techniques to compress your PDFs effectively while maintaining document quality and readability.",
       date: "February 20, 2026",
       readTime: "4 min read",

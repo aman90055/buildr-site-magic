@@ -1,3 +1,4 @@
+import { getAllTools } from "@/lib/toolRegistry";
 import { Link } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight } from "lucide-react";
@@ -14,59 +15,7 @@ interface ToolLink {
   category: string;
 }
 
-const ALL_TOOLS: ToolLink[] = [
-  // Core
-  { slug: "/merge", name: "Merge PDF", description: "Combine multiple PDFs", category: "Organize" },
-  { slug: "/split", name: "Split PDF", description: "Extract pages or split", category: "Organize" },
-  { slug: "/compress", name: "Compress PDF", description: "Reduce PDF file size", category: "Optimize" },
-  { slug: "/convert", name: "Convert PDF", description: "Convert PDFs to other formats", category: "Convert" },
-  { slug: "/edit-pdf", name: "Edit PDF", description: "Edit text, images, pages", category: "Edit" },
-  { slug: "/protect-pdf", name: "Protect PDF", description: "Add password protection", category: "Security" },
-  { slug: "/ocr", name: "OCR PDF", description: "Extract text from scans", category: "AI" },
-  // Organize
-  { slug: "/rotate-pdf", name: "Rotate PDF", description: "Rotate PDF pages", category: "Organize" },
-  { slug: "/remove-pages", name: "Remove Pages", description: "Delete pages from PDF", category: "Organize" },
-  { slug: "/extract-pages", name: "Extract Pages", description: "Pull pages out", category: "Organize" },
-  { slug: "/organize-pdf", name: "Organize PDF", description: "Reorder PDF pages", category: "Organize" },
-  { slug: "/reverse-pdf", name: "Reverse PDF", description: "Reverse page order", category: "Organize" },
-  // Edit
-  { slug: "/add-watermark", name: "Add Watermark", description: "Stamp text/image", category: "Edit" },
-  { slug: "/add-page-numbers", name: "Page Numbers", description: "Add page numbers", category: "Edit" },
-  { slug: "/crop-pdf", name: "Crop PDF", description: "Crop margins", category: "Edit" },
-  { slug: "/grayscale-pdf", name: "Grayscale PDF", description: "Convert to grayscale", category: "Edit" },
-  { slug: "/flatten-pdf", name: "Flatten PDF", description: "Flatten form fields", category: "Edit" },
-  // Convert TO
-  { slug: "/word-to-pdf", name: "Word to PDF", description: "DOCX to PDF", category: "Convert" },
-  { slug: "/excel-to-pdf", name: "Excel to PDF", description: "XLSX to PDF", category: "Convert" },
-  { slug: "/powerpoint-to-pdf", name: "PowerPoint to PDF", description: "PPTX to PDF", category: "Convert" },
-  { slug: "/image-to-pdf", name: "Image to PDF", description: "JPG/PNG to PDF", category: "Convert" },
-  { slug: "/html-to-pdf", name: "HTML to PDF", description: "HTML pages to PDF", category: "Convert" },
-  // Convert FROM
-  { slug: "/pdf-to-word", name: "PDF to Word", description: "PDF to DOCX", category: "Convert" },
-  { slug: "/pdf-to-excel", name: "PDF to Excel", description: "PDF to XLSX", category: "Convert" },
-  { slug: "/pdf-to-powerpoint", name: "PDF to PowerPoint", description: "PDF to PPTX", category: "Convert" },
-  { slug: "/pdf-to-image", name: "PDF to Image", description: "PDF to JPG/PNG", category: "Convert" },
-  { slug: "/pdf-to-text", name: "PDF to Text", description: "PDF to plain text", category: "Convert" },
-  // Security
-  { slug: "/unlock-pdf", name: "Unlock PDF", description: "Remove password", category: "Security" },
-  { slug: "/sign-pdf", name: "Sign PDF", description: "Add e-signature", category: "Security" },
-  { slug: "/redact-pdf", name: "Redact PDF", description: "Hide sensitive info", category: "Security" },
-  // Image
-  { slug: "/compress-image", name: "Compress Image", description: "Reduce image size", category: "Image" },
-  { slug: "/resize-image", name: "Resize Image", description: "Change dimensions", category: "Image" },
-  { slug: "/jpg-to-png", name: "JPG to PNG", description: "Convert formats", category: "Image" },
-  { slug: "/png-to-jpg", name: "PNG to JPG", description: "Convert formats", category: "Image" },
-  { slug: "/remove-background", name: "Remove Background", description: "AI bg removal", category: "Image" },
-  // AI
-  { slug: "/ai-summarizer", name: "AI Summarizer", description: "Summarize documents", category: "AI" },
-  { slug: "/ai-translator", name: "AI Translator", description: "Translate text", category: "AI" },
-  { slug: "/ai-grammar-check", name: "Grammar Check", description: "Fix grammar", category: "AI" },
-  { slug: "/ai-rewriter", name: "AI Rewriter", description: "Rewrite content", category: "AI" },
-  // Documents
-  { slug: "/resume-builder", name: "Resume Builder", description: "Build a resume", category: "Documents" },
-  { slug: "/invoice-generator", name: "Invoice Generator", description: "Create invoices", category: "Documents" },
-  { slug: "/certificate-maker", name: "Certificate Maker", description: "Design certificates", category: "Documents" },
-];
+const ALL_TOOLS: ToolLink[] = getAllTools().map(t => ({slug:t.slug,name:t.name,description:t.short,category:t.category}));
 
 interface RelatedToolsProps {
   currentSlug?: string;

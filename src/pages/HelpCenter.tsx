@@ -13,22 +13,22 @@ interface Section { title: string; icon: typeof BookOpen; articles: Article[] }
 const sections: Section[] = [
   {
     title: "Getting Started", icon: BookOpen, articles: [
-      { title: "How to merge PDF files", desc: "Combine multiple PDFs into one in seconds.", href: "/merge" },
-      { title: "How to split a PDF", desc: "Extract specific pages or split into chunks.", href: "/split" },
-      { title: "How to compress a PDF", desc: "Reduce file size while keeping quality.", href: "/compress" },
+      { title: "How to merge PDF files", desc: "Reorder whole files and combine them into one PDF.", href: "/merge" },
+      { title: "How to split a PDF", desc: "Select pages and export one new PDF.", href: "/split" },
+      { title: "How to compress a PDF", desc: "Compare lossless and stronger settings; inspect the result.", href: "/compress" },
     ],
   },
   {
     title: "AI Tools", icon: Wand2, articles: [
-      { title: "Summarize long PDFs with AI", desc: "Get key points in seconds.", href: "/ai-summarizer" },
-      { title: "Translate PDFs into 15+ languages", desc: "Preserve layout while translating.", href: "/ai-translator" },
+      { title: "Summarize long PDFs with AI", desc: "Review AI-generated key points against your source.", href: "/ai-summarizer" },
+      { title: "Translate text with AI", desc: "Review the translation; original PDF layout is not reproduced.", href: "/ai-translator" },
       { title: "Fix grammar with AI", desc: "Polish writing in any document.", href: "/ai-grammar-check" },
     ],
   },
   {
     title: "Privacy & Security", icon: Lock, articles: [
-      { title: "Is my file uploaded anywhere?", desc: "Most tools run 100% in your browser.", href: "/privacy" },
-      { title: "Add password protection", desc: "Encrypt PDFs with AES-256.", href: "/protect-pdf" },
+      { title: "Is my file uploaded anywhere?", desc: "Local processing and signed-in storage are separate.", href: "/privacy" },
+      { title: "Add password protection", desc: "Set an open password and test the downloaded copy.", href: "/protect-pdf" },
       { title: "Sign and redact", desc: "E-sign or redact sensitive text.", href: "/sign-pdf" },
     ],
   },

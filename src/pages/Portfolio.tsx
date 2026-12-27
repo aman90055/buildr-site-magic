@@ -11,7 +11,7 @@ const projects = [
   {
     title: "The Docunova AI Suite",
     tag: "SaaS · AI · 2026",
-    desc: "Flagship platform — 74 document tools, AI assistants, and team workflows. Built and maintained solo.",
+    desc: "Document tools and AI assistants, built and maintained by Aman Vishwakarma.",
     href: "/",
     color: "from-primary to-brand-ai",
   },

@@ -19,6 +19,7 @@ import {
   writeStoredSlugs,
 } from "@/lib/toolHighlights";
 import {
+  TOOL_COUNT,
   CATEGORY_META,
   getAllTools,
   type ToolCategory,
@@ -75,11 +76,11 @@ export default function Tools() {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>All Tools — Search 74 PDF, AI & Image Tools | The Docunova AI Suite</title>
+        <title>{`All Tools — Search ${TOOL_COUNT} PDF, AI & Image Tools | Docunova`}</title>
         <meta name="description" content="Browse and search every free tool — merge, split, compress, convert, OCR, AI summarize, translate, image edit and more. Instant search by name or category." />
         <link rel="canonical" href="https://docunova.online/tools" />
-        <meta property="og:title" content="All Tools — Search 74 PDF, AI & Image Tools" />
-        <meta property="og:description" content="Find the right tool in seconds. Instant search across 74 free PDF, AI and image tools." />
+        <meta property="og:title" content={`All Tools — Search ${TOOL_COUNT} PDF, AI & Image Tools`} />
+        <meta property="og:description" content={`Search ${TOOL_COUNT} PDF, AI and image tools. Check each tool’s access and output limitations.`} />
       </Helmet>
 
       <Header />

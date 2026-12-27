@@ -29,7 +29,7 @@ const FAQ = () => {
         },
         {
           question: "Do I need to create an account?",
-          answer: "Public PDF tools work without an account. When signed in, Merge, Split and Compress save finished PDFs and job records to your account. AI features may require sign-in and have request limits."
+          answer: "Public PDF tools work without an account. When signed in, Merge, Split, Compress and other result-saving tools save finished PDFs and job records to your account. AI features may require sign-in and have request limits."
         },
         {
           question: "What file formats do you support?",
@@ -59,7 +59,7 @@ const FAQ = () => {
         },
         {
           question: "How do I remove pages from a PDF?",
-          answer: "Use our Remove Pages tool. Upload your PDF, select the pages you want to remove (by thumbnail or page number), and download the modified document. You can also use our Split tool to extract specific pages."
+          answer: "Use our Remove Pages tool. Upload your PDF, select the pages you want to remove (by page positions or ranges), and download the modified document. You can also use our Split tool to extract specific pages."
         }
       ]
     },
@@ -69,11 +69,11 @@ const FAQ = () => {
       faqs: [
         {
           question: "Is my data secure?",
-          answer: "Most PDF processing happens locally in your browser. Signed-in Merge, Split and Compress results are also saved to private account storage. AI features send submitted content to an AI service. See Privacy & File Processing for details."
+          answer: "Most PDF processing happens locally in your browser. Signed-in Merge, Split, Compress and other result-saving tools results are also saved to private account storage. AI features send submitted content to an AI service. See Privacy & File Processing for details."
         },
         {
           question: "How long do you keep my files?",
-          answer: "When signed in, Merge, Split and Compress upload the finished PDF to private account storage and save a job record. Closing the tab or signing out does not delete those saved results. No universal automatic deletion deadline has been verified. Contact support from your account email to request deletion; delete downloaded files and locally saved projects on your own device."
+          answer: "When signed in, Merge, Split, Compress and other result-saving tools upload the finished PDF to private account storage and save a job record. Closing the tab or signing out does not delete those saved results. No universal automatic deletion deadline has been verified. Contact support from your account email to request deletion; delete downloaded files and locally saved projects on your own device."
         },
         {
           question: "Can I password-protect my PDFs?",
@@ -99,7 +99,7 @@ const FAQ = () => {
         },
         {
           question: "How fast is the processing?",
-          answer: "Most operations complete in seconds. Larger files or complex operations like OCR may take a bit longer. Our AI-powered tools are optimized for speed without sacrificing quality."
+          answer: "Processing time depends on file contents, settings and device memory. AI tools also depend on online service availability. There is no universal completion-time guarantee."
         },
         {
           question: "Can I process multiple files at once?",

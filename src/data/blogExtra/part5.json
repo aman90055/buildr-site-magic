@@ -29,8 +29,13 @@
       "### Kya confidential naam bhi hat jayega?",
       "Sirf selected page hata hai. Wahi naam dusre pages mein ho sakta hai; bachi hui PDF ko search aur visually check karein.",
       "### Kya links aur forms check karne padenge?",
-      "Haan. Page removal ke baad document-wide links, bookmarks ya forms ki working alag ho sakti hai. [Help](/help) mein tool ke sawaal pooch sakte hain."
-    ]
+      "Haan. Page removal ke baad document-wide links, bookmarks ya forms ki working alag ho sakti hai. [Help](/help) mein tool ke sawaal pooch sakte hain.",
+      "## Misaal: scanner ke blank reverse sides",
+      "Chhe pages mein positions 2 aur 4 blank hon to 2,4 enter karein. PDF positions aur printed numbering alag ho sakti hain. Bade preview mein faint stamp ya handwritten note dekhein, phir removal choose karein. Original bachayein taaki galat selection ko dobara banaya ja sake.",
+      "## Download ke baad zaroori jaanch",
+      "Result chaar pages ka hona chahiye, purane 1,3,5,6 ke order mein. Har deletion ke dono taraf ki lines padhein. Kisi retained page par wahi private naam ho to page deletion use nahi hatayega. Signed in hone par result private account storage mein bhi upload hota hai; local processing ka matlab zero online storage nahi."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-me-page-number-kaise-dale",
@@ -63,8 +68,13 @@
       "### Numbers baad mein kaise hataun?",
       "Unnumbered original rakhein. Stamped number exported page content ka hissa hota hai; nayi numbering uske upar na lagayein.",
       "### Print mein number cut raha hai?",
-      "Print preview aur binding margin check karein. Screen par theek dikhne wali position paper par edge ke bahut paas ho sakti hai. [Help](/help) se operation sambandhi madad mil sakti hai."
-    ]
+      "Print preview aur binding margin check karein. Screen par theek dikhne wali position paper par edge ke bahut paas ho sakti hai. [Help](/help) se operation sambandhi madad mil sakti hai.",
+      "## Misaal: report ki numbering 5 se shuru karna",
+      "Start Number 5 pehle PDF page ko 5 label karta hai, first chaar pages skip nahi karta. Current controls cover skip ya custom Page X of Y template nahi dete. Pehle page order final karein, phir clear footer space mein numbering add karein.",
+      "## Download ke baad zaroori jaanch",
+      "Aath pages ka first number 5 ho to last 12 hona chahiye. Dense aur landscape pages par placement dekhein. Existing numbers automatically replace ya update nahi honge. Ek clean original par sirf ek baar numbering lagayein. Signed-in finished PDF account storage aur history mein bhi save hota hai."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-par-watermark-kaise-lagaye",
@@ -97,8 +107,13 @@
       "### Clean final copy kaise banaun?",
       "Unwatermarked master rakhein. Approval ke baad usse final banayein; stamped watermark hatane par depend na karein.",
       "### Kya faint watermark har printer par dikhega?",
-      "Nahi zaroori. Paper, printer settings aur page colours ke hisaab se visibility badal sakti hai. Preview ke saath sample print dekhein; [Help](/help) bhi available hai."
-    ]
+      "Nahi zaroori. Paper, printer settings aur page colours ke hisaab se visibility badal sakti hai. Preview ke saath sample print dekhein; [Help](/help) bhi available hai.",
+      "## Misaal: readable DRAFT copy",
+      "Chhota text DRAFT daalein aur placement, opacity aur font size adjust karein. Yeh text watermark tool hai, logo upload nahi. Dense pages aur signature lines par pehle readability check karein. Ek setting jo cover par theek lage woh chart ya form par content cover kar sakti hai.",
+      "## Download ke baad zaroori jaanch",
+      "Print preview mein mark aur uske neeche ka text dekhein. Watermark encryption, access control ya redaction nahi: copying phir bhi mumkin hai. Private data hatane ke liye alag workflow chahiye. Signed-in result account mein bhi upload hota hai; sensitive document ke liye privacy note padhein."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-par-sign-kaise-kare",
@@ -131,8 +146,13 @@
       "### Phone par placement kaise check karun?",
       "Zoom karke signature area dekhein aur downloaded file dobara kholein. Chhote preview mein alignment galti chhoot sakti hai.",
       "### Unsigned copy rakhni chahiye?",
-      "Haan. Correction ke liye source useful hai. Account aur file handling ki alag details [Privacy](/privacy) mein dekhein; har site activity ko local processing na samjhein."
-    ]
+      "Haan. Correction ke liye source useful hai. Account aur file handling ki alag details [Privacy](/privacy) mein dekhein; har site activity ko local processing na samjhein.",
+      "## Misaal: recipient ko sahi signed version bhejna",
+      "Agreement number, date aur recipient verify karein. Drawn ya typed mark visual signature hai, DSC ya Aadhaar eSign nahi. Current tool first page par stamp karta hai. Recipient specific page ya certified signing maange to pehle uski acceptance confirm karein; visual stamp ko certificate samajhkar na bhejein.",
+      "## Download ke baad zaroori jaanch",
+      "Download alag viewer mein kholkar position aur nearby text dekhein. Digitally signed original ko edit karne par verification affect ho sakti hai, isliye original alag bachayein. Password lock aur visual signature alag cheezein hain; kisi se bhi legal acceptance ki blanket guarantee nahi milti."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "photo-resize-online-form-ke-liye",
@@ -166,8 +186,13 @@
       "### Kya photo ki settings signature par bhi use karun?",
       "Sirf tab jab notice dono ke same rules de. Signature ka ratio aur KB limit alag ho sakta hai.",
       "### File chhoti hai phir bhi reject kyun hui?",
-      "Format, dimensions, content ya portal ki doosri conditions galat ho sakti hain. Error ko notice se compare karein; acceptance receiver decide karta hai."
-    ]
+      "Format, dimensions, content ya portal ki doosri conditions galat ho sakti hain. Error ko notice se compare karein; acceptance receiver decide karta hai.",
+      "## Misaal: pixels, KB aur format alag conditions hain",
+      "Form agar 200 by 230 pixels aur JPG under 100 KB maange to pehle correct-ratio crop banayein, phir resize karein. Yeh sirf illustrative requirement hai, har portal ki nahi. Aspect lock hata kar face stretch karna crop ka replacement nahi. Official instructions ko authority maanein.",
+      "## Download ke baad zaroori jaanch",
+      "Downloaded image ki dimensions, actual byte count aur type dekhein. Correct pixels ke bawajood file large ho sakti hai; phir Compress Image try karein. Har attempt original se karein. Background, head position aur photo age jaise rules resize tool verify nahi karta. Upscaling missing detail wapas nahi banata."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "jpg-ko-png-kaise-banaye",
@@ -200,8 +225,13 @@
       "### Kya quality improve hogi?",
       "Format change pehle se missing detail create nahi karta. Future lossy resaving avoid karne mein PNG useful ho sakta hai.",
       "### Kya original delete kar sakta hoon?",
-      "Original rakhein, especially jab baad mein dusre formats chahiye hon. Conversion ki issue ho toh [Help](/help) mein format aur problem explain karein."
-    ]
+      "Original rakhein, especially jab baad mein dusre formats chahiye hon. Conversion ki issue ho toh [Help](/help) mein format aur problem explain karein.",
+      "## Misaal: editor ko PNG input chahiye",
+      "JPG se decoded pixels PNG mein save hote hain; pehle se bani blur aur block artefacts recover nahi hote. PNG transparency support ka matlab rectangular photograph ka background automatic remove hona nahi. Format conversion ko quality enhancement se alag samajhna zaroori hai.",
+      "## Download ke baad zaroori jaanch",
+      "Same zoom par source aur output compare karein, dimensions aur file type verify karein. Photo ka PNG bada ho sakta hai; bada byte count recovered detail ka proof nahi. PNG editing copy useful ho sakti hai, lekin original delete na karein. Transparent subject ke liye alag masking workflow chahiye."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "word-ko-pdf-kaise-banaye",
@@ -233,8 +263,13 @@
       "### Kya output edit kar sakta hoon?",
       "Corrections source DOCX mein karein aur dobara export karein. Image-based PDF editable Word document ki jagah nahi leta.",
       "### Formal submission se pehle kya check karun?",
-      "Page count, dates, signature area aur receiver ki format requirements check karein. Account aur file handling ki details [Privacy](/privacy) mein aur operation ki madad [Help](/help) mein milti hai."
-    ]
+      "Page count, dates, signature area aur receiver ki format requirements check karein. Account aur file handling ki details [Privacy](/privacy) mein aur operation ki madad [Help](/help) mein milti hai.",
+      "## Misaal: plain DOCX notes ki reading copy",
+      "DOCX, TXT ya Markdown use karein; older DOC ko source editor mein DOCX save karein. Text extract hoke image-based pages par aata hai, original Word pictures aur styling nahi. Designed resume ya exact-layout official letter ke liye source editor ka own export zyada suitable hai.",
+      "## Download ke baad zaroori jaanch",
+      "Paragraph order, first/last line aur special characters compare karein. Tables text mein mix hon to PDF banne se automatically repair nahi honge. Image-based output se selectable text ya original accessibility structure expect na karein. Short representative sample pehle test karein aur original DOCX bachayein."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-ko-jpg-kaise-banaye",
@@ -267,8 +302,13 @@
       "### Kya JPG always small hoga?",
       "Size content aur settings par depend karta hai. Actual file size aur clarity compare karein.",
       "### Public share karne se pehle kya dekhein?",
-      "Har page mein private details aur sharing permission check karein. Format change se sensitive content remove nahi hota; [Privacy](/privacy) handling ko explain karta hai."
-    ]
+      "Har page mein private details aur sharing permission check karein. Format change se sensitive content remove nahi hota; [Privacy](/privacy) handling ko explain karta hai.",
+      "## Misaal: report page ki image share karna",
+      "PDF rendering text aur vectors ko pixels mein badalta hai. Intended display size ke hisaab se settings choose karein; higher resolution memory aur bytes badhata hai. Chhote labels wale diagram ka sample pehle export karein. Source PDF ko archive copy ki tarah bachayein.",
+      "## Download ke baad zaroori jaanch",
+      "Edges, fine lines aur labels normal zoom par dekhein. Multi-page download mein file count match karein; ek image dekhkar batch complete na maanein. JPG lossy hai aur transparency nahi rakhta. PNG bhi editable vector paths nahi banata. Selectable text, forms ya scalable graphics ke liye PDF hi bhejein."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "excel-ko-pdf-kaise-banaye",
@@ -301,8 +341,13 @@
       "### CSV ka data galat columns mein aa raha hai?",
       "Commas, quoted text aur line breaks source mein check karein. Ek separator ki galti readable output ka meaning bhi badal sakti hai.",
       "### Master kaunsi file rakhein?",
-      "Editable workbook master rakhein, taaki calculations update aur verify ho sakein. Tool issue ke liye [Help](/help) mein source format batayein, confidential data unnecessary share na karein."
-    ]
+      "Editable workbook master rakhein, taaki calculations update aur verify ho sakein. Tool issue ke liye [Help](/help) mein source format batayein, confidential data unnecessary share na karein.",
+      "## Misaal: worksheet values ka reading handout",
+      "XLSX ya supported delimited rows use karein. Available cached formula results read hote hain, original charts, styling aur print layout nahi. Formula result absent ho to source app mein calculate aur save karein, phir imported rows compare karein. Older XLS ko pehle XLSX banayein.",
+      "## Download ke baad zaroori jaanch",
+      "Headings, row count, labels aur totals verify karein. Result image-based text pages hain. Repeated print headers, charts, exact page breaks ya selectable text chahiye to Excel own export use karein. PDF-to-Excel bhi formulas recover nahi karta; original workbook available ho to wahi authority rahega."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-pages-ka-order-kaise-badle",
@@ -336,7 +381,12 @@
       "### Printed numbering bhi update hogi?",
       "Nahi. Existing page numbers aur contents references ko separately check karein. Order final hone ke baad hi nayi numbering lagayein.",
       "### Final check kya hai?",
-      "Downloaded PDF ka first-last page, sequence aur important links dekhein. Original ko tab tak rakhein jab tak complete final version confirm nahi hota."
-    ]
+      "Downloaded PDF ka first-last page, sequence aur important links dekhein. Original ko tab tak rakhein jab tak complete final version confirm nahi hota.",
+      "## Misaal: appendix ko findings ke baad rakhna",
+      "Organize PDF ke numbered cards ko required sequence mein drag karein. Current organizer mein rotation ya deletion controls assume na karein; separate tools use karein. Long file ke liye intended page positions ki list banayein. Whole files ka order badalne ke liye Merge use hota hai.",
+      "## Download ke baad zaroori jaanch",
+      "First/last page aur chapter transitions inspect karein. Contents aur stamped page numbers automatically update nahi hote. Multiple documents hon to pehle merge, phir combined file organize karein. Reverse PDF sab pages ulta karta hai; sirf ek appendix move karne ke liye woh sahi replacement nahi."
+    ],
+    "reviewedAt": "2026-12-25"
   }
 ]

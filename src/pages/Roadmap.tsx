@@ -12,7 +12,7 @@ const roadmap: Item[] = [
   { title: "Support chat", desc: "Ask questions and get passed to a person when the answer is unclear.", status: "shipped", quarter: "Oct 2026" },
   { title: "Real Office exports", desc: "PDF to Word, Excel and PowerPoint produce DOCX, XLSX and PPTX files.", status: "shipped", quarter: "Oct 2026" },
   { title: "Step-by-step tool guides", desc: "Merge, Compress, Split and Image to Text have guides with steps, limits and FAQs.", status: "shipped", quarter: "Oct 2026" },
-  { title: "Guides for more tools", desc: "Same practical guides for PDF to Image, Image to PDF, Protect PDF and Edit PDF.", status: "in-progress", quarter: "Next" },
+  { title: "Guides for more tools", desc: "Practical guides now cover 37 tools with limitations and output checks.", status: "shipped", quarter: "Dec 2026" },
   { title: "Reorder single pages in Merge PDF", desc: "Today Merge reorders whole files; page-level ordering is planned.", status: "planned", quarter: "Later" },
   { title: "Better table detection in PDF to Excel", desc: "Rows are approximated today; we want cleaner columns for scanned and complex tables.", status: "planned", quarter: "Later" },
   { title: "Text-based Word to PDF", desc: "Office to PDF currently renders pages as images; selectable text output is planned.", status: "planned", quarter: "Later" },

@@ -32,8 +32,15 @@
       "### Can I sign on a phone?",
       "Use the offered controls and check placement at readable zoom. A cramped view can make an incorrectly positioned signature hard to notice.",
       "### Can I change a signed copy later?",
-      "Editing after signing may change what the signature appears to cover. Start from the unsigned original and follow the recipient's rules for any revised submission."
-    ]
+      "Editing after signing may change what the signature appears to cover. Start from the unsigned original and follow the recipient's rules for any revised submission.",
+      "## Practical example: How to sign a PDF online",
+      "Add a visual signature to a PDF without printing, signing with a pen, and rescanning. Draw your signature with a mouse, trackpad, or touchscreen, or type your name in an italic signature style, all inside your browser.",
+      "## Verify before sharing",
+      "My drawn signature looks jagged on a laptop trackpad: Draw slowly in one smooth stroke, switch to a touchscreen phone for cleaner curves, or use the typed italic signature option. I need to sign a password-protected agreement: Remove the password first with Unlock PDF (using its password), sign the unlocked file, and optionally re-lock it with Protect PDF.",
+      "## Limits and alternatives",
+      "Sign PDF embeds a visual drawn or typed signature onto the first page locally in your browser. It is not a cryptographic digital signature certificate (such as an Aadhaar eSign, USB DSC token, or PKI certificate with tamper-evident verification). For routine business, HR, and school forms a visual signature is usually accepted; for filings that legally require a certified DSC, use your mandated eSign provider."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "fill-pdf-forms-online",
@@ -68,8 +75,15 @@
       "### Can I fill a scanned form?",
       "Positioned text can make a flat form readable, but the scan does not automatically become a structured set of form fields.",
       "### Should I include blank pages?",
-      "Check whether they contain instructions or declarations before removing them. An apparently blank signature page may be required."
-    ]
+      "Check whether they contain instructions or declarations before removing them. An apparently blank signature page may be required.",
+      "## Practical example: Complete a form and verify the saved answers",
+      "Upload the form and see whether interactive fields are detected. For a flat scanned form, add positioned text instead. Use the actual PDF page position for each text box and check its coordinates carefully. Long answers may need concise wording so they remain inside the space provided.",
+      "## Verify before sharing",
+      "After downloading, open the PDF in a separate viewer and inspect every answer, checkbox, date and signature line. Do not assume text is correctly placed merely because it appeared in the editor. Check print preview as well if the recipient expects a printed copy.",
+      "## Limits and alternatives",
+      "Filling adds answers; it does not certify their accuracy, provide a cryptographic signature or guarantee full flattening. Keep a blank original and a completed copy. Ask the recipient whether a visual signature is acceptable before using Sign PDF."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "redact-pdf-sensitive-information",
@@ -104,8 +118,15 @@
       "### Will cropping hide a sensitive number safely?",
       "No. Cropping can change the visible page box without deleting hidden content.",
       "### What if the match crosses lines?",
-      "Exact matching may not find it. Review the source's line breaks and use a more suitable redaction tool if necessary; see [Help](/help)."
-    ]
+      "Exact matching may not find it. Review the source's line breaks and use a more suitable redaction tool if necessary; see [Help](/help).",
+      "## Practical example: Mask a selectable reference number before sharing",
+      "The input is exact text to find in the PDF text layer. When a match is found, the tool masks the entire matching line and rebuilds all pages as images. A number printed in a scan is not searchable text, so it will not be detected by this matching operation.",
+      "## Verify before sharing",
+      "Search and try copying the private phrase in the output, but also inspect every page visually: an image-only file naturally has no selectable text even if the sensitive words remain visible. Check headers, repeated values, charts and pages where the phrase appeared with different spacing.",
+      "## Limits and alternatives",
+      "This is not an automatic privacy audit. It removes the original text layer by rebuilding pages, but you must verify that the intended information is actually masked. For highly sensitive documents or a mandated redaction process, use independently validated software and follow your organisation policy."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "compare-pdf-versions",
@@ -140,8 +161,15 @@
       "### Why are many pages flagged?",
       "A moved page, changed pagination or different scan appearance can affect numerous page comparisons. Review structure before interpreting every flag as a textual edit.",
       "### Can it replace a contract review?",
-      "No. Get an appropriate professional review when legal obligations matter. [Help](/help) covers the tool's operation, not legal interpretation."
-    ]
+      "No. Get an appropriate professional review when legal obligations matter. [Help](/help) covers the tool's operation, not legal interpretation.",
+      "## Practical example: Review changed PDF pages without assuming what changed",
+      "Compare PDF checks extracted text and rendered page appearance between two documents. Its report points you to changed pages; it is not a tracked-changes editor or a legal opinion. Use the report to decide which pages to inspect in the originals, rather than treating every flag as a meaningful content change.",
+      "## Verify before sharing",
+      "Many pages are flagged after one insertion: An added page can change page-to-page alignment. Compare corresponding sections in the originals rather than assuming all later text changed. The documents cannot be opened: Confirm both PDFs render in a viewer. Unlock protected copies with their passwords before comparing; unreadable files cannot produce a reliable comparison. The check is slow on scanned reports: Scans require visual rendering. Use Split PDF to compare the relevant section, especially on a phone with limited memory.",
+      "## Limits and alternatives",
+      "A flagged page can reflect text, images or visible layout differences. Moving a page, changing a font or rendering the same content differently can also trigger a flag. Conversely, no reported differences means the tested text and rendered appearance matched—not that the files have identical metadata, attachments, signatures or internal structure. Comparison does not use AI and does not label changes as correct or safe. For important documents, keep both originals and perform a human review."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "repair-damaged-pdf",
@@ -176,8 +204,15 @@
       "### Why does the repaired file no longer let me copy text?",
       "Image-based recovery creates pictures of recoverable pages. [PDF to Text](/pdf-to-text) needs a text layer; OCR is a separate process.",
       "### Is a successful download proof of recovery?",
-      "No. The content and page count are what matter. Use [Help](/help) if a readable source still fails unexpectedly."
-    ]
+      "No. The content and page count are what matter. Use [Help](/help) if a readable source still fails unexpectedly.",
+      "## Practical example: Recover readable PDF pages and understand what is lost",
+      "Repair PDF tries to render the pages of a damaged document and rebuild them into a new image-only PDF. This can help when a viewer still reads the pages but another application rejects the original. It cannot recover content that is missing from the file or guarantee that every damaged document will open.",
+      "## Verify before sharing",
+      "Repair fails immediately: The file may be truncated, unreadable or protected. Obtain a fresh download or an authorised unlocked copy. Renaming a non-PDF file to .pdf does not make it readable. I cannot select text in the result: That is expected: recovery produces page images. Use OCR separately if you need recognised text, and proofread the output. The recovered copy is larger: Images can take more space than the original text and objects. Try Compress PDF on a copy and inspect readability before replacing your recovery result.",
+      "## Limits and alternatives",
+      "The output uses page images. Selectable text, interactive forms, links and original attachments are not retained, and original digital signatures do not carry over as valid signatures on the rebuilt file. Output size may increase. This is local page recovery, not AI reconstruction or forensic repair. For signed agreements or records requiring authenticity, ask the sender for a fresh original rather than using a rebuilt copy as proof. If the viewer cannot render the source, this tool cannot manufacture the missing pages."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-to-pdfa-for-archiving",
@@ -212,8 +247,15 @@
       "### Can I fix missing fonts by renaming the file?",
       "No. A filename or metadata label does not supply required embedded resources.",
       "### Should I delete the original after conversion?",
-      "Keep it until the archive has accepted the submission and your retention requirements are satisfied. [Help](/help) can explain the tool, not certify an archive's policy."
-    ]
+      "Keep it until the archive has accepted the submission and your retention requirements are satisfied. [Help](/help) can explain the tool, not certify an archive's policy.",
+      "## Practical example: Prepare a candidate for an archive, then validate it",
+      "This operation adds PDF/A-2B metadata and a colour profile, but does not repair every source feature that a validator might reject. Source fonts, annotations, encryption and unusual graphics can affect archival compliance. Read the receiving archive specification first. Do not interpret an output filename or metadata label as a certificate of conformity.",
+      "## Verify before sharing",
+      "Open the result to confirm its visual content, then use an independent PDF/A validator for the required conformance level. Keep the validator report and inspect any warnings. If a font is missing or a source feature is incompatible, fix the original document or use a dedicated archival conversion tool before submitting it.",
+      "## Limits and alternatives",
+      "A renderable PDF is not necessarily PDF/A-compliant. Adding metadata does not embed every missing font, verify document authenticity or provide a digital signature. Retain the source and compare page count, images and selectable text after any archival conversion. Use the archive requirements rather than a general compatibility promise."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "password-protect-pdf-before-emailing",
@@ -248,8 +290,15 @@
       "### Should the password be a personal identifier?",
       "Avoid predictable identifiers, particularly information already visible in the document or message.",
       "### Can the service retrieve my password?",
-      "Protection is performed locally and a lost password cannot be recovered by us. Read [Privacy information](/privacy) for separate account and AI-service handling."
-    ]
+      "Protection is performed locally and a lost password cannot be recovered by us. Read [Privacy information](/privacy) for separate account and AI-service handling.",
+      "## Practical example: How to password-protect a PDF",
+      "Lock a PDF with a password before emailing payslips, bank statements, contracts, or personal records. Encryption runs locally in your browser via a background worker so neither your file nor your password leaves your device.",
+      "## Verify before sharing",
+      "The Protect button stays disabled: Make sure both password fields match exactly and contain at least 4 characters. Protecting a file that is already locked fails: Unlock the existing PDF first with Unlock PDF (using its current password), then apply your new password here.",
+      "## Limits and alternatives",
+      "Because encryption happens entirely on your device, Docunova never sees or stores your password and cannot recover it if you forget it. Store the password in a password manager and share it with the recipient through a separate channel (for example, send the PDF by email and the password by SMS or chat)."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-file-too-large-for-email",
@@ -284,8 +333,15 @@
       "### Does Split make one PDF per page?",
       "The current workflow extracts selected pages into one new PDF in original order. Repeat selections if separate attachments are needed.",
       "### Where is processing performed?",
-      "Merge, Split and Compress process locally, but signed-in finished PDFs are also saved to private account storage. Smart compression can send file statistics for an optional AI suggestion; see [Privacy](/privacy)."
-    ]
+      "Merge, Split and Compress process locally, but signed-in finished PDFs are also saved to private account storage. Smart compression can send file statistics for an optional AI suggestion; see [Privacy](/privacy).",
+      "## Practical example: Prepare an attachment for an upload form",
+      "Read the receiving form’s actual byte allowance first. Less stays lossless and may make little difference to an already compact text PDF. Stronger presets can rebuild pages as images. A smaller output is not always better when a contract or report must remain searchable. Use a copy of the original for each attempt, rather than recompressing a previously compressed download.",
+      "## Verify before sharing",
+      "Compare actual output bytes with the allowance, then inspect small text, signatures and charts at the intended reading size. Test search and copying after a stronger preset. If the result is still too large, a permitted selection of relevant pages can be more useful than repeated compression. Split an attachment only when the recipient accepts multiple files; otherwise ask before omitting required pages.",
+      "## Limits and alternatives",
+      "No preset guarantees a percentage reduction or acceptance by a portal. Text PDFs and scanned photographs have different opportunities for compression. Retain the source for an accessible or high-quality copy. When signed in, the finished PDF is also uploaded to private account storage; signed-out processing does not save it to an account."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "compress-pdf-for-online-form-upload",
@@ -320,8 +376,15 @@
       "### Is the website’s own limit the same as the portal’s limit?",
       "No. Device memory limits processing on this site; the receiving portal applies its own upload rules.",
       "### Are signed-in results stored?",
-      "Finished compressed PDFs are saved to private account storage when signed in. See [Privacy](/privacy) before processing sensitive application documents."
-    ]
+      "Finished compressed PDFs are saved to private account storage when signed in. See [Privacy](/privacy) before processing sensitive application documents.",
+      "## Practical example: Prepare an attachment for an upload form",
+      "Read the receiving form’s actual byte allowance first. Less stays lossless and may make little difference to an already compact text PDF. Stronger presets can rebuild pages as images. A smaller output is not always better when a contract or report must remain searchable. Use a copy of the original for each attempt, rather than recompressing a previously compressed download.",
+      "## Verify before sharing",
+      "Compare actual output bytes with the allowance, then inspect small text, signatures and charts at the intended reading size. Test search and copying after a stronger preset. If the result is still too large, a permitted selection of relevant pages can be more useful than repeated compression. Split an attachment only when the recipient accepts multiple files; otherwise ask before omitting required pages.",
+      "## Limits and alternatives",
+      "No preset guarantees a percentage reduction or acceptance by a portal. Text PDFs and scanned photographs have different opportunities for compression. Retain the source for an accessible or high-quality copy. When signed in, the finished PDF is also uploaded to private account storage; signed-out processing does not save it to an account."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "scanned-pdf-to-searchable-text",
@@ -356,7 +419,14 @@
       "### Can it read handwriting perfectly?",
       "No. Recognition quality depends on the writing and image, and the response can be wrong.",
       "### How do I process an already selectable PDF?",
-      "Use text extraction rather than OCR when an adequate text layer already exists. That avoids asking a model to recognise characters that can be read directly."
-    ]
+      "Use text extraction rather than OCR when an adequate text layer already exists. That avoids asking a model to recognise characters that can be read directly.",
+      "## Practical example: Proofread OCR before using the recognised text",
+      "Start with a clear, upright page and avoid glare, blur and curved paper. This tool sends submitted page images to an AI service. Do not upload sensitive content without permission, and read the account and request limits before processing a long document.",
+      "## Verify before sharing",
+      "Check names, dates, invoice numbers and decimal points against the image. An answer that looks fluent can still contain a substituted digit or a missing line. Read columns separately and confirm the output order before using the text in another tool.",
+      "## Limits and alternatives",
+      "OCR is not guaranteed transcription accuracy or an independent validation of the original document. A textual output is not automatically a searchable PDF with a preserved page layout. Use the source image as the reference for all consequential information."
+    ],
+    "reviewedAt": "2026-12-25"
   }
 ]

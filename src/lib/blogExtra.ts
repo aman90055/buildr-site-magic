@@ -5,11 +5,13 @@
  * against the real tool behaviour (see src/lib/toolSeo.ts). Articles link
  * only to routes that exist; src/lib/__tests__/blogExtra.test.ts checks this.
  */
+import { RAW_EXTRA_BLOG } from "@/lib/blogContent";
 import { TOOL_SEO } from "@/lib/toolSeo";
 import { getToolMeta } from "@/lib/toolRegistry";
 
 export interface ExtraBlogPost {
   image?: string;
+  reviewedAt?: string;
   slug: string;
   title: string;
   excerpt: string;
@@ -30,18 +32,15 @@ export interface ResolvedExtraBlogPost extends ExtraBlogPost {
 export const EXTRA_BLOG_ISO_DATE = "2026-12-01";
 const DISPLAY_DATE = "December 1, 2026";
 
-const modules = import.meta.glob<{ default: ExtraBlogPost[] }>("../data/blogExtra/*.json", {
-  eager: true,
-});
+
 
 export const wordCount = (content: string[]) =>
   content.join(" ").split(/\s+/).filter(Boolean).length;
 
-export const EXTRA_BLOG_POSTS: ResolvedExtraBlogPost[] = Object.keys(modules)
-  .sort()
-  .flatMap((key) => modules[key].default)
+export const EXTRA_BLOG_POSTS: ResolvedExtraBlogPost[] = RAW_EXTRA_BLOG
   .map((post) => ({
     ...post,
+    category: post.category as ExtraBlogPost["category"],
     date: DISPLAY_DATE,
     isoDate: EXTRA_BLOG_ISO_DATE,
     readTime: `${Math.max(1, Math.round(wordCount(post.content) / 220))} min read`,

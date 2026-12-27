@@ -32,8 +32,15 @@
       "### Why are some cells empty?",
       "The content may be an image or its text may be grouped differently. Compare with the source before assuming the data is missing.",
       "### Will this calculate formulas?",
-      "It exports extracted content, not the original workbook formulas. Add calculations yourself only after verifying the data."
-    ]
+      "It exports extracted content, not the original workbook formulas. Add calculations yourself only after verifying the data.",
+      "## Practical example: Recover a small table for manual cleanup",
+      "Use a PDF with selectable text rather than a photograph of a table. Rows are approximated from the positions of text fragments. Merged cells, multi-line labels and multiple tables on one page are especially likely to need correction after the XLSX opens.",
+      "## Verify before sharing",
+      "Count rows, compare headings and check every amount against the PDF. Watch decimal commas, thousands separators and values that Excel treats as dates. A usable spreadsheet is only an intermediate result; do not calculate business totals until the columns and numbers have been verified.",
+      "## Limits and alternatives",
+      "This does not recover formulas, original cell formatting or a scanned table through OCR. For a scan, extract and proofread the text separately. When the original workbook exists, request it instead of reconstructing cells from a PDF."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-to-powerpoint-slides",
@@ -68,8 +75,15 @@
       "### Can I preserve animations from a PDF?",
       "A static PDF does not supply the original presentation's animations to this workflow.",
       "### What should I check before presenting?",
-      "Check readability on the actual display, not just a close-up on your laptop, and confirm permission to share the source material."
-    ]
+      "Check readability on the actual display, not just a close-up on your laptop, and confirm permission to share the source material.",
+      "## Practical example: Present PDF pages without recreating the layout",
+      "Each PDF page is rendered into an image and placed on a slide in a PPTX. This is useful for showing a report page as supplied, not for recovering editable headings, chart series or speaker notes. A long PDF will also produce a long slide deck.",
+      "## Verify before sharing",
+      "Open the PPTX in PowerPoint or your presentation viewer, check the slide count and inspect a dense page in full-screen mode. Text suitable for a printed report may be too small for an audience. Crop or redesign the source when legibility matters more than reproducing its page.",
+      "## Limits and alternatives",
+      "Slides contain page images rather than editable source objects. Repeated rendering consumes device memory and can make large decks heavy. Use original presentation files if you need to edit individual objects or keep accessibility information."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "excel-to-pdf-print-ready",
@@ -104,8 +118,15 @@
       "### Will a chart be included?",
       "Original charts and spreadsheet styling are not retained by this workflow.",
       "### How should I verify a CSV import?",
-      "Check columns containing commas, quoted text and line breaks. A misplaced separator can change the meaning of an otherwise readable export."
-    ]
+      "Check columns containing commas, quoted text and line breaks. A misplaced separator can change the meaning of an otherwise readable export.",
+      "## Practical example: Share worksheet values as a readable document",
+      "Upload XLSX or paste supported delimited rows. Older XLS files need to be saved as XLSX first. The import reads cell values and available cached formula results, not the worksheet print layout, charts or conditional formatting. Preview the imported rows before converting.",
+      "## Verify before sharing",
+      "Check row counts, headings, long labels and totals against the workbook. A formula without a cached result can be missing or different from what the spreadsheet app displays. Open and save the workbook in its source application if you need fresh calculated values.",
+      "## Limits and alternatives",
+      "The result is image-based text pages, not an exact Excel print export. For finance reports that require charts, page breaks, repeated headers or selectable text, use the workbook application export and verify it independently."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "powerpoint-to-pdf-handouts",
@@ -140,8 +161,15 @@
       "### Can I distribute copyrighted slide content?",
       "Check your permission to share it. Conversion does not change ownership or licence restrictions.",
       "### Why does the PDF look different?",
-      "This workflow extracts text rather than reproducing the slide appearance. Choose native presentation export when visual fidelity matters."
-    ]
+      "This workflow extracts text rather than reproducing the slide appearance. Choose native presentation export when visual fidelity matters.",
+      "## Practical example: Make simple handouts from slide text",
+      "Upload PPTX or type slide titles and content in the editor. Review the extracted text slide by slide; diagrams and photos are not imported into the handout. Long slide text may span more than one PDF page, so source slide count is not a guaranteed output page count.",
+      "## Verify before sharing",
+      "Compare titles, bullet order and important numbers with the deck. Check that explanatory text from a diagram has not been omitted. If the original uses imagery to explain the message, add a clear written explanation or use PowerPoint own export instead.",
+      "## Limits and alternatives",
+      "This converter creates image-based PDF pages from text. It does not retain original slide styling, images, animations or notes. Choose the source application export when an exact visual handout is required."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "html-to-pdf-save-webpage",
@@ -176,8 +204,15 @@
       "### Why is a picture missing?",
       "The converter extracts text; it does not reproduce HTML images or remote assets.",
       "### Can I share a private receipt safely?",
-      "Review its content and your sharing permission. Conversion is not anonymisation, and private account or AI features have separate handling described in [Privacy](/privacy)."
-    ]
+      "Review its content and your sharing permission. Conversion is not anonymisation, and private account or AI features have separate handling described in [Privacy](/privacy).",
+      "## Practical example: Save the text of an HTML receipt",
+      "Paste HTML or provide an HTML file as supported by the page. Tags are stripped and the extracted text is laid out on PDF pages. Include the actual receipt text rather than an empty app shell that expects JavaScript to fetch its contents after loading.",
+      "## Verify before sharing",
+      "Check supplier details, totals and line breaks in the result. CSS columns, tables, remote images and visual branding are not reproduced. A receipt where meaning depends on a table layout may need to be reformatted as explicit labels before conversion.",
+      "## Limits and alternatives",
+      "This is not a website screenshot or a browser print engine. External scripts are not executed. For an exact visual record of a webpage, use your browser print-to-PDF operation and compare the print preview before saving."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "markdown-to-pdf-notes",
@@ -212,8 +247,15 @@
       "### Why did my table become hard to read?",
       "A complex grid requires layout support beyond basic Markdown handling. Simplify it into labelled entries or choose another renderer.",
       "### Can I include secrets in a code example?",
-      "Remove passwords, tokens and private identifiers before sharing any notes. File conversion does not remove them for you."
-    ]
+      "Remove passwords, tokens and private identifiers before sharing any notes. File conversion does not remove them for you.",
+      "## Practical example: Turn plain Markdown notes into a handout",
+      "Remove YAML front matter and preview unusual syntax before conversion. Basic headings and lists are recognised, but complex tables, embedded images and full Markdown styling are not reproduced. Convert a short representative sample before a long technical document.",
+      "## Verify before sharing",
+      "Inspect headings, indentation, code and characters such as braces or backticks. A removed emphasis marker is not the same as a bold span. Make sure a command remains correct after line wrapping before anyone copies it from the PDF.",
+      "## Limits and alternatives",
+      "The built-in text handling is intentionally simple. Use a dedicated Markdown renderer when syntax highlighting, mathematical notation, exact tables or complex nested lists are essential."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "text-to-pdf-quick",
@@ -248,8 +290,15 @@
       "### Can I use this for a formal certificate or invoice?",
       "Use a dedicated layout or document workflow when precise fields and appearance matter. A text dump is not a substitute for checking formal requirements.",
       "### Should I keep the original notes?",
-      "Yes. The source text makes corrections easier and preserves characters or formatting that may not survive the PDF export."
-    ]
+      "Yes. The source text makes corrections easier and preserves characters or formatting that may not survive the PDF export.",
+      "## Practical example: Create a readable PDF from plain notes",
+      "Paste the text, add a title if needed and choose the available font size. Keep paragraphs explicit: plain text has no rich formatting to preserve. For logs or code, check long lines and indentation with a small sample before converting the entire file.",
+      "## Verify before sharing",
+      "Compare the first and last paragraphs with the source and inspect wrapping around long words. The built-in PDF font supports only a limited character set. Test names, symbols and non-Latin text before relying on the result for an official document.",
+      "## Limits and alternatives",
+      "This does not format a document like a word processor, recognise a scan or turn URLs into a captured webpage. If characters cannot be represented or exact layout matters, use a document editor with appropriate fonts."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-to-epub-ebook",
@@ -284,8 +333,15 @@
       "### Is this suitable for comics?",
       "Fixed-layout, image-led material is generally better kept as PDF or processed with a specialised ebook workflow.",
       "### Can I redistribute the converted ebook?",
-      "Only if you have permission. Changing the file format does not change copyright or sharing restrictions."
-    ]
+      "Only if you have permission. Changing the file format does not change copyright or sharing restrictions.",
+      "## Practical example: Make a text report easier to read on a small screen",
+      "Use a PDF containing selectable paragraphs. The EPUB packages extracted text for reflowable reading; it does not preserve the source illustrations or page design. A novel or prose report is more suitable than a comic, slide deck or layout-heavy magazine.",
+      "## Verify before sharing",
+      "Open the EPUB in your intended reader and change the font size. Review chapter breaks, paragraph order and any footnotes. Compare several sections with the PDF, because reflow can reveal extraction errors that were not obvious in the initial preview.",
+      "## Limits and alternatives",
+      "Conversion does not obtain publishing permission, repair scanned text or provide professional ebook typesetting. Keep the PDF when images or exact page references are essential, and review the extracted content before distributing an ebook to others."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-to-png-or-jpg",
@@ -320,8 +376,15 @@
       "### Does PNG always produce a small file?",
       "No. Photo-heavy pages can be large as PNG. Compare actual dimensions, size and clarity.",
       "### What should I check before posting publicly?",
-      "Check all visible personal information and your permission to share. An image export still contains the page's content."
-    ]
+      "Check all visible personal information and your permission to share. An image export still contains the page's content.",
+      "## Practical example: Export a diagram page for a document",
+      "Choose the rendering settings offered by the page and export the PDF pages. Higher resolution uses more memory and produces larger images. Start with a small page sample when the source contains fine engineering lines or densely printed text.",
+      "## Verify before sharing",
+      "Open the PNG at its intended display size and inspect small labels, line edges and page borders. Confirm the number of exported images matches the pages you intended to use. For a long document, check that a ZIP or batch download contains the expected names.",
+      "## Limits and alternatives",
+      "PNG encoding is lossless after rendering, but rendering still turns vectors and text into pixels. Increasing display size later does not recover detail absent from the original export. Use the PDF if scalable text and vector graphics are required."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "pdf-to-text-extract",
@@ -356,7 +419,14 @@
       "### Will it copy images too?",
       "A text export is not an archive of illustrations or full page design. Keep the PDF for visual references.",
       "### Can I paste the text into an AI tool?",
-      "Only if you are authorised to share it with an online AI service. Review [Privacy](/privacy) and remove unnecessary confidential material first."
-    ]
+      "Only if you are authorised to share it with an online AI service. Review [Privacy](/privacy) and remove unnecessary confidential material first.",
+      "## Practical example: Extract paragraphs from a text-based report",
+      "Try selecting a sentence in the original first. If you can, the tool can read its text layer. If not, the page may be a scan and requires OCR. The extraction follows stored text fragments, not the visual meaning of a page, so multi-column layouts and tables often need cleanup.",
+      "## Verify before sharing",
+      "Compare the beginning and end of each extracted section with the source. Check whether headers interrupt sentences, whether columns have interleaved and whether symbols or footnotes survived. For a table, verify that values remain paired with the correct labels before copying them elsewhere.",
+      "## Limits and alternatives",
+      "Plain text does not preserve pictures, formatting or page geometry. A readable download is not a layout reproduction or an OCR result. Use the original as the authority for figures, citations and legal wording."
+    ],
+    "reviewedAt": "2026-12-25"
   }
 ]

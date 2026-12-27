@@ -32,8 +32,15 @@
       "### Should I compress screenshots like photographs?",
       "Screenshots with small text can show artefacts quickly. Compare PNG and other offered formats where appropriate.",
       "### Can I enlarge a small photo first?",
-      "Resizing upward cannot recover detail that was never captured. Use a higher-quality original instead."
-    ]
+      "Resizing upward cannot recover detail that was never captured. Use a higher-quality original instead.",
+      "## Practical example: Prepare a photo for an upload form",
+      "Read the recipient file-type and byte-size requirements first. The current compressor re-encodes an image to JPEG using its quality slider. Reducing quality can shrink a photograph, but it is not equivalent to resizing its pixel dimensions.",
+      "## Verify before sharing",
+      "Compare the original and output byte counts, then inspect fine text and edges at normal size. Confirm the output is JPEG and meets the receiving form requirement. If the file remains too large, reduce dimensions using Resize Image before another compression attempt.",
+      "## Limits and alternatives",
+      "JPEG does not retain transparency, and a compressed result is not guaranteed to be smaller than every source image. Avoid repeatedly recompressing a download; return to the original for each attempt so you do not accumulate artefacts."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "resize-photo-for-exam-form",
@@ -67,8 +74,15 @@
       "### Will resizing guarantee the right KB size?",
       "No. Dimensions and encoding both affect size. Check the saved file's actual size.",
       "### Can I use the photo settings for a signature too?",
-      "Only if the portal says so. Signatures often have separate proportions, limits and content requirements."
-    ]
+      "Only if the portal says so. Signatures often have separate proportions, limits and content requirements.",
+      "## Practical example: Meet a photo dimension requirement",
+      "Read the required width, height and format before changing a photo. Keep the aspect-ratio lock on if you want proportional scaling. If the required ratio differs from the source, crop it first instead of turning off the lock and stretching a face.",
+      "## Verify before sharing",
+      "Open the download and verify its pixel dimensions in image properties. Byte size is a separate constraint: a file can have correct dimensions yet exceed the upload allowance. Inspect small text or faces after scaling and compare with the source.",
+      "## Limits and alternatives",
+      "Upscaling cannot reconstruct missing detail. The tool asks the browser to encode using the input file type, so check the actual output format and transparency rather than assuming they survived. Use the source photograph when another edit is needed."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "summarize-long-pdf-with-ai",
@@ -103,8 +117,15 @@
       "### Can it summarise a PDF just from its filename?",
       "A filename is not the document content. Prepare the actual text through the supported input workflow.",
       "### What if the result sounds convincing but differs from the source?",
-      "Trust the verified source, correct your notes and avoid redistributing the error."
-    ]
+      "Trust the verified source, correct your notes and avoid redistributing the error.",
+      "## Practical example: Read a summary alongside its source",
+      "Submit only content you are permitted to send to an online AI service. State the question you want the summary to answer, rather than expecting a short answer to preserve every detail. For a contract, focus on obligations, deadlines and exceptions. Keep the source open alongside the result so each important statement can be traced to the original wording.",
+      "## Verify before sharing",
+      "Verify dates, amounts, conditions and the distinction between required and optional actions. A fluent answer can omit an exception or turn a qualified statement into a certainty. If part of a long document was not submitted, the answer cannot reliably describe that missing part. Do not approve a payment, submit graded work or sign a document based only on the summary.",
+      "## Limits and alternatives",
+      "An AI summary is a reading aid, not legal advice, a verified transcript or a document-authenticity check. Input and request limits may apply. Human review is essential for consequential uses. When the original text is itself uncertain or contradictory, mention that uncertainty in your final notes instead of polishing it away."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "create-invoice-for-freelancers",
@@ -138,8 +159,15 @@
       "### Should quantity and price be checked even for one item?",
       "Yes. A misplaced zero can change the total substantially, and an empty description makes the charge harder to understand.",
       "### Can I use another currency?",
-      "This documented workflow outputs INR amounts. Do not relabel them as another currency without a supported, correctly calculated workflow. [Help](/help) can assist with generation issues."
-    ]
+      "This documented workflow outputs INR amounts. Do not relabel them as another currency without a supported, correctly calculated workflow. [Help](/help) can assist with generation issues.",
+      "## Practical example: Create a basic INR invoice",
+      "Enter sender and client details, invoice number and date. Add a description, quantity and price for each line. For example, two units at INR 250 produce a line amount of INR 500. Review the running total before generating the file.",
+      "## Verify before sharing",
+      "Check all client details, item quantities, invoice number and the grand total in the downloaded PDF. The tool does not calculate tax, discounts or legal invoice requirements. If these apply to your business, calculate and document them using an appropriate invoicing process.",
+      "## Limits and alternatives",
+      "The PDF uses INR text for the currency to suit the built-in font. Creating a document is not recording a payment, verifying a tax registration or marking an invoice paid. Avoid unsupported characters in names and notes and inspect their rendering."
+    ],
+    "reviewedAt": "2026-12-25"
   },
   {
     "slug": "batch-certificates-for-events",
@@ -173,7 +201,14 @@
       "### What if a name is wrong after generation?",
       "Correct the recipient source and regenerate rather than editing your only record without tracking the correction.",
       "### How do I send one page from the batch?",
-      "Use [Extract Pages](/extract-pages) to make a separate selection, then confirm it contains only the intended recipient's certificate."
-    ]
+      "Use [Extract Pages](/extract-pages) to make a separate selection, then confirm it contains only the intended recipient's certificate.",
+      "## Practical example: Prepare certificates from a recipient list",
+      "Choose the template and enter the organisation, reason, date and signatory. Check the recipient names before generating: spelling mistakes repeated across a batch create avoidable rework. Make one representative certificate first if you have long names or a long organisation title.",
+      "## Verify before sharing",
+      "Check every recipient, title, date and signatory in the downloads. The page produces one PDF with one certificate page per recipient, not a ZIP of individual files. The generated certificate is a document you create, not verification that a course was completed or an accreditation was awarded.",
+      "## Limits and alternatives",
+      "The standard font may not support every script or emoji. Use only accurately stated achievements and authorised organisation names. A visual signatory label does not create a cryptographic certificate or verify the issuing institution."
+    ],
+    "reviewedAt": "2026-12-25"
   }
 ]

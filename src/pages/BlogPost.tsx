@@ -9,19 +9,11 @@ import { ArrowLeft, Calendar, Clock, Share2, Bookmark, Twitter, Linkedin, Facebo
 import AdSlot from "@/components/ads/AdSlot";
 import AffiliateBanner from "@/components/ads/AffiliateBanner";
 import { Fragment } from "react";
-import longformPart1 from "@/data/blogLongform.part1.json";
-import longformPart2 from "@/data/blogLongform.part2.json";
-import longformPart3 from "@/data/blogLongform.part3.json";
-import longformPart4 from "@/data/blogLongform.part4.json";
+import { BLOG_LONGFORM } from "@/lib/blogContent";
 import { EXTRA_BLOG_BY_SLUG, isLinkableRoute, toolLabel } from "@/lib/blogExtra";
 import { blogPostsData } from "@/data/blogPosts";
 
-const LONGFORM: Record<string, string[]> = {
-  ...(longformPart1 as unknown as Record<string, string[]>),
-  ...(longformPart2 as unknown as Record<string, string[]>),
-  ...(longformPart3 as unknown as Record<string, string[]>),
-  ...(longformPart4 as unknown as Record<string, string[]>),
-};
+const LONGFORM = BLOG_LONGFORM;
 
 
 
@@ -228,6 +220,7 @@ const BlogPost = () => {
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
                 {post.title}
               </h1>
+              {extra?.reviewedAt && <p className="text-xs text-muted-foreground mb-4">Content reviewed {extra.reviewedAt} · Examples are illustrative. <Link to="/about" className="text-primary hover:underline">Maintained by Aman Vishwakarma</Link></p>}
 
               <p className="text-lg text-muted-foreground mb-6">
                 {post.excerpt}
