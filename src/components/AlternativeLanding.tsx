@@ -112,6 +112,7 @@ const AlternativeLanding = ({
             </Button>
           </div>
 
+          {comparison.length > 0 && <>
           <h2 className="text-2xl font-bold mb-4">Docunova AI vs typical online PDF suites</h2>
           <div className="overflow-x-auto mb-12 rounded-lg border">
             <table className="w-full text-sm">
@@ -138,6 +139,8 @@ const AlternativeLanding = ({
             browser-based document suites. Always check {brand}'s current documentation for their
             latest limits and pricing — third-party terms change often.
           </p>
+
+          </>}
 
           <h2 className="text-2xl font-bold mb-4">The tools most people are looking for</h2>
           <div className="grid sm:grid-cols-2 gap-4 mb-12">
@@ -180,9 +183,9 @@ const AlternativeLanding = ({
           </section>
 
           <div className="rounded-xl border p-6 text-center">
-            <h2 className="text-xl font-bold mb-2">Start with any file, no account needed</h2>
+            <h2 className="text-xl font-bold mb-2">Start with a public PDF tool</h2>
             <p className="text-muted-foreground mb-4">
-              Every tool on Docunova AI is free, with no page caps or file-size limits.
+              Core PDF tools are public. AI tools have separate input and request limits; device memory affects large jobs.
             </p>
             <Button asChild size="lg">
               <Link to="/">Open the tool dashboard</Link>

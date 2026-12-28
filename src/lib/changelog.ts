@@ -10,6 +10,16 @@ export interface ChangelogEntry {
 
 /** Newest first. Only list changes that actually shipped in the app. */
 export const CHANGELOG: ChangelogEntry[] = [
+  { date: "2026-12-25", title: "More useful guides and clearer editorial standards", tags: ["accuracy", "improvement"], items: ["Added 20 operation-specific guides with practical checks and limitations.", "Expanded 45 articles with worked scenarios and checks; examples are illustrative, not testimonials.", "Corrected account-storage omissions and removed unsupported editorial-review and competitor claims."] },
+  { date: "2026-12-24", title: "Registration entry points", tags: ["fix"], items: ["Get Started in the header and compact menu and the opening Start Free button open registration. Direct tool links remain public."] },
+  { date: "2026-12-23", title: "White homepage and clearer promotion cards", tags: ["improvement"], items: ["Refined the document studio and added authentic service logos to the three labelled promotion cards."] },
+  { date: "2026-12-21", title: "White-only appearance", tags: ["improvement"], items: ["The site stays in light mode even with a saved dark preference. Homepage motion can be paused."] },
+  { date: "2026-12-17", title: "Shared tool-page branding", tags: ["improvement"], items: ["Tool navigation uses the shared Docunova logo with a depth effect."] },
+  { date: "2026-12-15", title: "Compact menu cleanup", tags: ["fix"], items: ["Updated the menu logo and removed the duplicate close control."] },
+  { date: "2026-12-14", title: "Consistent modern brand artwork", tags: ["improvement"], items: ["Applied the folded-document logo across the header, assistant and browser icons."] },
+  { date: "2026-12-13", title: "Practical examples and matching donation details", tags: ["accuracy", "improvement"], items: ["Expanded eight priority guides with illustrative scenarios and output checks.", "Donation QR and payment links use the same approved UPI ID."] },
+  { date: "2026-12-11", title: "Share a tool, not a private file", tags: ["feature"], items: ["Tool sharing uses public canonical addresses with copy and social options."] },
+  { date: "2026-12-10", title: "Conversion guides and lighter page loading", tags: ["fix", "accuracy"], items: ["Improved PDF-to-Excel, PowerPoint, comparison and repair guides.", "Deferred unused guide and QR downloads and released PDF-to-PowerPoint rendering buffers after use."] },
   {
     date: "2026-12-01",
     title: "50 new how-to articles",
