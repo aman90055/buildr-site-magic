@@ -125,7 +125,7 @@ const FAQ = () => {
         },
         {
           question: "Do you offer refunds?",
-          answer: "There is no blanket 14-day refund or money-back guarantee. Eligibility depends on the purchased plan, its conditions and the applicable Refund Policy. Contact support with your account email, payment or order ID and reason for the request. Do not send passwords or full card details."
+          answer: "Every refund request is reviewed individually using payment details. There is no fixed refund window or approval guarantee. Contact support with your account email, payment or order ID and reason for the request. Do not send passwords or full card details."
         },
         {
           question: "Are there discounts for teams or businesses?",

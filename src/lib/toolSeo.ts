@@ -43,7 +43,7 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
     ],
   ),
   "/split": T(
-    "Split a PDF into separate files",
+    "Extract selected pages into one PDF",
     "Split PDF — Extract Page Ranges Free",
     "Select page thumbnails and extract them into one new PDF. Processing runs locally; signed-in results are also saved to private account storage.",
     [
@@ -54,7 +54,7 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
   "/compress": T(
     "Compress PDF and reduce file size",
     "Compress PDF — Shrink File Size Free",
-    "Reduce PDF size with Less, Recommended and Extreme presets. Less keeps text selectable; Extreme rasterizes pages for the smallest file.",
+    "Reduce PDF size with Less, Recommended and Extreme presets. Less keeps text selectable; Extreme rebuilds pages as images; size reductions vary.",
     [
       "The compressor has two strategies: a lossless pass that rewrites object streams and strips unused resources, and an adaptive rasterizer for image-heavy scans.",
       "Less compression stays text-safe by design, so a contract you compress can still be searched and copied afterwards.",
@@ -72,7 +72,7 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
   "/ocr": T(
     "OCR a scanned PDF into searchable text",
     "OCR PDF — Scanned PDF to Text",
-    "Turn scanned pages and photos of documents into text you can copy, search and edit. Supports multi-page PDFs and dozens of languages.",
+    "Turn scanned pages and photos of documents into text you can copy, search and edit. Submitted page images are sent to AI; proofread the output.",
     [
       "Pages are rendered to high-resolution bitmaps in your browser, then the image text is recognised and returned as plain text you can copy or download.",
       "OCR quality depends on the scan: clear, straight pages help recognition, while skewed phone photos may need a new shot. Always proofread.",
@@ -155,7 +155,7 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
     "Extract PDF Pages — Save a Selection",
     "Pull out the pages you need — one chapter, one invoice, one signature page — and save them as a new PDF without touching the original.",
     [
-      "Extraction keeps the selected pages' text layer, links and form fields, so an extracted invoice is still searchable.",
+      "Extraction copies selected PDF pages. Check searchable text, links and form fields in the new document.",
       "Use ranges like 4-9 to lift a whole section, or pick scattered pages to build a summary document.",
     ],
   ),
@@ -279,9 +279,9 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
   "/pdf-to-text": T(
     "Extract all text from a PDF",
     "PDF to Text — Copy Text from PDF",
-    "Get every word out of a PDF as clean .txt, ready for search, analysis or pasting elsewhere. Handles hundreds of pages at once.",
+    "Extract selectable PDF text into a TXT file. Check reading order; scanned pages need OCR and large jobs depend on device memory.",
     [
-      "The text layer is read page by page and joined with page markers, so you can tell where each page began.",
+      "The text layer is read page by page and joined as plain text, so you can tell where each page began.",
       "If the result comes back empty the PDF is a scan — run OCR instead.",
     ],
   ),
@@ -324,28 +324,28 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
   "/rotate-pdf": T(
     "Rotate PDF pages permanently",
     "Rotate PDF — Fix Sideways Pages",
-    "Rotate a whole PDF or just the pages that came out sideways, then save the rotation so every reader opens it upright.",
+    "Apply a chosen rotation to all pages and download a new PDF. Check its orientation in a fresh viewer.",
     [
       "Rotation is written into each page's own attributes, so it sticks in every viewer instead of resetting when the file is reopened.",
-      "Select individual thumbnails to fix a single landscape page inside an otherwise portrait document.",
+      "The current controls rotate the whole document, not selected individual pages.",
     ],
   ),
   "/add-page-numbers": T(
     "Add page numbers to a PDF",
     "Add Page Numbers to PDF — Free",
-    "Stamp page numbers onto a PDF with your choice of position, starting number, font size and format like 'Page 3 of 20'.",
+    "Add visible numbers with a chosen position, starting number and font size. Finish page ordering before numbering.",
     [
       "Numbers are drawn into the page content with pdf-lib, so they print and survive further merging or splitting.",
-      "You can skip a cover page by setting the start page, which keeps legal and academic numbering correct.",
+      "The starting number labels the first page; it does not skip a cover page or provide a Page X of Y template.",
     ],
   ),
   "/add-watermark": T(
     "Add a watermark to a PDF",
-    "Add Watermark to PDF — Text or Image",
-    "Stamp text or a logo across every page — DRAFT, CONFIDENTIAL, a client name — with control over opacity, angle, size and position.",
+    "Add Watermark to PDF — Text Stamp",
+    "Stamp text such as DRAFT across PDF pages. Choose placement, opacity and font size, then inspect readability.",
     [
       "Watermarks are drawn as real page content at the opacity and rotation you choose, so they cannot be toggled off like an annotation.",
-      "Place it behind the text to keep the document readable, or in front to discourage copying.",
+      "This tool adds text watermarks, not logo uploads. A watermark does not encrypt or redact a document.",
     ],
   ),
   "/crop-pdf": T(
@@ -354,7 +354,7 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
     "Trim wide margins or scanner edges from PDF pages so the content fills the screen on tablets and e-readers.",
     [
       "Cropping adjusts each page's visible box rather than deleting content, so the trim is reversible if you keep the original.",
-      "Apply one crop to every page, or crop a single page that was scanned off-centre.",
+      "The current controls apply the same margins to every page. Mixed-size documents need careful inspection.",
     ],
   ),
   "/flatten-pdf": T(
@@ -399,7 +399,7 @@ export const TOOL_SEO: Record<string, ToolSeo> = {
     "Type into PDF form fields or add text anywhere on a flat, non-interactive form, then download the completed document.",
     [
       "Interactive AcroForm fields are detected and filled directly; flat scanned forms get free-placed text boxes instead.",
-      "Flatten the result when you are done so the answers are permanent.",
+      "Reopen the downloaded form and inspect every answer; filling is not certified flattening or signing.",
     ],
   ),
   "/redact-pdf": T(

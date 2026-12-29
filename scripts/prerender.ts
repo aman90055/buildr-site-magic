@@ -46,7 +46,7 @@ function render(page:CrawlPage) {
  const tags=`<meta name="description" content="${escapeHtml(page.description)}" /><meta name="robots" content="${page.indexable?'index, follow':'noindex, follow'}" /><link rel="canonical" href="${url}" /><meta property="og:title" content="${escapeHtml(page.title)}" /><meta property="og:description" content="${escapeHtml(page.description)}" /><meta property="og:url" content="${url}" /><meta name="twitter:title" content="${escapeHtml(page.title)}" /><meta name="twitter:description" content="${escapeHtml(page.description)}" />`;
  html=html.replace('</head>',tags+'\n</head>');
  const fallback=`<div id="root"><main id="static-fallback" style="max-width:960px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif"><nav><a href="/">Home</a> · <a href="/tools">Tools</a> · <a href="/blog">Guides</a> · <a href="/contact">Support</a></nav><h1>${escapeHtml(page.h1)}</h1>${page.html}</main></div>`;
- const next=html.replace(/<div id="root">[\s\S]*?(?=\s*<script type="module")/,fallback+'\n');
+ const next=html.replace(/<div id="root">[\s\S]*?<\/main><\/div>/,fallback+'\n');
  if(next===html)throw new Error('Missing root fallback marker');
  return next;
 }

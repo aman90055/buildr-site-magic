@@ -10,6 +10,7 @@ export interface ChangelogEntry {
 
 /** Newest first. Only list changes that actually shipped in the app. */
 export const CHANGELOG: ChangelogEntry[] = [
+  { date: "2026-12-29", title: "Refund requests are individually reviewed", tags: ["accuracy"], items: ["Removed unverified fixed refund windows, unconditional approval and processing-time promises. Requests are reviewed using payment details."] },
   { date: "2026-12-25", title: "More useful guides and clearer editorial standards", tags: ["accuracy", "improvement"], items: ["Added 20 operation-specific guides with practical checks and limitations.", "Expanded 45 articles with worked scenarios and checks; examples are illustrative, not testimonials.", "Corrected account-storage omissions and removed unsupported editorial-review and competitor claims."] },
   { date: "2026-12-24", title: "Registration entry points", tags: ["fix"], items: ["Get Started in the header and compact menu and the opening Start Free button open registration. Direct tool links remain public."] },
   { date: "2026-12-23", title: "White homepage and clearer promotion cards", tags: ["improvement"], items: ["Refined the document studio and added authentic service logos to the three labelled promotion cards."] },

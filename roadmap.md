@@ -6,3 +6,4 @@
 - [ ] Verify tests, preview and production output; commit changes.
 - [ ] Publish and verify 15 live pages — blocked: Lovable Cloud paused; requires resume.
 - [ ] Verify real reviews and signed-in behaviour — blocked: Lovable Cloud paused.
+- [ ] Apply owner-approved individual refund review policy across Refund, FAQ and related policy text.

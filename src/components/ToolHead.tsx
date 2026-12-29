@@ -30,9 +30,12 @@ const ToolHead = ({ metaTitle, metaDescription, jsonLd = [] }: ToolHeadProps) =>
   // index.html ships a sitewide <meta name="description">. Once this route has
   // its own description, drop the static one so crawlers see exactly one.
   useEffect(() => {
+    document
+      .querySelectorAll('link[rel="canonical"]:not([data-rh]), meta[property="og:url"]:not([data-rh])')
+      .forEach((el) => el.remove());
     if (!description) return;
     document
-      .querySelectorAll('meta[name="description"]:not([data-rh])')
+      .querySelectorAll('meta[name="description"]:not([data-rh]), meta[name="robots"]:not([data-rh])')
       .forEach((el) => el.remove());
   }, [description]);
 

@@ -169,7 +169,7 @@ const LegalPage = ({ slug, title, description, updated, intro, sections, contact
                       <div>
                         <h3 className="font-semibold mb-1">Questions about this policy?</h3>
                         <p className="text-sm text-muted-foreground">
-                          {contactNote ?? "We reply to every legitimate request within 48 business hours."}
+                          {contactNote ?? "Use the contact form to ask questions about this policy. No guaranteed response time is advertised."}
                         </p>
                       </div>
                       <Link
