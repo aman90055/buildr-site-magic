@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState } from "react";
+import { useQuery } from "@tanstack/react-query";
+import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Star, Trash2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
@@ -37,24 +38,20 @@ const ToolReviews = () => {
   const slug = pathname.replace(/\/+$/, "") || "/";
   const isTool = !!getToolSeo(pathname);
   const { user } = useAuth();
-  const [reviews, setReviews] = useState<Review[]>([]);
   const [rating, setRating] = useState(0);
   const [comment, setComment] = useState("");
   const [saving, setSaving] = useState(false);
 
-  const load = useCallback(async () => {
-    const { data } = await supabase
-      .from("tool_reviews")
-      .select("id,user_id,display_name,rating,comment,created_at")
-      .eq("tool_slug", slug)
-      .order("created_at", { ascending: false })
-      .limit(50);
-    setReviews((data as Review[]) ?? []);
-  }, [slug]);
-
-  useEffect(() => {
-    if (isTool) load();
-  }, [isTool, load]);
+  const { data: reviews = [], isPending, isError, refetch: load } = useQuery({
+    queryKey: ["tool-reviews", slug], enabled: isTool, retry: false,
+    queryFn: async (): Promise<Review[]> => {
+      const { data, error } = await supabase.from("tool_reviews")
+        .select("id,user_id,display_name,rating,comment,created_at")
+        .eq("tool_slug", slug).order("created_at", { ascending: false }).limit(50);
+      if (error) throw error;
+      return (data as Review[]) ?? [];
+    },
+  });
 
   const mine = user ? reviews.find((r) => r.user_id === user.id) : undefined;
   useEffect(() => {
@@ -93,8 +90,8 @@ const ToolReviews = () => {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h2 id="reviews-heading" className="text-2xl font-display font-bold text-foreground">Rate this tool</h2>
           <div className="flex items-center gap-2 text-sm text-muted-foreground">
-            <Stars value={Math.round(avg)} size={16} />
-            <span>{reviews.length ? `${avg.toFixed(1)} · ${reviews.length} review${reviews.length > 1 ? "s" : ""}` : "No reviews yet"}</span>
+            {reviews.length > 0 && <Stars value={Math.round(avg)} size={16} />}
+            <span>{isError ? "Reviews are temporarily unavailable" : isPending ? "Loading reviews…" : reviews.length ? `${avg.toFixed(1)} · ${reviews.length} loaded review${reviews.length > 1 ? "s" : ""}` : "No reviews yet"}</span>
           </div>
         </div>
 

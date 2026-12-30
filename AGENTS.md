@@ -20,3 +20,6 @@
 - The header's sign-in and call-to-action buttons must stay inside the viewport at every width: the desktop nav only renders at 1440px and above and carries just the six primary links, while the always-available compact menu holds the Convert groups and auth links; why: the 1400px page container cannot fit the full nav plus search, theme and both buttons.
 - The public changelog reads from `src/lib/changelog.ts`, newest first, listing only shipped changes; why: visible, dated maintenance must stay accurate and in one place.
 - Premium benefits are only what code enforces: ads gate on the shared ad status (`src/lib/adFree.ts`, "pending" until plan is known) and AI functions call `_shared/aiQuota.ts` for one rolling-24h allowance; the app's limit table in `src/lib/premiumPlans.ts` is test-checked against `_shared/aiLimits.ts`; why: paid users must get exactly what the Premium page lists.
+
+- Build-time crawl pages use the same typed guides and article bodies as the app through scripts/prerender.ts; cap output at 500 pages and escape text, because static crawlers cannot depend on client rendering.
+- The lightweight reviewed-tool route list drives indexing and ad eligibility and is parity-tested against TOOL_GUIDES; guides stay deferred outside tool pages to keep homepage loading light.

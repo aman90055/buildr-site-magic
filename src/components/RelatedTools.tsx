@@ -32,7 +32,7 @@ const RelatedTools = ({
 }: RelatedToolsProps) => {
   // Prefer same-category siblings, then fill with popular core tools
   const siblings = ALL_TOOLS.filter(
-    (t) => t.slug !== currentSlug && (!category || t.category === category)
+    (t) => t.slug !== currentSlug && (!category || t.category.toLowerCase() === category.toLowerCase())
   );
   const fallback = ALL_TOOLS.filter(
     (t) => t.slug !== currentSlug && !siblings.includes(t)

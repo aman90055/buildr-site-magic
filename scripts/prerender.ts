@@ -44,7 +44,8 @@ function render(page:CrawlPage) {
  if(page.path!=='/') html=html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g,'');
  const url=SITE+page.path;
  const tags=`<meta name="description" content="${escapeHtml(page.description)}" /><meta name="robots" content="${page.indexable?'index, follow':'noindex, follow'}" /><link rel="canonical" href="${url}" /><meta property="og:title" content="${escapeHtml(page.title)}" /><meta property="og:description" content="${escapeHtml(page.description)}" /><meta property="og:url" content="${url}" /><meta name="twitter:title" content="${escapeHtml(page.title)}" /><meta name="twitter:description" content="${escapeHtml(page.description)}" />`;
- html=html.replace('</head>',tags+'\n</head>');
+ const fallbackStyle='<style>#static-fallback{background:#fff;color:#172033;line-height:1.7}#static-fallback h1{font-size:2rem;font-weight:700;line-height:1.2;margin:2rem 0 1rem}#static-fallback h2{font-size:1.4rem;font-weight:650;margin:2rem 0 .6rem}#static-fallback h3{font-size:1.1rem;font-weight:600;margin:1.3rem 0 .4rem}#static-fallback p{margin:.8rem 0}#static-fallback ul{list-style:disc;padding-left:1.5rem;margin:.8rem 0}#static-fallback a{color:#1760c0;text-decoration:underline}</style>';
+ html=html.replace('</head>',tags+fallbackStyle+'\n</head>');
  const fallback=`<div id="root"><main id="static-fallback" style="max-width:960px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif"><nav><a href="/">Home</a> · <a href="/tools">Tools</a> · <a href="/blog">Guides</a> · <a href="/contact">Support</a></nav><h1>${escapeHtml(page.h1)}</h1>${page.html}</main></div>`;
  const next=html.replace(/<div id="root">[\s\S]*?<\/main><\/div>/,fallback+'\n');
  if(next===html)throw new Error('Missing root fallback marker');
