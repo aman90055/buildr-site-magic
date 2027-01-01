@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { Sparkles, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { AI_TOOLS } from "@/lib/aiTools";
 
 const AIHub = () => {
@@ -19,10 +19,6 @@ const AIHub = () => {
 
         <div className="relative max-w-7xl mx-auto">
           <div className="text-center mb-14">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/70 dark:bg-slate-900/60 backdrop-blur-xl border border-white/40 dark:border-white/10 mb-6">
-              <Sparkles className="w-4 h-4 text-blue-500" />
-              <span className="text-xs font-semibold tracking-wider uppercase text-foreground">AI Ecosystem</span>
-            </div>
             <h1 className="font-display font-bold text-4xl md:text-6xl tracking-tight mb-4">
               <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-cyan-500 bg-clip-text text-transparent">15 AI tools</span> in one workspace
             </h1>

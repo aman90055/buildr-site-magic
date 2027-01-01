@@ -49,9 +49,6 @@ const Hero = ({ content, motionPaused = false, onToggleMotion }: { content: Home
     <div className="home-orbit home-orbit-two" aria-hidden="true" />
     <div className="mx-auto max-w-7xl px-5 pb-10 pt-12 sm:px-8 sm:pt-16 lg:pt-20">
       <div className="home-hero-copy mx-auto max-w-3xl text-center">
-        <p className="home-glass-badge mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-card px-4 py-2 text-xs font-medium text-primary sm:text-sm">
-          <Sparkles className="h-4 w-4 shrink-0" />{content.eyebrow}
-        </p>
         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">Less paperwork. More possibility.</p>
         <h1 id="home-heading" className="font-display text-[2.65rem] font-bold leading-[1.05] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
           <span className="home-heading-gradient text-gradient">{content.headline}</span>

@@ -504,10 +504,6 @@ const Blog = () => {
           {/* Newsletter */}
           <section className="py-16 bg-muted/30">
             <div className="container max-w-2xl mx-auto px-4 text-center">
-              <Badge variant="outline" className="mb-4 border-primary/30 text-primary">
-                <Sparkles className="w-3 h-3 mr-1" />
-                Newsletter
-              </Badge>
               <h2 className="text-3xl font-bold mb-4">Stay Updated</h2>
               <p className="text-muted-foreground mb-8">
                 Subscribe to our newsletter for the latest tips, tutorials, and product updates.

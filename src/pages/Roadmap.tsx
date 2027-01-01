@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { CheckCircle2, Circle, Clock, Sparkles } from "lucide-react";
+import { CheckCircle2, Circle, Clock } from "lucide-react";
 
 interface Item { title: string; desc: string; status: "shipped" | "in-progress" | "planned"; quarter: string }
 
@@ -34,7 +34,6 @@ const Roadmap = () => (
       <Header />
       <main className="flex-1 pt-24 pb-16 container max-w-5xl">
         <div className="text-center mb-12">
-          <Badge className="mb-3"><Sparkles className="w-3 h-3 mr-1" /> Public Roadmap</Badge>
           <h1 className="text-4xl md:text-5xl font-bold mb-3">What we're building next</h1>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             What shipped recently and what we're working on. Suggest changes through our

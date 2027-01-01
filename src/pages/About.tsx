@@ -59,10 +59,6 @@ const About = () => {
           <section className="py-16 md:py-24">
             <div className="container max-w-6xl mx-auto px-4">
               <div className="text-center mb-16">
-                <Badge variant="outline" className="mb-4 border-primary/30 text-primary">
-                  <Sparkles className="w-3 h-3 mr-1" />
-                  About Us
-                </Badge>
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 bg-gradient-to-r from-foreground via-primary to-foreground bg-clip-text text-transparent">
                   Making Document Editing Simple
                 </h1>

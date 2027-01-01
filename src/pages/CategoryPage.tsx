@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Sparkles, Home } from "lucide-react";
+import { ArrowRight, Home } from "lucide-react";
 import { CATEGORY_META, getToolsByCategory, ToolCategory } from "@/lib/toolRegistry";
 
 const VALID: ToolCategory[] = ["organize", "convert", "edit", "ai", "image", "security", "documents"];
@@ -59,9 +59,6 @@ const CategoryPage = () => {
                 <ArrowRight className="w-3 h-3" />
                 <span className="text-foreground">{meta.title}</span>
               </nav>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold mb-4">
-                <Sparkles className="w-3.5 h-3.5" /> {tools.length} free tools
-              </div>
               <h1 className="text-4xl md:text-5xl font-bold mb-4">{meta.hero}</h1>
               <p className="text-lg text-muted-foreground mb-6 max-w-2xl mx-auto">{meta.tagline}</p>
               <p className="text-muted-foreground max-w-2xl mx-auto mb-8">{meta.intro}</p>
