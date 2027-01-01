@@ -4,7 +4,8 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Files, ShieldCheck, Check, Scissors, Minimize2, Pause, Play, Upload, Download, SlidersHorizontal, Sparkles, MessageCircle } from "lucide-react";
 import { Link } from "react-router-dom";
 import { trackCTA } from "@/lib/analytics";
-import { HOME_REGISTRATION_PATH } from "@/lib/homeAccess";
+import { getStartFreePath } from "@/lib/homeAccess";
+import { useAuth } from "@/hooks/useAuth";
 import workspace from "@/assets/home-document-workspace.jpg";
 import type { HomepageContent } from "@/lib/homepageContent";
 
@@ -15,6 +16,8 @@ const studioTools = [
 ];
 
 const Hero = ({ content, motionPaused = false, onToggleMotion }: { content: HomepageContent["hero"]; motionPaused?: boolean; onToggleMotion?: () => void }) => {
+  const { user } = useAuth();
+  const startFreePath = getStartFreePath(Boolean(user));
   const videoRef = useRef<HTMLVideoElement>(null);
   const [playBackground, setPlayBackground] = useState(false);
   useEffect(() => {
@@ -56,7 +59,7 @@ const Hero = ({ content, motionPaused = false, onToggleMotion }: { content: Home
         <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">{content.intro}</p>
         <div className="mt-7 flex flex-wrap justify-center gap-3">
           <Button asChild size="lg" className="home-primary-cta h-14 rounded-full px-8 shadow-lg shadow-primary/20">
-            <Link to={HOME_REGISTRATION_PATH} onClick={() => trackCTA("Start Free", "hero", HOME_REGISTRATION_PATH)}>{content.ctaLabel}<ArrowRight /></Link>
+            <Link to={startFreePath} onClick={() => trackCTA("Start Free", "hero", startFreePath)}>{content.ctaLabel}<ArrowRight /></Link>
           </Button>
           <Button asChild variant="outline" size="lg" className="h-14 rounded-full border-border bg-card px-8">
             <a href="#tools" onClick={() => trackCTA("Browse tools", "hero", "#tools")}>Browse tools</a>
